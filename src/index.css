@@ -971,7 +971,7 @@ button:active {
   min-height: 0;
   width: 100%;
   max-width: none;
-  padding: 68px calc(22px + env(safe-area-inset-right)) calc(14px + env(safe-area-inset-bottom)) calc(22px + env(safe-area-inset-left));
+  padding: 68px calc(22px + env(safe-area-inset-right)) calc(16px + env(safe-area-inset-bottom)) calc(22px + env(safe-area-inset-left));
   background: linear-gradient(
     180deg,
     rgba(0, 0, 0, 0) 0%,
@@ -983,7 +983,7 @@ button:active {
 }
 
 .singalong-stage.is-overlay.with-chrome {
-  padding-bottom: calc(86px + env(safe-area-inset-bottom));
+  padding-bottom: calc(78px + env(safe-area-inset-bottom));
 }
 
 /* Position speaker pill neatly at bottom-left, 100% clear of words & bouncing puff arc! */

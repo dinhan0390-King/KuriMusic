@@ -46,13 +46,6 @@ function findLineIndexAtTime(lines: LyricLine[], t: number): number {
   return -1;
 }
 
-function findUpcomingLineIndex(lines: LyricLine[], t: number): number {
-  for (let i = 0; i < lines.length; i++) {
-    if (lines[i].start > t) return i;
-  }
-  return -1;
-}
-
 export const SingAlongStage: React.FC<SingAlongStageProps> = ({
   videoRef,
   lines,
@@ -74,9 +67,6 @@ export const SingAlongStage: React.FC<SingAlongStageProps> = ({
 
   const [activeLineIdx, setActiveLineIdx] = useState<number>(() =>
     lines.length > 0 ? 0 : -1,
-  );
-  const [nextLineIdx, setNextLineIdx] = useState<number>(() =>
-    lines.length > 1 ? 1 : -1,
   );
   const [isInterlude, setIsInterlude] = useState<boolean>(true);
 
@@ -217,11 +207,6 @@ export const SingAlongStage: React.FC<SingAlongStageProps> = ({
         activeLineIdxRef.current = foundLineIdx;
         setActiveLineIdx(foundLineIdx);
         setIsInterlude(foundLineIdx === -1);
-        const upcoming = findUpcomingLineIndex(lines, t);
-        setNextLineIdx(foundLineIdx >= 0 ? (foundLineIdx + 1 < lines.length ? foundLineIdx + 1 : -1) : upcoming);
-      } else if (foundLineIdx === -1) {
-        const upcoming = findUpcomingLineIndex(lines, t);
-        setNextLineIdx((prev) => (prev === upcoming ? prev : upcoming));
       }
 
       // Animate bouncing cursor + word progress sweeps directly on DOM refs
@@ -402,7 +387,6 @@ export const SingAlongStage: React.FC<SingAlongStageProps> = ({
   }, [lines, videoRef, spawnLandingBurst, spawnTrailWisp]);
 
   const activeLine = activeLineIdx >= 0 ? lines[activeLineIdx] : null;
-  const nextLine = nextLineIdx >= 0 && nextLineIdx < lines.length ? lines[nextLineIdx] : null;
 
   return (
     <div
@@ -448,12 +432,6 @@ export const SingAlongStage: React.FC<SingAlongStageProps> = ({
           <span>♪</span>
           <span>Nhạc dạo...</span>
           <span>♪</span>
-        </div>
-      )}
-
-      {nextLine && (
-        <div className="lyric-line-next">
-          {nextLine.words.map((w) => w.text).join(' ')}
         </div>
       )}
 
