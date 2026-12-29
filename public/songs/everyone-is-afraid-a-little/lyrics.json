@@ -1,0 +1,820 @@
+{
+  "id": "everyone-is-afraid-a-little",
+  "title": "Everyone is Afraid a Little",
+  "subtitle": "Thomas & Friends: All Engines Go",
+  "videoUrl": "songs/everyone-is-afraid-a-little/video.mp4",
+  "posterUrl": "songs/everyone-is-afraid-a-little/poster.jpg",
+  "duration": 115.07,
+  "defaultCursor": "steam",
+  "lines": [
+    {
+      "id": "line-1",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 3.5,
+      "end": 4.6,
+      "words": [
+        {
+          "text": "It's",
+          "start": 3.5,
+          "end": 3.94
+        },
+        {
+          "text": "okay,",
+          "start": 3.94,
+          "end": 4.24
+        },
+        {
+          "text": "Percy.",
+          "start": 4.3,
+          "end": 4.6
+        }
+      ]
+    },
+    {
+      "id": "line-2",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 5.78,
+      "end": 7.86,
+      "words": [
+        {
+          "text": "Everyone's",
+          "start": 5.78,
+          "end": 6.4
+        },
+        {
+          "text": "afraid",
+          "start": 6.4,
+          "end": 6.86
+        },
+        {
+          "text": "a",
+          "start": 6.86,
+          "end": 7.42
+        },
+        {
+          "text": "little",
+          "start": 7.42,
+          "end": 7.86
+        }
+      ]
+    },
+    {
+      "id": "line-3",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 8.5,
+      "end": 11.2,
+      "words": [
+        {
+          "text": "But",
+          "start": 8.5,
+          "end": 9.2
+        },
+        {
+          "text": "some",
+          "start": 9.2,
+          "end": 9.5
+        },
+        {
+          "text": "of",
+          "start": 9.5,
+          "end": 9.72
+        },
+        {
+          "text": "us",
+          "start": 9.72,
+          "end": 9.84
+        },
+        {
+          "text": "are",
+          "start": 9.84,
+          "end": 10.1
+        },
+        {
+          "text": "afraid",
+          "start": 10.1,
+          "end": 10.78
+        },
+        {
+          "text": "a",
+          "start": 10.78,
+          "end": 11.2
+        }
+      ]
+    },
+    {
+      "id": "line-4",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 11.2,
+      "end": 13.24,
+      "words": [
+        {
+          "text": "lot",
+          "start": 11.2,
+          "end": 12.08
+        },
+        {
+          "text": "Me?",
+          "start": 12.08,
+          "end": 13.24
+        }
+      ]
+    },
+    {
+      "id": "line-5",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 19.37,
+      "end": 21.21,
+      "words": [
+        {
+          "text": "You're",
+          "start": 19.37,
+          "end": 19.99
+        },
+        {
+          "text": "afraid",
+          "start": 19.99,
+          "end": 20.31
+        },
+        {
+          "text": "of",
+          "start": 20.31,
+          "end": 20.59
+        },
+        {
+          "text": "pandas?",
+          "start": 20.59,
+          "end": 21.21
+        }
+      ]
+    },
+    {
+      "id": "line-6",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 21.47,
+      "end": 22.71,
+      "words": [
+        {
+          "text": "They're",
+          "start": 21.47,
+          "end": 21.79
+        },
+        {
+          "text": "bears,",
+          "start": 21.79,
+          "end": 22.23
+        },
+        {
+          "text": "Mia.",
+          "start": 22.59,
+          "end": 22.71
+        }
+      ]
+    },
+    {
+      "id": "line-7",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 23.35,
+      "end": 24.23,
+      "words": [
+        {
+          "text": "Panda",
+          "start": 23.35,
+          "end": 23.51
+        },
+        {
+          "text": "bears!",
+          "start": 23.51,
+          "end": 24.23
+        }
+      ]
+    },
+    {
+      "id": "line-8",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 24.37,
+      "end": 24.77,
+      "words": [
+        {
+          "text": "Yeah!",
+          "start": 24.37,
+          "end": 24.77
+        }
+      ]
+    },
+    {
+      "id": "line-9",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 26.56,
+      "end": 27.46,
+      "words": [
+        {
+          "text": "Or",
+          "start": 26.56,
+          "end": 26.68
+        },
+        {
+          "text": "like",
+          "start": 26.68,
+          "end": 26.92
+        },
+        {
+          "text": "raccoons.",
+          "start": 26.92,
+          "end": 27.46
+        }
+      ]
+    },
+    {
+      "id": "line-10",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 27.92,
+      "end": 29.7,
+      "words": [
+        {
+          "text": "Oh,",
+          "start": 27.92,
+          "end": 28.18
+        },
+        {
+          "text": "raccoons",
+          "start": 28.36,
+          "end": 28.84
+        },
+        {
+          "text": "are",
+          "start": 28.84,
+          "end": 29.02
+        },
+        {
+          "text": "so",
+          "start": 29.02,
+          "end": 29.26
+        },
+        {
+          "text": "cute!",
+          "start": 29.26,
+          "end": 29.7
+        }
+      ]
+    },
+    {
+      "id": "line-11",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 30.28,
+      "end": 31.32,
+      "words": [
+        {
+          "text": "Okay,",
+          "start": 30.28,
+          "end": 30.54
+        },
+        {
+          "text": "so",
+          "start": 30.62,
+          "end": 30.76
+        },
+        {
+          "text": "never",
+          "start": 30.76,
+          "end": 31.0
+        },
+        {
+          "text": "mind.",
+          "start": 31.0,
+          "end": 31.32
+        }
+      ]
+    },
+    {
+      "id": "line-12",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 31.58,
+      "end": 32.9,
+      "words": [
+        {
+          "text": "I",
+          "start": 31.58,
+          "end": 31.8
+        },
+        {
+          "text": "like",
+          "start": 31.8,
+          "end": 32.04
+        },
+        {
+          "text": "pandas",
+          "start": 32.04,
+          "end": 32.46
+        },
+        {
+          "text": "now.",
+          "start": 32.46,
+          "end": 32.9
+        }
+      ]
+    },
+    {
+      "id": "line-13",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 33.78,
+      "end": 36.12,
+      "words": [
+        {
+          "text": "Everyone's",
+          "start": 33.78,
+          "end": 34.5
+        },
+        {
+          "text": "afraid",
+          "start": 34.5,
+          "end": 34.9
+        },
+        {
+          "text": "a",
+          "start": 34.9,
+          "end": 35.5
+        },
+        {
+          "text": "little",
+          "start": 35.5,
+          "end": 36.12
+        }
+      ]
+    },
+    {
+      "id": "line-14",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 36.88,
+      "end": 38.82,
+      "words": [
+        {
+          "text": "Even",
+          "start": 36.88,
+          "end": 37.62
+        },
+        {
+          "text": "if",
+          "start": 37.62,
+          "end": 37.8
+        },
+        {
+          "text": "someone",
+          "start": 37.8,
+          "end": 38.18
+        },
+        {
+          "text": "says",
+          "start": 38.18,
+          "end": 38.82
+        }
+      ]
+    },
+    {
+      "id": "line-15",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 40.48,
+      "end": 41.94,
+      "words": [
+        {
+          "text": "But",
+          "start": 40.48,
+          "end": 41.1
+        },
+        {
+          "text": "me",
+          "start": 41.1,
+          "end": 41.44
+        },
+        {
+          "text": "personally,",
+          "start": 41.44,
+          "end": 41.94
+        }
+      ]
+    },
+    {
+      "id": "line-16",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 42.16,
+      "end": 45.72,
+      "words": [
+        {
+          "text": "my",
+          "start": 42.16,
+          "end": 42.82
+        },
+        {
+          "text": "fear",
+          "start": 42.82,
+          "end": 43.36
+        },
+        {
+          "text": "happens",
+          "start": 43.36,
+          "end": 43.76
+        },
+        {
+          "text": "to",
+          "start": 43.76,
+          "end": 44.0
+        },
+        {
+          "text": "be",
+          "start": 44.0,
+          "end": 44.56
+        },
+        {
+          "text": "Roller",
+          "start": 44.56,
+          "end": 45.2
+        },
+        {
+          "text": "coasters,",
+          "start": 45.2,
+          "end": 45.72
+        }
+      ]
+    },
+    {
+      "id": "line-17",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 45.8,
+      "end": 46.76,
+      "words": [
+        {
+          "text": "they",
+          "start": 45.8,
+          "end": 45.98
+        },
+        {
+          "text": "scare",
+          "start": 45.98,
+          "end": 46.28
+        },
+        {
+          "text": "me",
+          "start": 46.28,
+          "end": 46.54
+        },
+        {
+          "text": "out",
+          "start": 46.54,
+          "end": 46.76
+        }
+      ]
+    },
+    {
+      "id": "line-18",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 48.68,
+      "end": 52.62,
+      "words": [
+        {
+          "text": "Coasters",
+          "start": 48.68,
+          "end": 49.16
+        },
+        {
+          "text": "are",
+          "start": 49.16,
+          "end": 49.58
+        },
+        {
+          "text": "just",
+          "start": 49.58,
+          "end": 49.96
+        },
+        {
+          "text": "like",
+          "start": 49.96,
+          "end": 50.42
+        },
+        {
+          "text": "pandas",
+          "start": 50.42,
+          "end": 51.48
+        },
+        {
+          "text": "The",
+          "start": 51.48,
+          "end": 52.34
+        },
+        {
+          "text": "more",
+          "start": 52.34,
+          "end": 52.62
+        }
+      ]
+    },
+    {
+      "id": "line-19",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 52.62,
+      "end": 55.18,
+      "words": [
+        {
+          "text": "you",
+          "start": 52.62,
+          "end": 52.8
+        },
+        {
+          "text": "know,",
+          "start": 52.8,
+          "end": 53.06
+        },
+        {
+          "text": "the",
+          "start": 53.16,
+          "end": 53.3
+        },
+        {
+          "text": "less",
+          "start": 53.3,
+          "end": 53.54
+        },
+        {
+          "text": "afraid",
+          "start": 53.54,
+          "end": 53.94
+        },
+        {
+          "text": "you'll",
+          "start": 53.94,
+          "end": 54.52
+        },
+        {
+          "text": "be",
+          "start": 54.52,
+          "end": 55.18
+        }
+      ]
+    },
+    {
+      "id": "line-20",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 55.18,
+      "end": 58.36,
+      "words": [
+        {
+          "text": "We",
+          "start": 55.18,
+          "end": 56.44
+        },
+        {
+          "text": "all",
+          "start": 56.44,
+          "end": 56.72
+        },
+        {
+          "text": "get",
+          "start": 56.72,
+          "end": 56.96
+        },
+        {
+          "text": "scared",
+          "start": 56.96,
+          "end": 57.44
+        },
+        {
+          "text": "It's",
+          "start": 57.44,
+          "end": 57.78
+        },
+        {
+          "text": "a",
+          "start": 57.78,
+          "end": 57.94
+        },
+        {
+          "text": "feeling",
+          "start": 57.94,
+          "end": 58.36
+        }
+      ]
+    },
+    {
+      "id": "line-21",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 58.36,
+      "end": 61.52,
+      "words": [
+        {
+          "text": "that's",
+          "start": 58.36,
+          "end": 58.9
+        },
+        {
+          "text": "shared",
+          "start": 58.9,
+          "end": 59.34
+        },
+        {
+          "text": "Of",
+          "start": 59.34,
+          "end": 59.8
+        },
+        {
+          "text": "robots",
+          "start": 59.8,
+          "end": 60.34
+        },
+        {
+          "text": "Or",
+          "start": 60.34,
+          "end": 60.7
+        },
+        {
+          "text": "goats",
+          "start": 60.7,
+          "end": 61.14
+        },
+        {
+          "text": "Or",
+          "start": 61.14,
+          "end": 61.52
+        }
+      ]
+    },
+    {
+      "id": "line-22",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 61.52,
+      "end": 64.5,
+      "words": [
+        {
+          "text": "bats",
+          "start": 61.52,
+          "end": 61.94
+        },
+        {
+          "text": "Or",
+          "start": 61.94,
+          "end": 62.42
+        },
+        {
+          "text": "vacuum",
+          "start": 62.42,
+          "end": 63.06
+        },
+        {
+          "text": "cleaners",
+          "start": 63.06,
+          "end": 63.82
+        },
+        {
+          "text": "Less",
+          "start": 64.08,
+          "end": 64.5
+        }
+      ]
+    },
+    {
+      "id": "line-23",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 84.38,
+      "end": 88.18,
+      "words": [
+        {
+          "text": "afraid",
+          "start": 84.38,
+          "end": 84.74
+        },
+        {
+          "text": "you'll",
+          "start": 84.74,
+          "end": 85.34
+        },
+        {
+          "text": "be",
+          "start": 85.34,
+          "end": 86.22
+        },
+        {
+          "text": "We",
+          "start": 86.22,
+          "end": 87.34
+        },
+        {
+          "text": "all",
+          "start": 87.34,
+          "end": 87.64
+        },
+        {
+          "text": "get",
+          "start": 87.64,
+          "end": 87.88
+        },
+        {
+          "text": "scared",
+          "start": 87.88,
+          "end": 88.18
+        }
+      ]
+    },
+    {
+      "id": "line-24",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 89.62,
+      "end": 91.82,
+      "words": [
+        {
+          "text": "Of",
+          "start": 89.62,
+          "end": 90.58
+        },
+        {
+          "text": "robots",
+          "start": 90.58,
+          "end": 91.18
+        },
+        {
+          "text": "Or",
+          "start": 91.18,
+          "end": 91.48
+        },
+        {
+          "text": "goats",
+          "start": 91.48,
+          "end": 91.82
+        }
+      ]
+    },
+    {
+      "id": "line-25",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 101.03,
+      "end": 101.95,
+      "words": [
+        {
+          "text": "This",
+          "start": 101.03,
+          "end": 101.17
+        },
+        {
+          "text": "was",
+          "start": 101.17,
+          "end": 101.29
+        },
+        {
+          "text": "your",
+          "start": 101.29,
+          "end": 101.53
+        },
+        {
+          "text": "courage,",
+          "start": 101.53,
+          "end": 101.95
+        }
+      ]
+    },
+    {
+      "id": "line-26",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 104.34,
+      "end": 105.36,
+      "words": [
+        {
+          "text": "cookout,",
+          "start": 104.34,
+          "end": 104.62
+        },
+        {
+          "text": "shedding",
+          "start": 104.72,
+          "end": 104.96
+        },
+        {
+          "text": "and",
+          "start": 104.96,
+          "end": 105.36
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,827 @@
+{
+  "id": "whats-awesome-about-this-place",
+  "title": "What's Awesome About This Place",
+  "subtitle": "Thomas & Friends: All Engines Go",
+  "videoUrl": "songs/whats-awesome-about-this-place/video.mp4",
+  "posterUrl": "songs/whats-awesome-about-this-place/poster.jpg",
+  "duration": 113.07,
+  "defaultCursor": "steam",
+  "lines": [
+    {
+      "id": "line-1",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 11.47,
+      "end": 13.67,
+      "words": [
+        {
+          "text": "Just",
+          "start": 11.47,
+          "end": 11.97
+        },
+        {
+          "text": "because",
+          "start": 11.97,
+          "end": 12.39
+        },
+        {
+          "text": "you've",
+          "start": 12.39,
+          "end": 12.77
+        },
+        {
+          "text": "been",
+          "start": 12.77,
+          "end": 12.89
+        },
+        {
+          "text": "here",
+          "start": 12.89,
+          "end": 13.11
+        },
+        {
+          "text": "before,",
+          "start": 13.11,
+          "end": 13.67
+        }
+      ]
+    },
+    {
+      "id": "line-2",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 14.05,
+      "end": 15.99,
+      "words": [
+        {
+          "text": "doesn't",
+          "start": 14.05,
+          "end": 14.33
+        },
+        {
+          "text": "mean",
+          "start": 14.33,
+          "end": 14.57
+        },
+        {
+          "text": "that",
+          "start": 14.57,
+          "end": 14.85
+        },
+        {
+          "text": "you",
+          "start": 14.85,
+          "end": 15.05
+        },
+        {
+          "text": "can't",
+          "start": 15.05,
+          "end": 15.43
+        },
+        {
+          "text": "see",
+          "start": 15.43,
+          "end": 15.55
+        },
+        {
+          "text": "more",
+          "start": 15.55,
+          "end": 15.99
+        }
+      ]
+    },
+    {
+      "id": "line-3",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 15.99,
+      "end": 17.33,
+      "words": [
+        {
+          "text": "Pretend",
+          "start": 15.99,
+          "end": 16.51
+        },
+        {
+          "text": "you're",
+          "start": 16.51,
+          "end": 16.77
+        },
+        {
+          "text": "an",
+          "start": 16.77,
+          "end": 16.89
+        },
+        {
+          "text": "explorer,",
+          "start": 16.83,
+          "end": 17.33
+        }
+      ]
+    },
+    {
+      "id": "line-4",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 18.29,
+      "end": 20.87,
+      "words": [
+        {
+          "text": "and",
+          "start": 18.29,
+          "end": 18.49
+        },
+        {
+          "text": "fine",
+          "start": 18.49,
+          "end": 18.71
+        },
+        {
+          "text": "wonders",
+          "start": 18.71,
+          "end": 19.01
+        },
+        {
+          "text": "around",
+          "start": 19.01,
+          "end": 19.39
+        },
+        {
+          "text": "each",
+          "start": 19.39,
+          "end": 19.65
+        },
+        {
+          "text": "corner",
+          "start": 19.65,
+          "end": 20.15
+        },
+        {
+          "text": "Looked",
+          "start": 20.15,
+          "end": 20.87
+        }
+      ]
+    },
+    {
+      "id": "line-5",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 20.87,
+      "end": 22.33,
+      "words": [
+        {
+          "text": "around,",
+          "start": 20.87,
+          "end": 21.07
+        },
+        {
+          "text": "what",
+          "start": 21.37,
+          "end": 21.53
+        },
+        {
+          "text": "did",
+          "start": 21.53,
+          "end": 21.67
+        },
+        {
+          "text": "I",
+          "start": 21.67,
+          "end": 21.87
+        },
+        {
+          "text": "find?",
+          "start": 21.87,
+          "end": 22.33
+        }
+      ]
+    },
+    {
+      "id": "line-6",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 22.81,
+      "end": 25.17,
+      "words": [
+        {
+          "text": "Pretty",
+          "start": 22.81,
+          "end": 22.93
+        },
+        {
+          "text": "flowers",
+          "start": 22.89,
+          "end": 23.41
+        },
+        {
+          "text": "screwing",
+          "start": 23.41,
+          "end": 23.85
+        },
+        {
+          "text": "on",
+          "start": 23.85,
+          "end": 24.03
+        },
+        {
+          "text": "a",
+          "start": 24.03,
+          "end": 24.15
+        },
+        {
+          "text": "vine",
+          "start": 24.15,
+          "end": 24.55
+        },
+        {
+          "text": "You'll",
+          "start": 24.55,
+          "end": 25.17
+        }
+      ]
+    },
+    {
+      "id": "line-7",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 25.17,
+      "end": 26.11,
+      "words": [
+        {
+          "text": "see",
+          "start": 25.17,
+          "end": 25.51
+        },
+        {
+          "text": "you",
+          "start": 25.51,
+          "end": 26.11
+        }
+      ]
+    },
+    {
+      "id": "line-8",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 29.09,
+      "end": 30.73,
+      "words": [
+        {
+          "text": "just",
+          "start": 29.09,
+          "end": 29.51
+        },
+        {
+          "text": "ask",
+          "start": 29.51,
+          "end": 29.75
+        },
+        {
+          "text": "what's",
+          "start": 29.75,
+          "end": 30.17
+        },
+        {
+          "text": "awesome",
+          "start": 30.17,
+          "end": 30.73
+        }
+      ]
+    },
+    {
+      "id": "line-9",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 35.98,
+      "end": 37.5,
+      "words": [
+        {
+          "text": "Stray",
+          "start": 35.98,
+          "end": 36.48
+        },
+        {
+          "text": "for",
+          "start": 36.48,
+          "end": 36.78
+        },
+        {
+          "text": "my",
+          "start": 36.78,
+          "end": 37.08
+        },
+        {
+          "text": "shoulder,",
+          "start": 37.08,
+          "end": 37.5
+        }
+      ]
+    },
+    {
+      "id": "line-10",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 37.56,
+      "end": 38.04,
+      "words": [
+        {
+          "text": "whoa!",
+          "start": 37.56,
+          "end": 38.04
+        }
+      ]
+    },
+    {
+      "id": "line-11",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 38.18,
+      "end": 39.02,
+      "words": [
+        {
+          "text": "It",
+          "start": 38.18,
+          "end": 38.3
+        },
+        {
+          "text": "might",
+          "start": 38.24,
+          "end": 38.36
+        },
+        {
+          "text": "take",
+          "start": 38.36,
+          "end": 38.62
+        },
+        {
+          "text": "a",
+          "start": 38.62,
+          "end": 38.82
+        },
+        {
+          "text": "bit,",
+          "start": 38.82,
+          "end": 39.02
+        }
+      ]
+    },
+    {
+      "id": "line-12",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 42.58,
+      "end": 44.98,
+      "words": [
+        {
+          "text": "flowers",
+          "start": 42.58,
+          "end": 42.78
+        },
+        {
+          "text": "look",
+          "start": 42.78,
+          "end": 43.02
+        },
+        {
+          "text": "just",
+          "start": 43.02,
+          "end": 43.34
+        },
+        {
+          "text": "like",
+          "start": 43.34,
+          "end": 43.68
+        },
+        {
+          "text": "oranges",
+          "start": 43.68,
+          "end": 44.14
+        },
+        {
+          "text": "Diesel,",
+          "start": 44.14,
+          "end": 44.98
+        }
+      ]
+    },
+    {
+      "id": "line-13",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 45.26,
+      "end": 47.56,
+      "words": [
+        {
+          "text": "nothing",
+          "start": 45.26,
+          "end": 45.5
+        },
+        {
+          "text": "rhymes",
+          "start": 45.5,
+          "end": 45.82
+        },
+        {
+          "text": "with",
+          "start": 45.82,
+          "end": 45.96
+        },
+        {
+          "text": "oranges",
+          "start": 45.96,
+          "end": 46.44
+        },
+        {
+          "text": "You'll",
+          "start": 46.44,
+          "end": 46.96
+        },
+        {
+          "text": "see",
+          "start": 46.96,
+          "end": 47.18
+        },
+        {
+          "text": "they're",
+          "start": 47.18,
+          "end": 47.56
+        }
+      ]
+    },
+    {
+      "id": "line-14",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 47.56,
+      "end": 48.0,
+      "words": [
+        {
+          "text": "wondering",
+          "start": 47.56,
+          "end": 48.0
+        }
+      ]
+    },
+    {
+      "id": "line-15",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 72.58,
+      "end": 74.76,
+      "words": [
+        {
+          "text": "Just",
+          "start": 72.58,
+          "end": 72.96
+        },
+        {
+          "text": "because",
+          "start": 72.96,
+          "end": 73.46
+        },
+        {
+          "text": "you've",
+          "start": 73.46,
+          "end": 73.76
+        },
+        {
+          "text": "been",
+          "start": 73.76,
+          "end": 73.9
+        },
+        {
+          "text": "here",
+          "start": 73.9,
+          "end": 74.2
+        },
+        {
+          "text": "before,",
+          "start": 74.2,
+          "end": 74.76
+        }
+      ]
+    },
+    {
+      "id": "line-16",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 75.04,
+      "end": 77.0,
+      "words": [
+        {
+          "text": "doesn't",
+          "start": 75.04,
+          "end": 75.36
+        },
+        {
+          "text": "mean",
+          "start": 75.36,
+          "end": 75.6
+        },
+        {
+          "text": "that",
+          "start": 75.6,
+          "end": 75.88
+        },
+        {
+          "text": "you",
+          "start": 75.88,
+          "end": 76.08
+        },
+        {
+          "text": "can't",
+          "start": 76.08,
+          "end": 76.42
+        },
+        {
+          "text": "see",
+          "start": 76.42,
+          "end": 76.6
+        },
+        {
+          "text": "more",
+          "start": 76.6,
+          "end": 77.0
+        }
+      ]
+    },
+    {
+      "id": "line-17",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 77.0,
+      "end": 78.36,
+      "words": [
+        {
+          "text": "Pretend",
+          "start": 77.0,
+          "end": 77.56
+        },
+        {
+          "text": "you're",
+          "start": 77.56,
+          "end": 77.84
+        },
+        {
+          "text": "an",
+          "start": 77.84,
+          "end": 77.96
+        },
+        {
+          "text": "explorer",
+          "start": 77.9,
+          "end": 78.36
+        }
+      ]
+    },
+    {
+      "id": "line-18",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 79.0,
+      "end": 81.88,
+      "words": [
+        {
+          "text": "And",
+          "start": 79.0,
+          "end": 79.52
+        },
+        {
+          "text": "find",
+          "start": 79.52,
+          "end": 79.76
+        },
+        {
+          "text": "wonders",
+          "start": 79.76,
+          "end": 80.04
+        },
+        {
+          "text": "around",
+          "start": 80.04,
+          "end": 80.4
+        },
+        {
+          "text": "each",
+          "start": 80.4,
+          "end": 80.66
+        },
+        {
+          "text": "corner",
+          "start": 80.66,
+          "end": 81.22
+        },
+        {
+          "text": "Looked",
+          "start": 81.22,
+          "end": 81.88
+        }
+      ]
+    },
+    {
+      "id": "line-19",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 81.88,
+      "end": 83.36,
+      "words": [
+        {
+          "text": "around,",
+          "start": 81.88,
+          "end": 82.12
+        },
+        {
+          "text": "what",
+          "start": 82.36,
+          "end": 82.56
+        },
+        {
+          "text": "did",
+          "start": 82.56,
+          "end": 82.72
+        },
+        {
+          "text": "I",
+          "start": 82.72,
+          "end": 82.92
+        },
+        {
+          "text": "find?",
+          "start": 82.92,
+          "end": 83.36
+        }
+      ]
+    },
+    {
+      "id": "line-20",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 83.82,
+      "end": 86.18,
+      "words": [
+        {
+          "text": "Pretty",
+          "start": 83.82,
+          "end": 83.94
+        },
+        {
+          "text": "flowers",
+          "start": 83.9,
+          "end": 84.44
+        },
+        {
+          "text": "growing",
+          "start": 84.44,
+          "end": 84.78
+        },
+        {
+          "text": "on",
+          "start": 84.78,
+          "end": 85.06
+        },
+        {
+          "text": "a",
+          "start": 85.06,
+          "end": 85.18
+        },
+        {
+          "text": "vine",
+          "start": 85.18,
+          "end": 85.58
+        },
+        {
+          "text": "You'll",
+          "start": 85.58,
+          "end": 86.18
+        }
+      ]
+    },
+    {
+      "id": "line-21",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 86.18,
+      "end": 90.5,
+      "words": [
+        {
+          "text": "see",
+          "start": 86.18,
+          "end": 86.54
+        },
+        {
+          "text": "beauty",
+          "start": 86.54,
+          "end": 87.46
+        },
+        {
+          "text": "Candy",
+          "start": 87.46,
+          "end": 88.36
+        },
+        {
+          "text": "in",
+          "start": 88.36,
+          "end": 88.9
+        },
+        {
+          "text": "any",
+          "start": 88.9,
+          "end": 89.36
+        },
+        {
+          "text": "place",
+          "start": 89.36,
+          "end": 89.84
+        },
+        {
+          "text": "Just",
+          "start": 89.84,
+          "end": 90.5
+        }
+      ]
+    },
+    {
+      "id": "line-22",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 90.5,
+      "end": 91.38,
+      "words": [
+        {
+          "text": "ask",
+          "start": 90.5,
+          "end": 90.8
+        },
+        {
+          "text": "what's",
+          "start": 90.8,
+          "end": 91.12
+        },
+        {
+          "text": "on",
+          "start": 91.12,
+          "end": 91.38
+        }
+      ]
+    },
+    {
+      "id": "line-23",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 94.93,
+      "end": 96.11,
+      "words": [
+        {
+          "text": "Dick",
+          "start": 94.93,
+          "end": 95.15
+        },
+        {
+          "text": "just",
+          "start": 95.15,
+          "end": 95.43
+        },
+        {
+          "text": "might",
+          "start": 95.43,
+          "end": 95.67
+        },
+        {
+          "text": "deny",
+          "start": 95.67,
+          "end": 96.11
+        }
+      ]
+    },
+    {
+      "id": "line-24",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 98.89,
+      "end": 100.45,
+      "words": [
+        {
+          "text": "Much",
+          "start": 98.89,
+          "end": 99.19
+        },
+        {
+          "text": "beauty",
+          "start": 99.19,
+          "end": 99.59
+        },
+        {
+          "text": "ends",
+          "start": 99.59,
+          "end": 99.93
+        },
+        {
+          "text": "everywhere",
+          "start": 99.93,
+          "end": 100.45
+        }
+      ]
+    }
+  ]
+}

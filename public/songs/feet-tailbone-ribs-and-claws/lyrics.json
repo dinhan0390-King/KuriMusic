@@ -1,0 +1,606 @@
+{
+  "id": "feet-tailbone-ribs-and-claws",
+  "title": "Feet, Tailbone, Ribs, and Claws",
+  "subtitle": "Thomas & Friends: All Engines Go",
+  "videoUrl": "songs/feet-tailbone-ribs-and-claws/video.mp4",
+  "posterUrl": "songs/feet-tailbone-ribs-and-claws/poster.jpg",
+  "duration": 91.05,
+  "defaultCursor": "steam",
+  "lines": [
+    {
+      "id": "line-1",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 25.34,
+      "end": 26.74,
+      "words": [
+        {
+          "text": "Beats!",
+          "start": 25.34,
+          "end": 26.74
+        }
+      ]
+    },
+    {
+      "id": "line-2",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 26.74,
+      "end": 30.22,
+      "words": [
+        {
+          "text": "And",
+          "start": 26.74,
+          "end": 27.16
+        },
+        {
+          "text": "fight",
+          "start": 27.16,
+          "end": 27.66
+        },
+        {
+          "text": "and",
+          "start": 27.66,
+          "end": 28.3
+        },
+        {
+          "text": "swipe",
+          "start": 28.3,
+          "end": 28.8
+        },
+        {
+          "text": "and",
+          "start": 28.8,
+          "end": 29.48
+        },
+        {
+          "text": "roar!",
+          "start": 29.48,
+          "end": 30.22
+        }
+      ]
+    },
+    {
+      "id": "line-3",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 31.24,
+      "end": 34.28,
+      "words": [
+        {
+          "text": "These",
+          "start": 31.24,
+          "end": 31.58
+        },
+        {
+          "text": "tailbone",
+          "start": 31.58,
+          "end": 32.52
+        },
+        {
+          "text": "ribs",
+          "start": 32.52,
+          "end": 32.82
+        },
+        {
+          "text": "and",
+          "start": 32.82,
+          "end": 33.1
+        },
+        {
+          "text": "claws",
+          "start": 33.1,
+          "end": 33.54
+        },
+        {
+          "text": "head",
+          "start": 33.54,
+          "end": 34.06
+        },
+        {
+          "text": "and",
+          "start": 34.06,
+          "end": 34.28
+        }
+      ]
+    },
+    {
+      "id": "line-4",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 34.28,
+      "end": 34.78,
+      "words": [
+        {
+          "text": "jaws!",
+          "start": 34.28,
+          "end": 34.78
+        }
+      ]
+    },
+    {
+      "id": "line-5",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 35.96,
+      "end": 37.22,
+      "words": [
+        {
+          "text": "We",
+          "start": 35.96,
+          "end": 36.46
+        },
+        {
+          "text": "got",
+          "start": 36.46,
+          "end": 36.84
+        },
+        {
+          "text": "it!",
+          "start": 36.84,
+          "end": 37.22
+        }
+      ]
+    },
+    {
+      "id": "line-6",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 37.52,
+      "end": 37.92,
+      "words": [
+        {
+          "text": "Great!",
+          "start": 37.52,
+          "end": 37.92
+        }
+      ]
+    },
+    {
+      "id": "line-7",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 38.86,
+      "end": 42.6,
+      "words": [
+        {
+          "text": "The",
+          "start": 38.86,
+          "end": 39.06
+        },
+        {
+          "text": "tailbone",
+          "start": 39.06,
+          "end": 40.38
+        },
+        {
+          "text": "and",
+          "start": 40.38,
+          "end": 40.82
+        },
+        {
+          "text": "claw",
+          "start": 40.82,
+          "end": 41.26
+        },
+        {
+          "text": "head",
+          "start": 41.26,
+          "end": 41.68
+        },
+        {
+          "text": "and",
+          "start": 41.68,
+          "end": 41.92
+        },
+        {
+          "text": "jaws",
+          "start": 41.92,
+          "end": 42.6
+        }
+      ]
+    },
+    {
+      "id": "line-8",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 42.6,
+      "end": 46.36,
+      "words": [
+        {
+          "text": "These",
+          "start": 42.6,
+          "end": 43.26
+        },
+        {
+          "text": "tailbone",
+          "start": 43.26,
+          "end": 44.58
+        },
+        {
+          "text": "ribs",
+          "start": 44.58,
+          "end": 44.96
+        },
+        {
+          "text": "and",
+          "start": 44.96,
+          "end": 45.22
+        },
+        {
+          "text": "claw",
+          "start": 45.22,
+          "end": 45.62
+        },
+        {
+          "text": "head",
+          "start": 45.62,
+          "end": 46.14
+        },
+        {
+          "text": "and",
+          "start": 46.14,
+          "end": 46.36
+        }
+      ]
+    },
+    {
+      "id": "line-9",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 46.36,
+      "end": 50.76,
+      "words": [
+        {
+          "text": "jaws",
+          "start": 46.36,
+          "end": 46.96
+        },
+        {
+          "text": "Sock",
+          "start": 46.96,
+          "end": 47.86
+        },
+        {
+          "text": "and",
+          "start": 47.86,
+          "end": 48.4
+        },
+        {
+          "text": "fight",
+          "start": 48.4,
+          "end": 48.92
+        },
+        {
+          "text": "and",
+          "start": 48.92,
+          "end": 49.56
+        },
+        {
+          "text": "swipe",
+          "start": 49.56,
+          "end": 50.08
+        },
+        {
+          "text": "and",
+          "start": 50.08,
+          "end": 50.76
+        }
+      ]
+    },
+    {
+      "id": "line-10",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 50.76,
+      "end": 51.46,
+      "words": [
+        {
+          "text": "roar!",
+          "start": 50.76,
+          "end": 51.46
+        }
+      ]
+    },
+    {
+      "id": "line-11",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 52.24,
+      "end": 55.52,
+      "words": [
+        {
+          "text": "These",
+          "start": 52.24,
+          "end": 52.84
+        },
+        {
+          "text": "tailbone",
+          "start": 52.84,
+          "end": 53.74
+        },
+        {
+          "text": "ribs",
+          "start": 53.74,
+          "end": 54.04
+        },
+        {
+          "text": "and",
+          "start": 54.04,
+          "end": 54.36
+        },
+        {
+          "text": "claws",
+          "start": 54.36,
+          "end": 54.84
+        },
+        {
+          "text": "head",
+          "start": 54.84,
+          "end": 55.26
+        },
+        {
+          "text": "and",
+          "start": 55.26,
+          "end": 55.52
+        }
+      ]
+    },
+    {
+      "id": "line-12",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 55.52,
+      "end": 56.06,
+      "words": [
+        {
+          "text": "jaws",
+          "start": 55.52,
+          "end": 56.06
+        }
+      ]
+    },
+    {
+      "id": "line-13",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 70.38,
+      "end": 72.66,
+      "words": [
+        {
+          "text": "Beep,",
+          "start": 70.38,
+          "end": 71.02
+        },
+        {
+          "text": "tailbone",
+          "start": 71.44,
+          "end": 71.74
+        },
+        {
+          "text": "rib",
+          "start": 71.74,
+          "end": 72.0
+        },
+        {
+          "text": "and",
+          "start": 72.0,
+          "end": 72.28
+        },
+        {
+          "text": "claw,",
+          "start": 72.28,
+          "end": 72.66
+        }
+      ]
+    },
+    {
+      "id": "line-14",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 72.84,
+      "end": 74.72,
+      "words": [
+        {
+          "text": "head",
+          "start": 72.84,
+          "end": 73.06
+        },
+        {
+          "text": "and",
+          "start": 73.06,
+          "end": 73.26
+        },
+        {
+          "text": "yaw",
+          "start": 73.26,
+          "end": 73.64
+        },
+        {
+          "text": "Beep,",
+          "start": 73.64,
+          "end": 74.72
+        }
+      ]
+    },
+    {
+      "id": "line-15",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 75.26,
+      "end": 76.34,
+      "words": [
+        {
+          "text": "tailbone",
+          "start": 75.26,
+          "end": 75.52
+        },
+        {
+          "text": "rib",
+          "start": 75.52,
+          "end": 75.76
+        },
+        {
+          "text": "and",
+          "start": 75.76,
+          "end": 76.02
+        },
+        {
+          "text": "claw,",
+          "start": 76.02,
+          "end": 76.34
+        }
+      ]
+    },
+    {
+      "id": "line-16",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 76.7,
+      "end": 79.32,
+      "words": [
+        {
+          "text": "head",
+          "start": 76.7,
+          "end": 76.82
+        },
+        {
+          "text": "and",
+          "start": 76.76,
+          "end": 76.88
+        },
+        {
+          "text": "yaw",
+          "start": 76.88,
+          "end": 77.38
+        },
+        {
+          "text": "Stomp",
+          "start": 77.38,
+          "end": 78.12
+        },
+        {
+          "text": "and",
+          "start": 78.12,
+          "end": 78.52
+        },
+        {
+          "text": "bite",
+          "start": 78.52,
+          "end": 78.84
+        },
+        {
+          "text": "and",
+          "start": 78.84,
+          "end": 79.32
+        }
+      ]
+    },
+    {
+      "id": "line-17",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 79.32,
+      "end": 81.8,
+      "words": [
+        {
+          "text": "swipe",
+          "start": 79.32,
+          "end": 79.66
+        },
+        {
+          "text": "and",
+          "start": 79.66,
+          "end": 80.22
+        },
+        {
+          "text": "roar",
+          "start": 80.22,
+          "end": 80.72
+        },
+        {
+          "text": "Beep,",
+          "start": 80.72,
+          "end": 81.8
+        }
+      ]
+    },
+    {
+      "id": "line-18",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 82.08,
+      "end": 83.18,
+      "words": [
+        {
+          "text": "tailbone",
+          "start": 82.08,
+          "end": 82.32
+        },
+        {
+          "text": "rib",
+          "start": 82.32,
+          "end": 82.58
+        },
+        {
+          "text": "and",
+          "start": 82.58,
+          "end": 83.06
+        },
+        {
+          "text": "claw,",
+          "start": 83.06,
+          "end": 83.18
+        }
+      ]
+    },
+    {
+      "id": "line-19",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 83.3,
+      "end": 84.86,
+      "words": [
+        {
+          "text": "head",
+          "start": 83.3,
+          "end": 83.5
+        },
+        {
+          "text": "and",
+          "start": 83.5,
+          "end": 83.64
+        },
+        {
+          "text": "yaw",
+          "start": 83.64,
+          "end": 84.02
+        },
+        {
+          "text": "Yeah",
+          "start": 84.02,
+          "end": 84.86
+        }
+      ]
+    },
+    {
+      "id": "line-20",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 87.02,
+      "end": 88.94,
+      "words": [
+        {
+          "text": "And",
+          "start": 87.02,
+          "end": 88.42
+        },
+        {
+          "text": "time",
+          "start": 88.42,
+          "end": 88.94
+        }
+      ]
+    }
+  ]
+}

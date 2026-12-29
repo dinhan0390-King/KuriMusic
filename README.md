@@ -6,10 +6,11 @@
 
 👉 Tải bản mới nhất tại **[Releases / Latest (`KuriMusic.apk`)](https://github.com/dinhan0390-King/KuriMusic/releases/latest)**
 
-Cài đặt trực tiếp file **`KuriMusic.apk`** trên điện thoại Android (không cần internet khi phát vì toàn bộ 6 video HD >= 720p và lời bài hát đã được đóng gói sẵn bên trong app).
+Cài đặt trực tiếp file **`KuriMusic.apk`** trên điện thoại Android (không cần internet khi phát vì toàn bộ **19 bài hát HD >= 720p** và lời bài hát đã được đóng gói sẵn bên trong app).
 
-## Danh sách 6 bài hát HD (>= 720p) có sẵn
+## Danh sách 19 bài hát HD (>= 720p) có sẵn
 
+### 6 bài chọn lọc ban đầu
 1. **What Brave Engines Do** — Thomas & Yong Bao
 2. **Good as New** — Thomas, Percy, Carly & Sandy
 3. **Welcome to Sodor** — Thomas, Ashima & Friends
@@ -17,9 +18,24 @@ Cài đặt trực tiếp file **`KuriMusic.apk`** trên điện thoại Android
 5. **A Partner on the Rails** — Thomas & Diesel
 6. **I'm Gonna Chug** — Thomas & Diesel
 
+### 13 bài tách từ video tổng hợp 30 phút (`MxzkrntALY8`)
+7. **The Mail Delivery Song**
+8. **On My Own**
+9. **Secret Agents**
+10. **Feet, Tailbone, Ribs, and Claws**
+11. **Music is Everywhere**
+12. **What's Awesome About This Place**
+13. **Between You and Me**
+14. **The #1 Engine**
+15. **Everyone is Afraid a Little**
+16. **If I Was A Super Train**
+17. **Knights of the Turntable**
+18. **I Am Sure Feeling Lucky**
+19. **Chasing Rainbows**
+
 ## Tính năng nổi bật
 
-- **Bấm là hát ngay:** Mở app lên là thấy danh sách bài hát với ảnh bìa rõ nét, chạm vào bài nào là tự chạy ngay.
+- **Bấm là hát ngay:** Mở app lên là thấy danh sách 19 bài hát với ảnh bìa rõ nét và **thanh tìm kiếm nhanh**, chạm vào bài nào là tự chạy ngay.
 - **Tự chuyển bài tiếp theo** hoặc bật **Lặp lại 1 bài**, kèm nút **0.75x / 1x**, **±5s**, và **Dịu mắt** (giống KuriRead).
 - **3 hiệu ứng con trỏ 60fps:** 💨 Khói tàu (mặc định), 🪨 Đá trắng lăn, ⭐ Ngôi sao.
 - **Trình căn nhịp (Tap-to-Sync):** Tùy chỉnh lại nhịp từng chữ bằng phím `Space` hoặc chạm tay, lưu trực tiếp trên máy và xuất JSON.

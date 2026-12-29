@@ -1,5 +1,5 @@
-import React, { useRef, useState } from 'react';
-import { Moon, Music, Play, Plus, SlidersHorizontal, Upload } from 'lucide-react';
+import React, { useMemo, useRef, useState } from 'react';
+import { Moon, Music, Play, Plus, Search, SlidersHorizontal, Upload, X } from 'lucide-react';
 import type { SongData } from '../types/song';
 import { formatTime, hasLyricsOverride, parsePlainLyricsToLines } from '../data/songs';
 import { KuriMusicLogo } from './CursorIcon';
@@ -22,10 +22,21 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
   onAddLocalSong,
 }) => {
   const [showAddModal, setShowAddModal] = useState(false);
+  const [searchQuery, setSearchQuery] = useState('');
   const [newTitle, setNewTitle] = useState('');
   const [newLyrics, setNewLyrics] = useState('');
   const [selectedFile, setSelectedFile] = useState<File | null>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
+
+  const filteredSongs = useMemo(() => {
+    const q = searchQuery.trim().toLowerCase();
+    if (!q) return songs;
+    return songs.filter(
+      (s) =>
+        s.title.toLowerCase().includes(q) ||
+        s.subtitle.toLowerCase().includes(q),
+    );
+  }, [songs, searchQuery]);
 
   const handleCreateLocal = () => {
     if (!selectedFile) return;
@@ -74,8 +85,32 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
       </header>
 
       <div className="library-scroll">
+        {songs.length > 6 && (
+          <div className="search-box">
+            <Search size={16} className="search-icon" aria-hidden="true" />
+            <input
+              type="text"
+              className="search-input"
+              placeholder="Tìm bài hát..."
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              aria-label="Tìm bài hát"
+            />
+            {searchQuery && (
+              <button
+                type="button"
+                className="search-clear"
+                onClick={() => setSearchQuery('')}
+                aria-label="Xóa tìm kiếm"
+              >
+                <X size={15} />
+              </button>
+            )}
+          </div>
+        )}
+
         <div className="songs-grid">
-          {songs.map((song) => {
+          {filteredSongs.map((song) => {
             const customSynced = hasLyricsOverride(song.id);
             return (
               <article
@@ -132,6 +167,10 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
             );
           })}
         </div>
+
+        {songs.length > 6 && filteredSongs.length === 0 && (
+          <div className="search-empty">Không tìm thấy bài hát phù hợp với "{searchQuery}"</div>
+        )}
 
         <button type="button" className="add-song-card" onClick={() => setShowAddModal(true)}>
           <Plus size={22} color="#0284c7" />
