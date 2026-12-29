@@ -9,301 +9,390 @@
   "lines": [
     {
       "id": "line-1",
-      "speaker": "Thomas & Friends",
+      "speaker": "Nia",
       "speakerColor": "#fb923c",
-      "start": 11.47,
-      "end": 13.67,
+      "start": 11.28,
+      "end": 13.68,
       "words": [
         {
           "text": "Just",
-          "start": 11.47,
-          "end": 11.97
+          "start": 11.28,
+          "end": 11.92
         },
         {
           "text": "because",
-          "start": 11.97,
-          "end": 12.39
+          "start": 11.92,
+          "end": 12.4
         },
         {
           "text": "you've",
-          "start": 12.39,
-          "end": 12.77
+          "start": 12.4,
+          "end": 12.76
         },
         {
           "text": "been",
-          "start": 12.77,
-          "end": 12.89
+          "start": 12.76,
+          "end": 12.88
         },
         {
           "text": "here",
-          "start": 12.89,
-          "end": 13.11
+          "start": 12.88,
+          "end": 13.14
         },
         {
-          "text": "before,",
-          "start": 13.11,
-          "end": 13.67
+          "text": "before",
+          "start": 13.14,
+          "end": 13.68
         }
       ]
     },
     {
       "id": "line-2",
-      "speaker": "Thomas & Friends",
+      "speaker": "Nia",
       "speakerColor": "#fb923c",
-      "start": 14.05,
-      "end": 15.99,
+      "start": 13.68,
+      "end": 15.98,
       "words": [
         {
-          "text": "doesn't",
-          "start": 14.05,
-          "end": 14.33
+          "text": "Doesn't",
+          "start": 13.68,
+          "end": 14.32
         },
         {
           "text": "mean",
-          "start": 14.33,
-          "end": 14.57
+          "start": 14.32,
+          "end": 14.58
         },
         {
           "text": "that",
-          "start": 14.57,
-          "end": 14.85
+          "start": 14.58,
+          "end": 14.84
         },
         {
           "text": "you",
-          "start": 14.85,
-          "end": 15.05
+          "start": 14.84,
+          "end": 15.04
         },
         {
-          "text": "can't",
-          "start": 15.05,
-          "end": 15.43
+          "text": "can",
+          "start": 15.04,
+          "end": 15.36
         },
         {
           "text": "see",
-          "start": 15.43,
-          "end": 15.55
+          "start": 15.36,
+          "end": 15.54
         },
         {
-          "text": "more",
-          "start": 15.55,
-          "end": 15.99
+          "text": "more.",
+          "start": 15.54,
+          "end": 15.98
         }
       ]
     },
     {
       "id": "line-3",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 15.99,
-      "end": 17.33,
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 16.44,
+      "end": 17.3,
       "words": [
         {
           "text": "Pretend",
-          "start": 15.99,
-          "end": 16.51
+          "start": 16.44,
+          "end": 16.54
         },
         {
           "text": "you're",
-          "start": 16.51,
-          "end": 16.77
+          "start": 16.54,
+          "end": 16.78
         },
         {
           "text": "an",
-          "start": 16.77,
-          "end": 16.89
+          "start": 16.78,
+          "end": 16.88
         },
         {
-          "text": "explorer,",
-          "start": 16.83,
-          "end": 17.33
+          "text": "explorer",
+          "start": 16.88,
+          "end": 17.3
         }
       ]
     },
     {
       "id": "line-4",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 18.29,
-      "end": 20.87,
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 17.3,
+      "end": 20.14,
       "words": [
         {
-          "text": "and",
-          "start": 18.29,
-          "end": 18.49
+          "text": "And",
+          "start": 17.3,
+          "end": 18.48
         },
         {
-          "text": "fine",
-          "start": 18.49,
-          "end": 18.71
+          "text": "find",
+          "start": 18.48,
+          "end": 18.72
         },
         {
           "text": "wonders",
-          "start": 18.71,
-          "end": 19.01
+          "start": 18.72,
+          "end": 19.02
         },
         {
           "text": "around",
-          "start": 19.01,
-          "end": 19.39
+          "start": 19.02,
+          "end": 19.4
         },
         {
           "text": "each",
-          "start": 19.39,
-          "end": 19.65
+          "start": 19.4,
+          "end": 19.64
         },
         {
-          "text": "corner",
-          "start": 19.65,
-          "end": 20.15
-        },
-        {
-          "text": "Looked",
-          "start": 20.15,
-          "end": 20.87
+          "text": "corner.",
+          "start": 19.64,
+          "end": 20.14
         }
       ]
     },
     {
       "id": "line-5",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 20.87,
-      "end": 22.33,
+      "speaker": "Carly",
+      "speakerColor": "#fde047",
+      "start": 20.6,
+      "end": 22.3,
       "words": [
         {
+          "text": "Looked",
+          "start": 20.6,
+          "end": 20.92
+        },
+        {
           "text": "around,",
-          "start": 20.87,
-          "end": 21.07
+          "start": 20.92,
+          "end": 21.1
         },
         {
           "text": "what",
-          "start": 21.37,
-          "end": 21.53
+          "start": 21.42,
+          "end": 21.54
         },
         {
           "text": "did",
-          "start": 21.53,
-          "end": 21.67
+          "start": 21.54,
+          "end": 21.7
         },
         {
           "text": "I",
-          "start": 21.67,
-          "end": 21.87
+          "start": 21.7,
+          "end": 21.88
         },
         {
           "text": "find?",
-          "start": 21.87,
-          "end": 22.33
+          "start": 21.88,
+          "end": 22.3
         }
       ]
     },
     {
       "id": "line-6",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 22.81,
-      "end": 25.17,
+      "speaker": "Carly",
+      "speakerColor": "#fde047",
+      "start": 22.8,
+      "end": 24.5,
       "words": [
         {
           "text": "Pretty",
-          "start": 22.81,
-          "end": 22.93
+          "start": 22.8,
+          "end": 22.9
         },
         {
           "text": "flowers",
-          "start": 22.89,
-          "end": 23.41
+          "start": 22.9,
+          "end": 23.4
         },
         {
-          "text": "screwing",
-          "start": 23.41,
-          "end": 23.85
+          "text": "growing",
+          "start": 23.4,
+          "end": 23.74
         },
         {
           "text": "on",
-          "start": 23.85,
-          "end": 24.03
+          "start": 23.74,
+          "end": 24.02
         },
         {
           "text": "a",
-          "start": 24.03,
-          "end": 24.15
+          "start": 24.02,
+          "end": 24.16
         },
         {
-          "text": "vine",
-          "start": 24.15,
-          "end": 24.55
-        },
-        {
-          "text": "You'll",
-          "start": 24.55,
-          "end": 25.17
+          "text": "vine!",
+          "start": 24.16,
+          "end": 24.5
         }
       ]
     },
     {
       "id": "line-7",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 25.17,
-      "end": 26.11,
+      "speaker": "Thomas/Nia/Diesel/Carly/Sandy",
+      "speakerColor": "#38bdf8",
+      "start": 24.5,
+      "end": 28.88,
       "words": [
         {
-          "text": "see",
-          "start": 25.17,
-          "end": 25.51
+          "text": "You'll",
+          "start": 24.5,
+          "end": 25.1
         },
         {
-          "text": "you",
-          "start": 25.51,
-          "end": 26.11
+          "text": "see",
+          "start": 25.1,
+          "end": 25.48
+        },
+        {
+          "text": "beauty",
+          "start": 25.48,
+          "end": 26.46
+        },
+        {
+          "text": "can",
+          "start": 26.46,
+          "end": 27.3
+        },
+        {
+          "text": "be",
+          "start": 27.3,
+          "end": 27.62
+        },
+        {
+          "text": "in",
+          "start": 27.62,
+          "end": 27.94
+        },
+        {
+          "text": "any",
+          "start": 27.94,
+          "end": 28.32
+        },
+        {
+          "text": "space!",
+          "start": 28.32,
+          "end": 28.88
         }
       ]
     },
     {
       "id": "line-8",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 29.09,
-      "end": 30.73,
+      "speaker": "Thomas/Nia/Diesel/Carly/Sandy",
+      "speakerColor": "#38bdf8",
+      "start": 28.88,
+      "end": 33.08,
       "words": [
         {
-          "text": "just",
-          "start": 29.09,
-          "end": 29.51
+          "text": "Just",
+          "start": 28.88,
+          "end": 29.48
         },
         {
           "text": "ask",
-          "start": 29.51,
-          "end": 29.75
+          "start": 29.48,
+          "end": 29.78
         },
         {
           "text": "what's",
-          "start": 29.75,
-          "end": 30.17
+          "start": 29.78,
+          "end": 30.18
         },
         {
           "text": "awesome",
-          "start": 30.17,
-          "end": 30.73
+          "start": 30.18,
+          "end": 31.04
+        },
+        {
+          "text": "about",
+          "start": 31.04,
+          "end": 31.96
+        },
+        {
+          "text": "this",
+          "start": 31.96,
+          "end": 32.58
+        },
+        {
+          "text": "place?",
+          "start": 32.58,
+          "end": 33.08
         }
       ]
     },
     {
       "id": "line-9",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 35.98,
-      "end": 37.5,
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 33.08,
+      "end": 35.42,
       "words": [
         {
-          "text": "Stray",
-          "start": 35.98,
-          "end": 36.48
+          "text": "Just",
+          "start": 33.08,
+          "end": 33.74
+        },
+        {
+          "text": "how",
+          "start": 33.74,
+          "end": 33.96
+        },
+        {
+          "text": "cool",
+          "start": 33.96,
+          "end": 34.2
+        },
+        {
+          "text": "is",
+          "start": 34.2,
+          "end": 34.42
+        },
+        {
+          "text": "that",
+          "start": 34.42,
+          "end": 34.64
+        },
+        {
+          "text": "big",
+          "start": 34.64,
+          "end": 34.88
+        },
+        {
+          "text": "boulder",
+          "start": 34.88,
+          "end": 35.42
+        }
+      ]
+    },
+    {
+      "id": "line-10",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 35.42,
+      "end": 38.02,
+      "words": [
+        {
+          "text": "Heading",
+          "start": 35.42,
+          "end": 36.06
+        },
+        {
+          "text": "straight",
+          "start": 36.06,
+          "end": 36.42
         },
         {
           "text": "for",
-          "start": 36.48,
+          "start": 36.42,
           "end": 36.78
         },
         {
@@ -315,43 +404,34 @@
           "text": "shoulder,",
           "start": 37.08,
           "end": 37.5
-        }
-      ]
-    },
-    {
-      "id": "line-10",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 37.56,
-      "end": 38.04,
-      "words": [
+        },
         {
-          "text": "whoa!",
-          "start": 37.56,
-          "end": 38.04
+          "text": "WOAH!",
+          "start": 37.5,
+          "end": 38.02
         }
       ]
     },
     {
       "id": "line-11",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
+      "speaker": "Sandy",
+      "speakerColor": "#facc15",
       "start": 38.18,
-      "end": 39.02,
+      "end": 39.74,
       "words": [
         {
           "text": "It",
           "start": 38.18,
-          "end": 38.3
+          "end": 38.28
         },
         {
           "text": "might",
-          "start": 38.24,
-          "end": 38.36
+          "start": 38.28,
+          "end": 38.38
         },
         {
           "text": "take",
-          "start": 38.36,
+          "start": 38.38,
           "end": 38.62
         },
         {
@@ -360,66 +440,125 @@
           "end": 38.82
         },
         {
-          "text": "bit,",
+          "text": "bit",
           "start": 38.82,
-          "end": 39.02
+          "end": 39.06
+        },
+        {
+          "text": "of",
+          "start": 39.06,
+          "end": 39.24
+        },
+        {
+          "text": "practice",
+          "start": 39.24,
+          "end": 39.74
         }
       ]
     },
     {
       "id": "line-12",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 42.58,
-      "end": 44.98,
+      "speaker": "Sandy",
+      "speakerColor": "#facc15",
+      "start": 39.74,
+      "end": 41.94,
       "words": [
         {
-          "text": "flowers",
-          "start": 42.58,
-          "end": 42.78
+          "text": "But",
+          "start": 39.74,
+          "end": 40.24
         },
         {
-          "text": "look",
-          "start": 42.78,
-          "end": 43.02
+          "text": "you",
+          "start": 40.24,
+          "end": 40.44
+        },
+        {
+          "text": "might",
+          "start": 40.44,
+          "end": 40.62
         },
         {
           "text": "just",
-          "start": 43.02,
-          "end": 43.34
+          "start": 40.62,
+          "end": 40.92
         },
         {
-          "text": "like",
-          "start": 43.34,
-          "end": 43.68
+          "text": "find",
+          "start": 40.92,
+          "end": 41.2
         },
         {
-          "text": "oranges",
-          "start": 43.68,
-          "end": 44.14
+          "text": "a",
+          "start": 41.2,
+          "end": 41.48
         },
         {
-          "text": "Diesel,",
-          "start": 44.14,
-          "end": 44.98
+          "text": "cactus!",
+          "start": 41.48,
+          "end": 41.94
         }
       ]
     },
     {
       "id": "line-13",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 45.26,
-      "end": 47.56,
+      "speaker": "Diesel",
+      "speakerColor": "#94a3b8",
+      "start": 41.94,
+      "end": 44.16,
       "words": [
+        {
+          "text": "These",
+          "start": 41.94,
+          "end": 42.44
+        },
+        {
+          "text": "flowers",
+          "start": 42.44,
+          "end": 42.76
+        },
+        {
+          "text": "look",
+          "start": 42.76,
+          "end": 43.04
+        },
+        {
+          "text": "just",
+          "start": 43.04,
+          "end": 43.34
+        },
+        {
+          "text": "like",
+          "start": 43.34,
+          "end": 43.7
+        },
+        {
+          "text": "oranges!",
+          "start": 43.7,
+          "end": 44.16
+        }
+      ]
+    },
+    {
+      "id": "line-14",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 44.16,
+      "end": 46.46,
+      "words": [
+        {
+          "text": "Diesel,",
+          "start": 44.16,
+          "end": 44.98
+        },
         {
           "text": "nothing",
           "start": 45.26,
-          "end": 45.5
+          "end": 45.48
         },
         {
           "text": "rhymes",
-          "start": 45.5,
+          "start": 45.48,
           "end": 45.82
         },
         {
@@ -428,95 +567,159 @@
           "end": 45.96
         },
         {
-          "text": "oranges",
+          "text": "oranges.",
           "start": 45.96,
-          "end": 46.44
-        },
-        {
-          "text": "You'll",
-          "start": 46.44,
-          "end": 46.96
-        },
-        {
-          "text": "see",
-          "start": 46.96,
-          "end": 47.18
-        },
-        {
-          "text": "they're",
-          "start": 47.18,
-          "end": 47.56
-        }
-      ]
-    },
-    {
-      "id": "line-14",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 47.56,
-      "end": 48.0,
-      "words": [
-        {
-          "text": "wondering",
-          "start": 47.56,
-          "end": 48.0
+          "end": 46.46
         }
       ]
     },
     {
       "id": "line-15",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 72.58,
-      "end": 74.76,
+      "speaker": "Thomas/Nia/Diesel/Carly/Sandy",
+      "speakerColor": "#38bdf8",
+      "start": 46.46,
+      "end": 50.68,
       "words": [
         {
-          "text": "Just",
-          "start": 72.58,
-          "end": 72.96
+          "text": "You'll",
+          "start": 46.46,
+          "end": 46.92
         },
         {
-          "text": "because",
-          "start": 72.96,
-          "end": 73.46
+          "text": "see",
+          "start": 46.92,
+          "end": 47.107
         },
         {
-          "text": "you've",
-          "start": 73.46,
-          "end": 73.76
+          "text": "there",
+          "start": 47.107,
+          "end": 47.293
         },
         {
-          "text": "been",
-          "start": 73.76,
-          "end": 73.9
+          "text": "are",
+          "start": 47.293,
+          "end": 47.48
         },
         {
-          "text": "here",
-          "start": 73.9,
-          "end": 74.2
+          "text": "wonders",
+          "start": 47.48,
+          "end": 48.18
         },
         {
-          "text": "before,",
-          "start": 74.2,
-          "end": 74.76
+          "text": "all",
+          "start": 48.18,
+          "end": 49.4
+        },
+        {
+          "text": "around",
+          "start": 49.4,
+          "end": 50.02
+        },
+        {
+          "text": "you!",
+          "start": 50.02,
+          "end": 50.68
         }
       ]
     },
     {
       "id": "line-16",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 75.04,
-      "end": 77.0,
+      "speaker": "Thomas/Nia/Diesel/Carly/Sandy",
+      "speakerColor": "#38bdf8",
+      "start": 50.68,
+      "end": 55.2,
       "words": [
         {
-          "text": "doesn't",
-          "start": 75.04,
-          "end": 75.36
+          "text": "Just",
+          "start": 50.68,
+          "end": 51.26
+        },
+        {
+          "text": "ask",
+          "start": 51.26,
+          "end": 51.6
+        },
+        {
+          "text": "what's",
+          "start": 51.6,
+          "end": 52.02
+        },
+        {
+          "text": "awesome",
+          "start": 52.02,
+          "end": 52.82
+        },
+        {
+          "text": "about",
+          "start": 52.82,
+          "end": 53.72
+        },
+        {
+          "text": "this",
+          "start": 53.72,
+          "end": 54.44
+        },
+        {
+          "text": "place?",
+          "start": 54.44,
+          "end": 55.2
+        }
+      ]
+    },
+    {
+      "id": "line-17",
+      "speaker": "Nia",
+      "speakerColor": "#fb923c",
+      "start": 72.36,
+      "end": 74.76,
+      "words": [
+        {
+          "text": "Just",
+          "start": 72.36,
+          "end": 72.96
+        },
+        {
+          "text": "because",
+          "start": 72.96,
+          "end": 73.42
+        },
+        {
+          "text": "you've",
+          "start": 73.42,
+          "end": 73.8
+        },
+        {
+          "text": "been",
+          "start": 73.8,
+          "end": 73.9
+        },
+        {
+          "text": "here",
+          "start": 73.9,
+          "end": 74.16
+        },
+        {
+          "text": "before",
+          "start": 74.16,
+          "end": 74.76
+        }
+      ]
+    },
+    {
+      "id": "line-18",
+      "speaker": "Nia",
+      "speakerColor": "#fb923c",
+      "start": 74.76,
+      "end": 77.02,
+      "words": [
+        {
+          "text": "Doesn't",
+          "start": 74.76,
+          "end": 75.32
         },
         {
           "text": "mean",
-          "start": 75.36,
+          "start": 75.32,
           "end": 75.6
         },
         {
@@ -527,109 +730,109 @@
         {
           "text": "you",
           "start": 75.88,
-          "end": 76.08
+          "end": 76.06
         },
         {
-          "text": "can't",
-          "start": 76.08,
-          "end": 76.42
+          "text": "can",
+          "start": 76.06,
+          "end": 76.38
         },
         {
           "text": "see",
-          "start": 76.42,
-          "end": 76.6
+          "start": 76.38,
+          "end": 76.58
         },
         {
-          "text": "more",
-          "start": 76.6,
-          "end": 77.0
-        }
-      ]
-    },
-    {
-      "id": "line-17",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 77.0,
-      "end": 78.36,
-      "words": [
-        {
-          "text": "Pretend",
-          "start": 77.0,
-          "end": 77.56
-        },
-        {
-          "text": "you're",
-          "start": 77.56,
-          "end": 77.84
-        },
-        {
-          "text": "an",
-          "start": 77.84,
-          "end": 77.96
-        },
-        {
-          "text": "explorer",
-          "start": 77.9,
-          "end": 78.36
-        }
-      ]
-    },
-    {
-      "id": "line-18",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 79.0,
-      "end": 81.88,
-      "words": [
-        {
-          "text": "And",
-          "start": 79.0,
-          "end": 79.52
-        },
-        {
-          "text": "find",
-          "start": 79.52,
-          "end": 79.76
-        },
-        {
-          "text": "wonders",
-          "start": 79.76,
-          "end": 80.04
-        },
-        {
-          "text": "around",
-          "start": 80.04,
-          "end": 80.4
-        },
-        {
-          "text": "each",
-          "start": 80.4,
-          "end": 80.66
-        },
-        {
-          "text": "corner",
-          "start": 80.66,
-          "end": 81.22
-        },
-        {
-          "text": "Looked",
-          "start": 81.22,
-          "end": 81.88
+          "text": "more.",
+          "start": 76.58,
+          "end": 77.02
         }
       ]
     },
     {
       "id": "line-19",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 81.88,
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 77.3,
+      "end": 78.34,
+      "words": [
+        {
+          "text": "Pretend",
+          "start": 77.3,
+          "end": 77.54
+        },
+        {
+          "text": "you're",
+          "start": 77.54,
+          "end": 77.82
+        },
+        {
+          "text": "an",
+          "start": 77.82,
+          "end": 77.92
+        },
+        {
+          "text": "explorer",
+          "start": 77.92,
+          "end": 78.34
+        }
+      ]
+    },
+    {
+      "id": "line-20",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 78.34,
+      "end": 81.18,
+      "words": [
+        {
+          "text": "And",
+          "start": 78.34,
+          "end": 79.5
+        },
+        {
+          "text": "find",
+          "start": 79.5,
+          "end": 79.74
+        },
+        {
+          "text": "wonders",
+          "start": 79.74,
+          "end": 80.04
+        },
+        {
+          "text": "around",
+          "start": 80.04,
+          "end": 80.42
+        },
+        {
+          "text": "each",
+          "start": 80.42,
+          "end": 80.66
+        },
+        {
+          "text": "corner.",
+          "start": 80.66,
+          "end": 81.18
+        }
+      ]
+    },
+    {
+      "id": "line-21",
+      "speaker": "Carly",
+      "speakerColor": "#fde047",
+      "start": 81.52,
       "end": 83.36,
       "words": [
         {
+          "text": "Looked",
+          "start": 81.52,
+          "end": 81.84
+        },
+        {
           "text": "around,",
-          "start": 81.88,
-          "end": 82.12
+          "start": 81.84,
+          "end": 82.1
         },
         {
           "text": "what",
@@ -644,30 +847,30 @@
         {
           "text": "I",
           "start": 82.72,
-          "end": 82.92
+          "end": 82.9
         },
         {
           "text": "find?",
-          "start": 82.92,
+          "start": 82.9,
           "end": 83.36
         }
       ]
     },
     {
-      "id": "line-20",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 83.82,
-      "end": 86.18,
+      "id": "line-22",
+      "speaker": "Carly",
+      "speakerColor": "#fde047",
+      "start": 83.8,
+      "end": 85.52,
       "words": [
         {
           "text": "Pretty",
-          "start": 83.82,
-          "end": 83.94
+          "start": 83.8,
+          "end": 83.92
         },
         {
           "text": "flowers",
-          "start": 83.9,
+          "start": 83.92,
           "end": 84.44
         },
         {
@@ -686,140 +889,356 @@
           "end": 85.18
         },
         {
-          "text": "vine",
+          "text": "vine!",
           "start": 85.18,
-          "end": 85.58
-        },
-        {
-          "text": "You'll",
-          "start": 85.58,
-          "end": 86.18
-        }
-      ]
-    },
-    {
-      "id": "line-21",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 86.18,
-      "end": 90.5,
-      "words": [
-        {
-          "text": "see",
-          "start": 86.18,
-          "end": 86.54
-        },
-        {
-          "text": "beauty",
-          "start": 86.54,
-          "end": 87.46
-        },
-        {
-          "text": "Candy",
-          "start": 87.46,
-          "end": 88.36
-        },
-        {
-          "text": "in",
-          "start": 88.36,
-          "end": 88.9
-        },
-        {
-          "text": "any",
-          "start": 88.9,
-          "end": 89.36
-        },
-        {
-          "text": "place",
-          "start": 89.36,
-          "end": 89.84
-        },
-        {
-          "text": "Just",
-          "start": 89.84,
-          "end": 90.5
-        }
-      ]
-    },
-    {
-      "id": "line-22",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 90.5,
-      "end": 91.38,
-      "words": [
-        {
-          "text": "ask",
-          "start": 90.5,
-          "end": 90.8
-        },
-        {
-          "text": "what's",
-          "start": 90.8,
-          "end": 91.12
-        },
-        {
-          "text": "on",
-          "start": 91.12,
-          "end": 91.38
+          "end": 85.52
         }
       ]
     },
     {
       "id": "line-23",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 94.93,
-      "end": 96.11,
+      "speaker": "Thomas/Nia/Diesel/Carly/Sandy",
+      "speakerColor": "#38bdf8",
+      "start": 86.02,
+      "end": 89.86,
       "words": [
         {
-          "text": "Dick",
-          "start": 94.93,
-          "end": 95.15
+          "text": "You'll",
+          "start": 86.02,
+          "end": 86.24
         },
         {
-          "text": "just",
-          "start": 95.15,
-          "end": 95.43
+          "text": "see",
+          "start": 86.24,
+          "end": 86.5
         },
         {
-          "text": "might",
-          "start": 95.43,
-          "end": 95.67
+          "text": "beauty",
+          "start": 86.5,
+          "end": 87.48
         },
         {
-          "text": "deny",
-          "start": 95.67,
-          "end": 96.11
+          "text": "can",
+          "start": 87.48,
+          "end": 88.32
+        },
+        {
+          "text": "be",
+          "start": 88.32,
+          "end": 88.64
+        },
+        {
+          "text": "in",
+          "start": 88.64,
+          "end": 88.94
+        },
+        {
+          "text": "any",
+          "start": 88.94,
+          "end": 89.36
+        },
+        {
+          "text": "space!",
+          "start": 89.36,
+          "end": 89.86
         }
       ]
     },
     {
       "id": "line-24",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 98.89,
-      "end": 100.45,
+      "speaker": "Thomas/Nia/Diesel/Carly/Sandy",
+      "speakerColor": "#38bdf8",
+      "start": 90.22,
+      "end": 94.14,
       "words": [
         {
-          "text": "Much",
-          "start": 98.89,
-          "end": 99.19
+          "text": "Just",
+          "start": 90.22,
+          "end": 90.52
+        },
+        {
+          "text": "ask",
+          "start": 90.52,
+          "end": 90.8
+        },
+        {
+          "text": "what's",
+          "start": 90.8,
+          "end": 91.18
+        },
+        {
+          "text": "awesome",
+          "start": 91.18,
+          "end": 92.08
+        },
+        {
+          "text": "about",
+          "start": 92.08,
+          "end": 92.94
+        },
+        {
+          "text": "this",
+          "start": 92.94,
+          "end": 93.62
+        },
+        {
+          "text": "place?",
+          "start": 93.62,
+          "end": 94.14
+        }
+      ]
+    },
+    {
+      "id": "line-25",
+      "speaker": "Nia",
+      "speakerColor": "#fb923c",
+      "start": 94.86,
+      "end": 96.66,
+      "words": [
+        {
+          "text": "Magic",
+          "start": 94.86,
+          "end": 95.02
+        },
+        {
+          "text": "just",
+          "start": 95.02,
+          "end": 95.4
+        },
+        {
+          "text": "might",
+          "start": 95.4,
+          "end": 95.66
+        },
+        {
+          "text": "me",
+          "start": 95.66,
+          "end": 95.92
+        },
+        {
+          "text": "magnified.",
+          "start": 95.92,
+          "end": 96.66
+        }
+      ]
+    },
+    {
+      "id": "line-26",
+      "speaker": "Nia",
+      "speakerColor": "#fb923c",
+      "start": 96.88,
+      "end": 98.76,
+      "words": [
+        {
+          "text": "Gotta",
+          "start": 96.88,
+          "end": 97.04
+        },
+        {
+          "text": "keep",
+          "start": 97.04,
+          "end": 97.26
+        },
+        {
+          "text": "your",
+          "start": 97.26,
+          "end": 97.56
+        },
+        {
+          "text": "eyes",
+          "start": 97.56,
+          "end": 97.9
+        },
+        {
+          "text": "open",
+          "start": 97.9,
+          "end": 98.34
+        },
+        {
+          "text": "wide!",
+          "start": 98.34,
+          "end": 98.76
+        }
+      ]
+    },
+    {
+      "id": "line-27",
+      "speaker": "Carly",
+      "speakerColor": "#fde047",
+      "start": 98.94,
+      "end": 100.38,
+      "words": [
+        {
+          "text": "So",
+          "start": 98.94,
+          "end": 99.04
+        },
+        {
+          "text": "much",
+          "start": 99.04,
+          "end": 99.2
         },
         {
           "text": "beauty",
-          "start": 99.19,
-          "end": 99.59
+          "start": 99.2,
+          "end": 99.62
         },
         {
-          "text": "ends",
-          "start": 99.59,
-          "end": 99.93
+          "text": "and",
+          "start": 99.62,
+          "end": 99.88
         },
         {
-          "text": "everywhere",
-          "start": 99.93,
-          "end": 100.45
+          "text": "everywhere!",
+          "start": 99.88,
+          "end": 100.38
+        }
+      ]
+    },
+    {
+      "id": "line-28",
+      "speaker": "Sandy",
+      "speakerColor": "#facc15",
+      "start": 100.53,
+      "end": 102.88,
+      "words": [
+        {
+          "text": "How'd",
+          "start": 100.53,
+          "end": 100.89
+        },
+        {
+          "text": "we",
+          "start": 101.18,
+          "end": 101.28
+        },
+        {
+          "text": "not",
+          "start": 101.28,
+          "end": 101.46
+        },
+        {
+          "text": "know",
+          "start": 101.46,
+          "end": 101.8
+        },
+        {
+          "text": "that",
+          "start": 101.8,
+          "end": 102.1
+        },
+        {
+          "text": "it",
+          "start": 102.1,
+          "end": 102.28
+        },
+        {
+          "text": "was",
+          "start": 102.28,
+          "end": 102.46
+        },
+        {
+          "text": "there!",
+          "start": 102.46,
+          "end": 102.88
+        }
+      ]
+    },
+    {
+      "id": "line-29",
+      "speaker": "Thomas/Nia/Diesel/Carly/Sandy",
+      "speakerColor": "#38bdf8",
+      "start": 102.88,
+      "end": 107.06,
+      "words": [
+        {
+          "text": "You'll",
+          "start": 102.88,
+          "end": 103.66
+        },
+        {
+          "text": "see",
+          "start": 103.66,
+          "end": 103.9
+        },
+        {
+          "text": "when",
+          "start": 103.9,
+          "end": 104.18
+        },
+        {
+          "text": "you",
+          "start": 104.18,
+          "end": 104.58
+        },
+        {
+          "text": "look",
+          "start": 104.58,
+          "end": 105.06
+        },
+        {
+          "text": "a",
+          "start": 105.06,
+          "end": 105.8
+        },
+        {
+          "text": "little",
+          "start": 105.8,
+          "end": 106.16
+        },
+        {
+          "text": "differently!",
+          "start": 106.16,
+          "end": 107.06
+        }
+      ]
+    },
+    {
+      "id": "line-30",
+      "speaker": "Thomas/Nia/Diesel/Carly/Sandy",
+      "speakerColor": "#38bdf8",
+      "start": 107.48,
+      "end": 112.12,
+      "words": [
+        {
+          "text": "Just",
+          "start": 107.48,
+          "end": 107.96
+        },
+        {
+          "text": "ask",
+          "start": 107.96,
+          "end": 108.26
+        },
+        {
+          "text": "what's",
+          "start": 108.26,
+          "end": 108.78
+        },
+        {
+          "text": "awesome",
+          "start": 108.78,
+          "end": 109.42
+        },
+        {
+          "text": "right",
+          "start": 109.42,
+          "end": 110.58
+        },
+        {
+          "text": "next",
+          "start": 110.58,
+          "end": 111.12
+        },
+        {
+          "text": "to",
+          "start": 111.12,
+          "end": 111.62
+        },
+        {
+          "text": "me?",
+          "start": 111.62,
+          "end": 112.12
         }
       ]
     }

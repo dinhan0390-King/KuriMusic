@@ -4,6 +4,8 @@ dist/
 .DS_Store
 Thumbs.db
 scripts/raw_*
+scripts/whisper_cache/
+scripts/wiki_cache/
 *.log
 KuriMusic.apk
 android/app/build/

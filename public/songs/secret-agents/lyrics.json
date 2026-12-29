@@ -9,14 +9,14 @@
   "lines": [
     {
       "id": "line-1",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#a78bfa",
-      "start": 1.36,
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 1.34,
       "end": 3.6,
       "words": [
         {
           "text": "Secret",
-          "start": 1.36,
+          "start": 1.34,
           "end": 2.1
         },
         {
@@ -32,35 +32,35 @@
         {
           "text": "the",
           "start": 3.04,
-          "end": 3.28
+          "end": 3.26
         },
         {
-          "text": "dark.",
-          "start": 3.28,
+          "text": "dark",
+          "start": 3.26,
           "end": 3.6
         }
       ]
     },
     {
       "id": "line-2",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#a78bfa",
-      "start": 4.14,
-      "end": 5.88,
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 3.6,
+      "end": 5.9,
       "words": [
         {
           "text": "It's",
-          "start": 4.14,
+          "start": 3.6,
           "end": 4.48
         },
         {
           "text": "where",
           "start": 4.48,
-          "end": 4.76
+          "end": 4.78
         },
         {
           "text": "they",
-          "start": 4.76,
+          "start": 4.78,
           "end": 5.02
         },
         {
@@ -74,46 +74,37 @@
           "end": 5.54
         },
         {
-          "text": "mark.",
+          "text": "mark",
           "start": 5.54,
-          "end": 5.88
+          "end": 5.9
         }
       ]
     },
     {
       "id": "line-3",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#a78bfa",
-      "start": 6.46,
-      "end": 7.04,
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 5.9,
+      "end": 8.16,
       "words": [
         {
           "text": "In",
-          "start": 6.46,
-          "end": 6.58
+          "start": 5.9,
+          "end": 6.48
         },
         {
           "text": "the",
-          "start": 6.52,
+          "start": 6.48,
           "end": 6.68
         },
         {
           "text": "dark,",
           "start": 6.68,
           "end": 7.04
-        }
-      ]
-    },
-    {
-      "id": "line-4",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#a78bfa",
-      "start": 7.3,
-      "end": 8.16,
-      "words": [
+        },
         {
           "text": "in",
-          "start": 7.3,
+          "start": 7.16,
           "end": 7.6
         },
         {
@@ -122,61 +113,61 @@
           "end": 7.78
         },
         {
-          "text": "night,",
+          "text": "night",
           "start": 7.78,
           "end": 8.16
         }
       ]
     },
     {
-      "id": "line-5",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#a78bfa",
-      "start": 8.42,
+      "id": "line-4",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 8.16,
       "end": 10.6,
       "words": [
         {
-          "text": "there",
-          "start": 8.42,
-          "end": 8.72
+          "text": "There",
+          "start": 8.16,
+          "end": 8.7
         },
         {
           "text": "are",
-          "start": 8.72,
-          "end": 8.94
+          "start": 8.7,
+          "end": 8.92
         },
         {
           "text": "cool",
-          "start": 8.94,
-          "end": 9.32
+          "start": 8.92,
+          "end": 9.3
         },
         {
           "text": "things",
-          "start": 9.32,
-          "end": 9.6
+          "start": 9.3,
+          "end": 9.62
         },
         {
           "text": "to",
-          "start": 9.6,
-          "end": 9.86
+          "start": 9.62,
+          "end": 9.88
         },
         {
-          "text": "uncover.",
-          "start": 9.86,
+          "text": "uncover",
+          "start": 9.88,
           "end": 10.6
         }
       ]
     },
     {
-      "id": "line-6",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#a78bfa",
-      "start": 11.88,
-      "end": 13.9,
+      "id": "line-5",
+      "speaker": "Thomas/Percy",
+      "speakerColor": "#38bdf8",
+      "start": 11.44,
+      "end": 14.775,
       "words": [
         {
           "text": "In",
-          "start": 11.88,
+          "start": 11.44,
           "end": 12.2
         },
         {
@@ -187,353 +178,390 @@
         {
           "text": "dark,",
           "start": 12.48,
-          "end": 13.9
+          "end": 13.125
+        },
+        {
+          "text": "out",
+          "start": 13.125,
+          "end": 13.485
+        },
+        {
+          "text": "of",
+          "start": 13.77,
+          "end": 14.13
+        },
+        {
+          "text": "sight!",
+          "start": 14.415,
+          "end": 14.775
         }
       ]
     },
     {
-      "id": "line-7",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#a78bfa",
-      "start": 13.92,
-      "end": 15.04,
+      "id": "line-6",
+      "speaker": "Thomas/Percy",
+      "speakerColor": "#38bdf8",
+      "start": 15.06,
+      "end": 17.3,
       "words": [
         {
-          "text": "outside,",
-          "start": 13.92,
-          "end": 15.04
-        }
-      ]
-    },
-    {
-      "id": "line-8",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#a78bfa",
-      "start": 15.76,
-      "end": 17.28,
-      "words": [
-        {
-          "text": "what",
-          "start": 15.76,
+          "text": "What",
+          "start": 15.06,
           "end": 15.92
         },
         {
           "text": "will",
           "start": 15.92,
-          "end": 16.44
+          "end": 16.4
         },
         {
           "text": "we",
-          "start": 16.44,
+          "start": 16.4,
           "end": 16.8
         },
         {
           "text": "discover?",
           "start": 16.8,
-          "end": 17.28
+          "end": 17.3
+        }
+      ]
+    },
+    {
+      "id": "line-7",
+      "speaker": "Percy",
+      "speakerColor": "#4ade80",
+      "start": 20.6,
+      "end": 23.34,
+      "words": [
+        {
+          "text": "In",
+          "start": 20.6,
+          "end": 21.36
+        },
+        {
+          "text": "the",
+          "start": 21.36,
+          "end": 21.56
+        },
+        {
+          "text": "dark,",
+          "start": 21.56,
+          "end": 21.9
+        },
+        {
+          "text": "in",
+          "start": 22.36,
+          "end": 22.46
+        },
+        {
+          "text": "the",
+          "start": 22.46,
+          "end": 22.68
+        },
+        {
+          "text": "night",
+          "start": 22.68,
+          "end": 23.34
+        }
+      ]
+    },
+    {
+      "id": "line-8",
+      "speaker": "Percy",
+      "speakerColor": "#4ade80",
+      "start": 23.34,
+      "end": 25.36,
+      "words": [
+        {
+          "text": "Strangy",
+          "start": 23.34,
+          "end": 24.54
+        },
+        {
+          "text": "things",
+          "start": 24.54,
+          "end": 24.76
+        },
+        {
+          "text": "get",
+          "start": 24.76,
+          "end": 24.98
+        },
+        {
+          "text": "stranger",
+          "start": 24.98,
+          "end": 25.36
         }
       ]
     },
     {
       "id": "line-9",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#a78bfa",
-      "start": 22.31,
-      "end": 23.09,
+      "speaker": "Percy",
+      "speakerColor": "#4ade80",
+      "start": 25.36,
+      "end": 27.455,
       "words": [
         {
-          "text": "In",
-          "start": 22.31,
-          "end": 22.47
+          "text": "With",
+          "start": 25.36,
+          "end": 25.8
         },
         {
-          "text": "the",
-          "start": 22.47,
-          "end": 22.67
+          "text": "a",
+          "start": 25.8,
+          "end": 26.0
         },
         {
-          "text": "night,",
-          "start": 22.67,
-          "end": 23.09
+          "text": "friend,",
+          "start": 26.0,
+          "end": 26.365
+        },
+        {
+          "text": "it's",
+          "start": 26.365,
+          "end": 26.725
+        },
+        {
+          "text": "all",
+          "start": 26.73,
+          "end": 27.09
+        },
+        {
+          "text": "right",
+          "start": 27.095,
+          "end": 27.455
         }
       ]
     },
     {
       "id": "line-10",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#a78bfa",
-      "start": 24.23,
-      "end": 26.39,
+      "speaker": "Percy",
+      "speakerColor": "#4ade80",
+      "start": 27.46,
+      "end": 30.34,
       "words": [
         {
-          "text": "he",
-          "start": 24.23,
-          "end": 24.35
+          "text": "We",
+          "start": 27.46,
+          "end": 28.1
         },
         {
-          "text": "thinks",
-          "start": 24.29,
-          "end": 24.73
+          "text": "can",
+          "start": 28.1,
+          "end": 28.34
         },
         {
-          "text": "a",
-          "start": 24.73,
-          "end": 24.97
+          "text": "bravely",
+          "start": 28.34,
+          "end": 29.0
         },
         {
-          "text": "stranger",
-          "start": 24.97,
-          "end": 25.35
+          "text": "face",
+          "start": 29.0,
+          "end": 29.3
         },
         {
-          "text": "with",
-          "start": 25.35,
-          "end": 25.79
+          "text": "the",
+          "start": 29.3,
+          "end": 29.54
         },
         {
-          "text": "a",
-          "start": 25.79,
-          "end": 25.95
-        },
-        {
-          "text": "friend",
-          "start": 25.95,
-          "end": 26.39
+          "text": "danger",
+          "start": 29.54,
+          "end": 30.34
         }
       ]
     },
     {
       "id": "line-11",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#a78bfa",
-      "start": 26.39,
-      "end": 27.45,
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 31.22,
+      "end": 33.32,
       "words": [
         {
-          "text": "is",
-          "start": 26.39,
-          "end": 26.97
+          "text": "In",
+          "start": 31.22,
+          "end": 31.58
         },
         {
-          "text": "alright.",
-          "start": 26.97,
-          "end": 27.45
+          "text": "the",
+          "start": 31.58,
+          "end": 31.82
+        },
+        {
+          "text": "dark,",
+          "start": 31.82,
+          "end": 32.22
+        },
+        {
+          "text": "in",
+          "start": 32.28,
+          "end": 32.74
+        },
+        {
+          "text": "the",
+          "start": 32.74,
+          "end": 32.94
+        },
+        {
+          "text": "night",
+          "start": 32.94,
+          "end": 33.32
         }
       ]
     },
     {
       "id": "line-12",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#a78bfa",
-      "start": 28.03,
-      "end": 30.17,
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 33.38,
+      "end": 35.78,
       "words": [
         {
-          "text": "We",
-          "start": 28.03,
-          "end": 28.15
+          "text": "There",
+          "start": 33.38,
+          "end": 33.84
         },
         {
-          "text": "can",
-          "start": 28.13,
-          "end": 28.35
+          "text": "are",
+          "start": 33.84,
+          "end": 34.04
         },
         {
-          "text": "bravely",
-          "start": 28.35,
-          "end": 29.01
+          "text": "cool",
+          "start": 34.04,
+          "end": 34.38
         },
         {
-          "text": "face",
-          "start": 29.01,
-          "end": 29.27
+          "text": "things",
+          "start": 34.38,
+          "end": 34.74
         },
         {
-          "text": "the",
-          "start": 29.27,
-          "end": 29.51
+          "text": "to",
+          "start": 34.74,
+          "end": 35.04
         },
         {
-          "text": "danger.",
-          "start": 29.51,
-          "end": 30.17
+          "text": "uncover",
+          "start": 35.04,
+          "end": 35.78
         }
       ]
     },
     {
       "id": "line-13",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#a78bfa",
-      "start": 30.17,
-      "end": 32.21,
+      "speaker": "Thomas/Percy",
+      "speakerColor": "#38bdf8",
+      "start": 37.74,
+      "end": 41.74,
       "words": [
         {
           "text": "In",
-          "start": 30.17,
-          "end": 31.57
+          "start": 37.74,
+          "end": 38.46
         },
         {
           "text": "the",
-          "start": 31.57,
-          "end": 31.81
+          "start": 38.46,
+          "end": 38.74
         },
         {
           "text": "dark,",
-          "start": 31.81,
-          "end": 32.21
+          "start": 38.74,
+          "end": 39.76
+        },
+        {
+          "text": "out",
+          "start": 39.76,
+          "end": 40.84
+        },
+        {
+          "text": "of",
+          "start": 40.84,
+          "end": 41.1
+        },
+        {
+          "text": "sight!",
+          "start": 41.1,
+          "end": 41.74
         }
       ]
     },
     {
       "id": "line-14",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#a78bfa",
-      "start": 32.23,
-      "end": 33.35,
+      "speaker": "Thomas/Percy",
+      "speakerColor": "#38bdf8",
+      "start": 42.02,
+      "end": 43.84,
       "words": [
         {
-          "text": "in",
-          "start": 32.23,
-          "end": 32.73
+          "text": "What",
+          "start": 42.02,
+          "end": 42.18
         },
         {
-          "text": "the",
-          "start": 32.73,
-          "end": 32.95
+          "text": "will",
+          "start": 42.18,
+          "end": 42.66
         },
         {
-          "text": "night,",
-          "start": 32.95,
-          "end": 33.35
+          "text": "we",
+          "start": 42.66,
+          "end": 43.08
+        },
+        {
+          "text": "discover?",
+          "start": 43.08,
+          "end": 43.84
         }
       ]
     },
     {
       "id": "line-15",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#a78bfa",
-      "start": 33.57,
-      "end": 35.69,
-      "words": [
-        {
-          "text": "there",
-          "start": 33.57,
-          "end": 33.83
-        },
-        {
-          "text": "are",
-          "start": 33.83,
-          "end": 34.05
-        },
-        {
-          "text": "cool",
-          "start": 34.05,
-          "end": 34.39
-        },
-        {
-          "text": "things",
-          "start": 34.39,
-          "end": 34.75
-        },
-        {
-          "text": "to",
-          "start": 34.75,
-          "end": 35.05
-        },
-        {
-          "text": "uncover.",
-          "start": 35.05,
-          "end": 35.69
-        }
-      ]
-    },
-    {
-      "id": "line-16",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#a78bfa",
-      "start": 37.73,
-      "end": 39.53,
-      "words": [
-        {
-          "text": "In",
-          "start": 37.73,
-          "end": 38.45
-        },
-        {
-          "text": "the",
-          "start": 38.45,
-          "end": 38.77
-        },
-        {
-          "text": "dark,",
-          "start": 38.77,
-          "end": 39.53
-        }
-      ]
-    },
-    {
-      "id": "line-17",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#a78bfa",
-      "start": 42.01,
-      "end": 43.55,
-      "words": [
-        {
-          "text": "what",
-          "start": 42.01,
-          "end": 42.17
-        },
-        {
-          "text": "will",
-          "start": 42.17,
-          "end": 42.67
-        },
-        {
-          "text": "we",
-          "start": 42.67,
-          "end": 43.05
-        },
-        {
-          "text": "discover?",
-          "start": 43.05,
-          "end": 43.55
-        }
-      ]
-    },
-    {
-      "id": "line-18",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#a78bfa",
-      "start": 48.82,
+      "speaker": "Thomas/Percy",
+      "speakerColor": "#38bdf8",
+      "start": 47.5,
       "end": 49.32,
       "words": [
         {
-          "text": "Love",
-          "start": 48.82,
-          "end": 48.94
+          "text": "Secret",
+          "start": 47.5,
+          "end": 47.84
+        },
+        {
+          "text": "agents",
+          "start": 47.84,
+          "end": 48.2
+        },
+        {
+          "text": "love",
+          "start": 48.2,
+          "end": 48.74
         },
         {
           "text": "the",
-          "start": 48.88,
+          "start": 48.74,
           "end": 49.0
         },
         {
-          "text": "dark,",
-          "start": 48.98,
+          "text": "dark",
+          "start": 49.0,
           "end": 49.32
         }
       ]
     },
     {
-      "id": "line-19",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#a78bfa",
-      "start": 49.88,
+      "id": "line-16",
+      "speaker": "Thomas/Percy",
+      "speakerColor": "#38bdf8",
+      "start": 49.76,
       "end": 51.62,
       "words": [
         {
-          "text": "it's",
-          "start": 49.88,
+          "text": "It's",
+          "start": 49.76,
           "end": 50.12
         },
         {
@@ -544,40 +572,40 @@
         {
           "text": "they",
           "start": 50.44,
-          "end": 50.72
+          "end": 50.7
         },
         {
-          "text": "make",
-          "start": 50.72,
-          "end": 51.0
+          "text": "mark",
+          "start": 50.7,
+          "end": 50.98
         },
         {
           "text": "their",
-          "start": 51.0,
+          "start": 50.98,
           "end": 51.22
         },
         {
-          "text": "mark.",
+          "text": "mark",
           "start": 51.22,
           "end": 51.62
         }
       ]
     },
     {
-      "id": "line-20",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#a78bfa",
-      "start": 52.12,
-      "end": 53.88,
+      "id": "line-17",
+      "speaker": "Thomas/Percy",
+      "speakerColor": "#38bdf8",
+      "start": 51.62,
+      "end": 53.86,
       "words": [
         {
           "text": "Secret",
-          "start": 52.12,
-          "end": 52.4
+          "start": 51.62,
+          "end": 52.38
         },
         {
           "text": "agents",
-          "start": 52.4,
+          "start": 52.38,
           "end": 52.94
         },
         {
@@ -591,283 +619,431 @@
           "end": 53.54
         },
         {
-          "text": "dark,",
+          "text": "dark",
           "start": 53.54,
-          "end": 53.88
+          "end": 53.86
+        }
+      ]
+    },
+    {
+      "id": "line-18",
+      "speaker": "Thomas/Percy",
+      "speakerColor": "#38bdf8",
+      "start": 54.14,
+      "end": 58.57,
+      "words": [
+        {
+          "text": "Secret",
+          "start": 54.14,
+          "end": 54.58
+        },
+        {
+          "text": "agents",
+          "start": 54.58,
+          "end": 55.74
+        },
+        {
+          "text": "love",
+          "start": 55.74,
+          "end": 56.34
+        },
+        {
+          "text": "the",
+          "start": 56.34,
+          "end": 56.92
+        },
+        {
+          "text": "dark!",
+          "start": 56.92,
+          "end": 58.57
+        }
+      ]
+    },
+    {
+      "id": "line-19",
+      "speaker": "Percy",
+      "speakerColor": "#4ade80",
+      "start": 74.4,
+      "end": 78.04,
+      "words": [
+        {
+          "text": "In",
+          "start": 74.4,
+          "end": 75.4
+        },
+        {
+          "text": "the",
+          "start": 75.4,
+          "end": 76.4
+        },
+        {
+          "text": "dark,",
+          "start": 76.4,
+          "end": 76.76
+        },
+        {
+          "text": "in",
+          "start": 77.0,
+          "end": 77.32
+        },
+        {
+          "text": "the",
+          "start": 77.32,
+          "end": 77.54
+        },
+        {
+          "text": "night",
+          "start": 77.54,
+          "end": 78.04
+        }
+      ]
+    },
+    {
+      "id": "line-20",
+      "speaker": "Percy",
+      "speakerColor": "#4ade80",
+      "start": 78.185,
+      "end": 80.24,
+      "words": [
+        {
+          "text": "Strangy",
+          "start": 78.185,
+          "end": 78.545
+        },
+        {
+          "text": "things",
+          "start": 78.83,
+          "end": 79.19
+        },
+        {
+          "text": "get",
+          "start": 79.475,
+          "end": 79.835
+        },
+        {
+          "text": "stranger",
+          "start": 80.12,
+          "end": 80.24
         }
       ]
     },
     {
       "id": "line-21",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#a78bfa",
-      "start": 54.32,
-      "end": 57.34,
-      "words": [
-        {
-          "text": "secret",
-          "start": 54.32,
-          "end": 54.62
-        },
-        {
-          "text": "agents",
-          "start": 54.62,
-          "end": 55.7
-        },
-        {
-          "text": "love",
-          "start": 55.7,
-          "end": 56.36
-        },
-        {
-          "text": "the",
-          "start": 56.36,
-          "end": 56.98
-        },
-        {
-          "text": "dark.",
-          "start": 56.98,
-          "end": 57.34
-        }
-      ]
-    },
-    {
-      "id": "line-22",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#a78bfa",
-      "start": 80.38,
-      "end": 81.26,
+      "speaker": "Percy",
+      "speakerColor": "#4ade80",
+      "start": 80.24,
+      "end": 82.613,
       "words": [
         {
           "text": "With",
-          "start": 80.38,
-          "end": 80.66
+          "start": 80.24,
+          "end": 80.68
         },
         {
           "text": "a",
-          "start": 80.66,
+          "start": 80.68,
           "end": 80.82
         },
         {
           "text": "friend,",
           "start": 80.82,
-          "end": 81.26
-        }
-      ]
-    },
-    {
-      "id": "line-23",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#a78bfa",
-      "start": 81.58,
-      "end": 82.3,
-      "words": [
-        {
-          "text": "it's",
-          "start": 81.58,
-          "end": 81.92
+          "end": 81.24
         },
         {
-          "text": "alright,",
-          "start": 81.92,
-          "end": 82.3
+          "text": "it's",
+          "start": 81.24,
+          "end": 81.747
+        },
+        {
+          "text": "all",
+          "start": 81.747,
+          "end": 82.107
+        },
+        {
+          "text": "right",
+          "start": 82.253,
+          "end": 82.613
         }
       ]
     },
     {
-      "id": "line-24",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#a78bfa",
-      "start": 82.86,
-      "end": 85.04,
+      "id": "line-22",
+      "speaker": "Percy",
+      "speakerColor": "#4ade80",
+      "start": 82.76,
+      "end": 85.38,
       "words": [
         {
-          "text": "we",
-          "start": 82.86,
-          "end": 83.02
+          "text": "We",
+          "start": 82.76,
+          "end": 83.0
         },
         {
           "text": "can",
-          "start": 83.02,
-          "end": 83.2
+          "start": 83.0,
+          "end": 83.22
         },
         {
           "text": "bravely",
-          "start": 83.2,
+          "start": 83.22,
           "end": 83.84
         },
         {
           "text": "face",
           "start": 83.84,
-          "end": 84.2
+          "end": 84.16
         },
         {
           "text": "the",
-          "start": 84.2,
-          "end": 84.36
+          "start": 84.16,
+          "end": 84.4
         },
         {
-          "text": "danger.",
-          "start": 84.36,
-          "end": 85.04
+          "text": "danger",
+          "start": 84.4,
+          "end": 85.38
         }
       ]
     },
     {
-      "id": "line-25",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#a78bfa",
-      "start": 85.04,
-      "end": 86.4,
+      "id": "line-23",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 86.04,
+      "end": 88.2,
+      "words": [
+        {
+          "text": "In",
+          "start": 86.04,
+          "end": 86.44
+        },
+        {
+          "text": "the",
+          "start": 86.44,
+          "end": 86.7
+        },
+        {
+          "text": "dark,",
+          "start": 86.7,
+          "end": 87.12
+        },
+        {
+          "text": "in",
+          "start": 87.3,
+          "end": 87.6
+        },
+        {
+          "text": "the",
+          "start": 87.6,
+          "end": 87.82
+        },
+        {
+          "text": "night",
+          "start": 87.82,
+          "end": 88.2
+        }
+      ]
+    },
+    {
+      "id": "line-24",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 88.5,
+      "end": 90.64,
       "words": [
         {
           "text": "There",
-          "start": 85.04,
-          "end": 86.4
-        }
-      ]
-    },
-    {
-      "id": "line-26",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#a78bfa",
-      "start": 88.7,
-      "end": 90.74,
-      "words": [
+          "start": 88.5,
+          "end": 88.72
+        },
         {
           "text": "are",
-          "start": 88.7,
-          "end": 88.86
+          "start": 88.72,
+          "end": 88.88
         },
         {
           "text": "cool",
-          "start": 88.86,
-          "end": 89.24
+          "start": 88.88,
+          "end": 89.26
         },
         {
           "text": "things",
-          "start": 89.24,
-          "end": 89.64
+          "start": 89.26,
+          "end": 89.62
         },
         {
           "text": "to",
-          "start": 89.64,
+          "start": 89.62,
           "end": 89.9
         },
         {
           "text": "uncover",
           "start": 89.9,
-          "end": 90.74
+          "end": 90.64
         }
       ]
     },
     {
-      "id": "line-27",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#a78bfa",
-      "start": 93.17,
-      "end": 94.28,
+      "id": "line-25",
+      "speaker": "Thomas/Percy",
+      "speakerColor": "#38bdf8",
+      "start": 92.64,
+      "end": 96.62,
       "words": [
         {
-          "text": "The",
-          "start": 93.17,
-          "end": 93.56
+          "text": "In",
+          "start": 92.64,
+          "end": 93.32
+        },
+        {
+          "text": "the",
+          "start": 93.32,
+          "end": 93.6
         },
         {
           "text": "dark,",
-          "start": 93.56,
-          "end": 94.28
+          "start": 93.6,
+          "end": 94.8
+        },
+        {
+          "text": "out",
+          "start": 94.8,
+          "end": 95.72
+        },
+        {
+          "text": "of",
+          "start": 95.72,
+          "end": 95.9
+        },
+        {
+          "text": "sight!",
+          "start": 95.9,
+          "end": 96.62
         }
       ]
     },
     {
-      "id": "line-28",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#a78bfa",
-      "start": 96.84,
-      "end": 98.66,
+      "id": "line-26",
+      "speaker": "Thomas/Percy",
+      "speakerColor": "#38bdf8",
+      "start": 96.9,
+      "end": 98.72,
       "words": [
         {
-          "text": "what",
-          "start": 96.84,
+          "text": "What",
+          "start": 96.9,
           "end": 97.06
         },
         {
           "text": "will",
           "start": 97.06,
-          "end": 97.56
+          "end": 97.5
         },
         {
           "text": "we",
-          "start": 97.56,
+          "start": 97.5,
           "end": 97.94
         },
         {
           "text": "discover?",
           "start": 97.94,
-          "end": 98.66
+          "end": 98.72
         }
       ]
     },
     {
-      "id": "line-29",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#a78bfa",
-      "start": 104.88,
-      "end": 107.24,
+      "id": "line-27",
+      "speaker": "Thomas/Percy",
+      "speakerColor": "#38bdf8",
+      "start": 102.02,
+      "end": 104.2,
+      "words": [
+        {
+          "text": "Secret",
+          "start": 102.02,
+          "end": 102.7
+        },
+        {
+          "text": "agents",
+          "start": 102.7,
+          "end": 103.16
+        },
+        {
+          "text": "love",
+          "start": 103.16,
+          "end": 103.62
+        },
+        {
+          "text": "the",
+          "start": 103.62,
+          "end": 103.86
+        },
+        {
+          "text": "dark",
+          "start": 103.86,
+          "end": 104.2
+        }
+      ]
+    },
+    {
+      "id": "line-28",
+      "speaker": "Thomas/Percy",
+      "speakerColor": "#38bdf8",
+      "start": 104.44,
+      "end": 106.42,
       "words": [
         {
           "text": "It's",
-          "start": 104.88,
-          "end": 105.02
+          "start": 104.44,
+          "end": 104.98
         },
         {
           "text": "where",
-          "start": 105.02,
-          "end": 105.32
+          "start": 104.98,
+          "end": 105.3
         },
         {
           "text": "they",
-          "start": 105.32,
+          "start": 105.3,
           "end": 105.56
         },
         {
-          "text": "make",
+          "text": "mark",
           "start": 105.56,
           "end": 105.86
         },
         {
           "text": "their",
           "start": 105.86,
-          "end": 106.1
+          "end": 106.08
         },
         {
           "text": "mark",
-          "start": 106.1,
-          "end": 106.46
-        },
-        {
-          "text": "Secret",
-          "start": 106.46,
-          "end": 107.24
+          "start": 106.08,
+          "end": 106.42
         }
       ]
     },
     {
-      "id": "line-30",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#a78bfa",
-      "start": 107.24,
-      "end": 111.24,
+      "id": "line-29",
+      "speaker": "Thomas/Percy",
+      "speakerColor": "#38bdf8",
+      "start": 106.42,
+      "end": 108.68,
       "words": [
+        {
+          "text": "Secret",
+          "start": 106.42,
+          "end": 107.24
+        },
         {
           "text": "agents",
           "start": 107.24,
-          "end": 107.8
+          "end": 107.78
         },
         {
           "text": "love",
-          "start": 107.8,
+          "start": 107.78,
           "end": 108.16
         },
         {
@@ -878,41 +1054,41 @@
         {
           "text": "dark",
           "start": 108.38,
-          "end": 108.72
-        },
-        {
-          "text": "Secret",
-          "start": 108.72,
-          "end": 109.5
-        },
-        {
-          "text": "agents",
-          "start": 109.5,
-          "end": 110.54
-        },
-        {
-          "text": "love",
-          "start": 110.54,
-          "end": 111.24
+          "end": 108.68
         }
       ]
     },
     {
-      "id": "line-31",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#a78bfa",
-      "start": 111.24,
-      "end": 112.42,
+      "id": "line-30",
+      "speaker": "Thomas/Percy",
+      "speakerColor": "#38bdf8",
+      "start": 109.16,
+      "end": 112.9,
       "words": [
         {
-          "text": "the",
-          "start": 111.24,
-          "end": 111.84
+          "text": "Secret",
+          "start": 109.16,
+          "end": 109.4
         },
         {
-          "text": "dark",
-          "start": 111.84,
-          "end": 112.42
+          "text": "agents",
+          "start": 109.4,
+          "end": 110.64
+        },
+        {
+          "text": "love",
+          "start": 110.64,
+          "end": 111.22
+        },
+        {
+          "text": "the",
+          "start": 111.22,
+          "end": 111.8
+        },
+        {
+          "text": "dark!",
+          "start": 111.8,
+          "end": 112.9
         }
       ]
     }

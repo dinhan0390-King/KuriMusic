@@ -11,12 +11,12 @@
       "id": "line-1",
       "speaker": "Thomas & Diesel",
       "speakerColor": "#a78bfa",
-      "start": 0.0,
+      "start": 0.05,
       "end": 2.724,
       "words": [
         {
           "text": "Good",
-          "start": 0.0,
+          "start": 0.05,
           "end": 0.301
         },
         {
@@ -717,7 +717,7 @@
       "speaker": "Diesel",
       "speakerColor": "#94a3b8",
       "start": 71.0,
-      "end": 82.083,
+      "end": 72.53,
       "words": [
         {
           "text": "Just",
@@ -728,7 +728,16 @@
           "text": "let",
           "start": 71.68,
           "end": 72.53
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-22",
+      "speaker": "Diesel",
+      "speakerColor": "#94a3b8",
+      "start": 73.96,
+      "end": 75.17,
+      "words": [
         {
           "text": "a",
           "start": 73.96,
@@ -738,7 +747,16 @@
           "text": "new",
           "start": 74.32,
           "end": 75.17
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-23",
+      "speaker": "Diesel",
+      "speakerColor": "#94a3b8",
+      "start": 81.34,
+      "end": 82.083,
+      "words": [
         {
           "text": "friend",
           "start": 81.34,
@@ -752,7 +770,7 @@
       ]
     },
     {
-      "id": "line-22",
+      "id": "line-24",
       "speaker": "Diesel",
       "speakerColor": "#94a3b8",
       "start": 82.1,
@@ -786,7 +804,7 @@
       ]
     },
     {
-      "id": "line-23",
+      "id": "line-25",
       "speaker": "Thomas",
       "speakerColor": "#38bdf8",
       "start": 84.24,
@@ -815,7 +833,7 @@
       ]
     },
     {
-      "id": "line-24",
+      "id": "line-26",
       "speaker": "Thomas",
       "speakerColor": "#38bdf8",
       "start": 85.56,
@@ -849,7 +867,7 @@
       ]
     },
     {
-      "id": "line-25",
+      "id": "line-27",
       "speaker": "Thomas",
       "speakerColor": "#38bdf8",
       "start": 87.14,
@@ -878,7 +896,7 @@
       ]
     },
     {
-      "id": "line-26",
+      "id": "line-28",
       "speaker": "Thomas",
       "speakerColor": "#38bdf8",
       "start": 90.06,
@@ -922,7 +940,7 @@
       ]
     },
     {
-      "id": "line-27",
+      "id": "line-29",
       "speaker": "Thomas",
       "speakerColor": "#38bdf8",
       "start": 92.86,
@@ -961,7 +979,7 @@
       ]
     },
     {
-      "id": "line-28",
+      "id": "line-30",
       "speaker": "Thomas & Diesel",
       "speakerColor": "#a78bfa",
       "start": 95.9,
@@ -995,7 +1013,7 @@
       ]
     },
     {
-      "id": "line-29",
+      "id": "line-31",
       "speaker": "Thomas & Diesel",
       "speakerColor": "#a78bfa",
       "start": 98.84,
@@ -1024,7 +1042,7 @@
       ]
     },
     {
-      "id": "line-30",
+      "id": "line-32",
       "speaker": "Thomas",
       "speakerColor": "#38bdf8",
       "start": 101.6,
@@ -1058,7 +1076,7 @@
       ]
     },
     {
-      "id": "line-31",
+      "id": "line-33",
       "speaker": "Thomas & Diesel",
       "speakerColor": "#a78bfa",
       "start": 104.9,
@@ -1092,11 +1110,11 @@
       ]
     },
     {
-      "id": "line-32",
+      "id": "line-34",
       "speaker": "Thomas & Diesel",
       "speakerColor": "#a78bfa",
       "start": 107.32,
-      "end": 113.02,
+      "end": 110.31,
       "words": [
         {
           "text": "A",
@@ -1122,7 +1140,16 @@
           "text": "rails",
           "start": 109.46,
           "end": 110.31
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-35",
+      "speaker": "Thomas & Diesel",
+      "speakerColor": "#a78bfa",
+      "start": 111.7,
+      "end": 113.02,
+      "words": [
         {
           "text": "with",
           "start": 111.7,

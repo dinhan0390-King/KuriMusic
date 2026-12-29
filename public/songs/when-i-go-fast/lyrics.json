@@ -9,10 +9,10 @@
   "lines": [
     {
       "id": "line-1",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
       "start": 0.05,
-      "end": 1.24,
+      "end": 2.22,
       "words": [
         {
           "text": "When",
@@ -30,19 +30,10 @@
           "end": 0.92
         },
         {
-          "text": "fast,",
+          "text": "fast",
           "start": 0.92,
           "end": 1.24
-        }
-      ]
-    },
-    {
-      "id": "line-2",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 1.24,
-      "end": 2.22,
-      "words": [
+        },
         {
           "text": "it's",
           "start": 1.24,
@@ -54,27 +45,27 @@
           "end": 1.94
         },
         {
-          "text": "thrill.",
+          "text": "thrill",
           "start": 1.94,
           "end": 2.22
         }
       ]
     },
     {
-      "id": "line-3",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
+      "id": "line-2",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
       "start": 2.66,
-      "end": 4.66,
+      "end": 3.64,
       "words": [
         {
           "text": "I",
           "start": 2.66,
-          "end": 2.78
+          "end": 2.76
         },
         {
           "text": "think",
-          "start": 2.74,
+          "start": 2.76,
           "end": 2.96
         },
         {
@@ -91,9 +82,18 @@
           "text": "fly",
           "start": 3.32,
           "end": 3.64
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-3",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
+      "start": 3.64,
+      "end": 5.18,
+      "words": [
         {
-          "text": "and",
+          "text": "And",
           "start": 3.64,
           "end": 4.26
         },
@@ -101,27 +101,18 @@
           "text": "I",
           "start": 4.26,
           "end": 4.66
-        }
-      ]
-    },
-    {
-      "id": "line-4",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 4.66,
-      "end": 5.18,
-      "words": [
+        },
         {
-          "text": "will.",
+          "text": "will",
           "start": 4.66,
           "end": 5.18
         }
       ]
     },
     {
-      "id": "line-5",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
+      "id": "line-4",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
       "start": 5.6,
       "end": 6.44,
       "words": [
@@ -131,26 +122,26 @@
           "end": 5.8
         },
         {
-          "text": "Zooming",
+          "text": "zooming",
           "start": 5.8,
           "end": 6.1
         },
         {
-          "text": "along,",
+          "text": "along",
           "start": 6.1,
           "end": 6.44
         }
       ]
     },
     {
-      "id": "line-6",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
+      "id": "line-5",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
       "start": 6.96,
-      "end": 8.82,
+      "end": 8.38,
       "words": [
         {
-          "text": "and",
+          "text": "And",
           "start": 6.96,
           "end": 7.1
         },
@@ -173,9 +164,18 @@
           "text": "song",
           "start": 8.0,
           "end": 8.38
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-6",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
+      "start": 8.38,
+      "end": 9.7,
+      "words": [
         {
-          "text": "while",
+          "text": "While",
           "start": 8.38,
           "end": 8.68
         },
@@ -183,16 +183,7 @@
           "text": "the",
           "start": 8.68,
           "end": 8.82
-        }
-      ]
-    },
-    {
-      "id": "line-7",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 8.82,
-      "end": 10.74,
-      "words": [
+        },
         {
           "text": "rest",
           "start": 8.82,
@@ -212,9 +203,18 @@
           "text": "world",
           "start": 9.38,
           "end": 9.7
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-7",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
+      "start": 9.7,
+      "end": 10.74,
+      "words": [
         {
-          "text": "just",
+          "text": "Just",
           "start": 9.7,
           "end": 9.98
         },
@@ -224,7 +224,7 @@
           "end": 10.26
         },
         {
-          "text": "still.",
+          "text": "still",
           "start": 10.26,
           "end": 10.74
         }
@@ -232,10 +232,10 @@
     },
     {
       "id": "line-8",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
       "start": 16.3,
-      "end": 17.96,
+      "end": 19.02,
       "words": [
         {
           "text": "When",
@@ -253,19 +253,10 @@
           "end": 17.68
         },
         {
-          "text": "fast,",
+          "text": "fast",
           "start": 17.68,
           "end": 17.96
-        }
-      ]
-    },
-    {
-      "id": "line-9",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 18.34,
-      "end": 19.02,
-      "words": [
+        },
         {
           "text": "it's",
           "start": 18.34,
@@ -277,23 +268,23 @@
           "end": 18.7
         },
         {
-          "text": "thrill.",
+          "text": "thrill",
           "start": 18.7,
           "end": 19.02
         }
       ]
     },
     {
-      "id": "line-10",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
+      "id": "line-9",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
       "start": 19.42,
-      "end": 21.5,
+      "end": 21.94,
       "words": [
         {
           "text": "I",
           "start": 19.42,
-          "end": 19.54
+          "end": 19.52
         },
         {
           "text": "think",
@@ -324,56 +315,47 @@
           "text": "I",
           "start": 21.02,
           "end": 21.5
-        }
-      ]
-    },
-    {
-      "id": "line-11",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 21.5,
-      "end": 21.94,
-      "words": [
+        },
         {
-          "text": "will.",
+          "text": "will",
           "start": 21.5,
           "end": 21.94
         }
       ]
     },
     {
-      "id": "line-12",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
+      "id": "line-10",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
       "start": 22.46,
       "end": 23.3,
       "words": [
         {
           "text": "I'm",
           "start": 22.46,
-          "end": 22.58
+          "end": 22.56
         },
         {
-          "text": "Zooming",
+          "text": "zooming",
           "start": 22.56,
           "end": 22.84
         },
         {
-          "text": "along,",
+          "text": "along",
           "start": 22.84,
           "end": 23.3
         }
       ]
     },
     {
-      "id": "line-13",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
+      "id": "line-11",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
       "start": 23.3,
-      "end": 25.58,
+      "end": 25.14,
       "words": [
         {
-          "text": "and",
+          "text": "And",
           "start": 23.3,
           "end": 23.9
         },
@@ -396,9 +378,18 @@
           "text": "song",
           "start": 24.76,
           "end": 25.14
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-12",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
+      "start": 25.14,
+      "end": 26.48,
+      "words": [
         {
-          "text": "while",
+          "text": "While",
           "start": 25.14,
           "end": 25.44
         },
@@ -406,16 +397,7 @@
           "text": "the",
           "start": 25.44,
           "end": 25.58
-        }
-      ]
-    },
-    {
-      "id": "line-14",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 25.58,
-      "end": 27.52,
-      "words": [
+        },
         {
           "text": "rest",
           "start": 25.58,
@@ -435,9 +417,18 @@
           "text": "world",
           "start": 26.16,
           "end": 26.48
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-13",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
+      "start": 26.48,
+      "end": 27.52,
+      "words": [
         {
-          "text": "just",
+          "text": "Just",
           "start": 26.48,
           "end": 26.74
         },
@@ -447,18 +438,18 @@
           "end": 27.02
         },
         {
-          "text": "still.",
+          "text": "still",
           "start": 27.02,
           "end": 27.52
         }
       ]
     },
     {
-      "id": "line-15",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
+      "id": "line-14",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
       "start": 27.52,
-      "end": 29.38,
+      "end": 30.4,
       "words": [
         {
           "text": "When",
@@ -476,19 +467,10 @@
           "end": 29.12
         },
         {
-          "text": "fast,",
+          "text": "fast",
           "start": 29.12,
           "end": 29.38
-        }
-      ]
-    },
-    {
-      "id": "line-16",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 29.38,
-      "end": 32.34,
-      "words": [
+        },
         {
           "text": "I'm",
           "start": 29.38,
@@ -497,42 +479,51 @@
         {
           "text": "the",
           "start": 30.06,
-          "end": 30.18
+          "end": 30.16
         },
         {
           "text": "top",
           "start": 30.16,
           "end": 30.4
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-15",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
+      "start": 30.4,
+      "end": 31.62,
+      "words": [
         {
           "text": "Like",
           "start": 30.4,
-          "end": 31.12
+          "end": 30.87
         },
         {
-          "text": "the",
-          "start": 31.12,
-          "end": 31.34
+          "text": "a",
+          "start": 30.87,
+          "end": 31.23
         },
         {
           "text": "balloon",
           "start": 31.34,
           "end": 31.62
-        },
-        {
-          "text": "that",
-          "start": 31.62,
-          "end": 32.34
         }
       ]
     },
     {
-      "id": "line-17",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 32.34,
-      "end": 34.9,
+      "id": "line-16",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
+      "start": 31.62,
+      "end": 33.54,
       "words": [
+        {
+          "text": "That",
+          "start": 31.62,
+          "end": 32.34
+        },
         {
           "text": "never",
           "start": 32.34,
@@ -547,7 +538,16 @@
           "text": "pop",
           "start": 33.1,
           "end": 33.54
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-17",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
+      "start": 33.54,
+      "end": 34.9,
+      "words": [
         {
           "text": "Faster",
           "start": 33.54,
@@ -559,7 +559,7 @@
           "end": 34.64
         },
         {
-          "text": "light,",
+          "text": "light",
           "start": 34.64,
           "end": 34.9
         }
@@ -567,13 +567,13 @@
     },
     {
       "id": "line-18",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
       "start": 35.2,
-      "end": 37.32,
+      "end": 36.4,
       "words": [
         {
-          "text": "no",
+          "text": "No",
           "start": 35.2,
           "end": 35.46
         },
@@ -591,31 +591,31 @@
           "text": "sight",
           "start": 36.02,
           "end": 36.4
-        },
-        {
-          "text": "And",
-          "start": 36.4,
-          "end": 36.92
-        },
-        {
-          "text": "I",
-          "start": 36.92,
-          "end": 37.04
-        },
-        {
-          "text": "know",
-          "start": 37.02,
-          "end": 37.32
         }
       ]
     },
     {
       "id": "line-19",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 37.32,
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
+      "start": 36.4,
       "end": 38.92,
       "words": [
+        {
+          "text": "And",
+          "start": 36.4,
+          "end": 36.71
+        },
+        {
+          "text": "you",
+          "start": 36.71,
+          "end": 37.02
+        },
+        {
+          "text": "know",
+          "start": 37.02,
+          "end": 37.32
+        },
         {
           "text": "that",
           "start": 37.32,
@@ -645,10 +645,10 @@
     },
     {
       "id": "line-20",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
       "start": 39.66,
-      "end": 43.5,
+      "end": 41.86,
       "words": [
         {
           "text": "Feeling",
@@ -674,7 +674,16 @@
           "text": "speed",
           "start": 41.58,
           "end": 41.86
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-21",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
+      "start": 41.86,
+      "end": 45.0,
+      "words": [
         {
           "text": "When",
           "start": 41.86,
@@ -684,16 +693,7 @@
           "text": "I",
           "start": 42.98,
           "end": 43.5
-        }
-      ]
-    },
-    {
-      "id": "line-21",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 43.5,
-      "end": 45.0,
-      "words": [
+        },
         {
           "text": "go",
           "start": 43.5,
@@ -708,10 +708,10 @@
     },
     {
       "id": "line-22",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
+      "speaker": "Thomas/Percy/Nia",
+      "speakerColor": "#38bdf8",
       "start": 45.52,
-      "end": 47.02,
+      "end": 48.06,
       "words": [
         {
           "text": "When",
@@ -729,34 +729,34 @@
           "end": 46.74
         },
         {
-          "text": "fast,",
+          "text": "fast",
           "start": 46.74,
           "end": 47.02
-        }
-      ]
-    },
-    {
-      "id": "line-23",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 47.38,
-      "end": 49.78,
-      "words": [
+        },
         {
           "text": "I",
           "start": 47.38,
-          "end": 47.5
+          "end": 47.48
         },
         {
           "text": "feel",
-          "start": 47.44,
+          "start": 47.48,
           "end": 47.64
         },
         {
           "text": "strong",
           "start": 47.64,
           "end": 48.06
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-23",
+      "speaker": "Thomas/Percy/Nia",
+      "speakerColor": "#38bdf8",
+      "start": 48.06,
+      "end": 50.9,
+      "words": [
         {
           "text": "I",
           "start": 48.06,
@@ -776,16 +776,7 @@
           "text": "I'm",
           "start": 49.06,
           "end": 49.78
-        }
-      ]
-    },
-    {
-      "id": "line-24",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 49.78,
-      "end": 52.56,
-      "words": [
+        },
         {
           "text": "speeding",
           "start": 49.78,
@@ -795,7 +786,16 @@
           "text": "along",
           "start": 50.18,
           "end": 50.9
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-24",
+      "speaker": "Thomas/Percy/Nia",
+      "speakerColor": "#38bdf8",
+      "start": 50.9,
+      "end": 52.56,
+      "words": [
         {
           "text": "I",
           "start": 50.9,
@@ -825,10 +825,10 @@
     },
     {
       "id": "line-25",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
+      "speaker": "Thomas/Percy/Nia",
+      "speakerColor": "#38bdf8",
       "start": 52.56,
-      "end": 54.56,
+      "end": 54.08,
       "words": [
         {
           "text": "With",
@@ -856,24 +856,24 @@
           "end": 53.78
         },
         {
-          "text": "ears",
+          "text": "gears",
           "start": 53.78,
           "end": 54.08
-        },
-        {
-          "text": "Like",
-          "start": 54.08,
-          "end": 54.56
         }
       ]
     },
     {
       "id": "line-26",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 54.56,
-      "end": 58.0,
+      "speaker": "Thomas/Percy/Nia",
+      "speakerColor": "#38bdf8",
+      "start": 54.08,
+      "end": 56.58,
       "words": [
+        {
+          "text": "Like",
+          "start": 54.08,
+          "end": 54.56
+        },
         {
           "text": "nothing",
           "start": 54.56,
@@ -898,33 +898,33 @@
           "text": "wrong",
           "start": 56.08,
           "end": 56.58
-        },
-        {
-          "text": "And",
-          "start": 56.58,
-          "end": 57.8
-        },
-        {
-          "text": "I",
-          "start": 57.8,
-          "end": 58.0
         }
       ]
     },
     {
       "id": "line-27",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 58.0,
+      "speaker": "Thomas/Percy/Nia/Kana",
+      "speakerColor": "#38bdf8",
+      "start": 56.94,
       "end": 59.46,
       "words": [
+        {
+          "text": "When",
+          "start": 56.94,
+          "end": 57.3
+        },
+        {
+          "text": "I",
+          "start": 57.8,
+          "end": 58.0
+        },
         {
           "text": "go",
           "start": 58.0,
           "end": 58.18
         },
         {
-          "text": "fast,",
+          "text": "fast",
           "start": 58.18,
           "end": 58.5
         },
@@ -939,7 +939,7 @@
           "end": 59.1
         },
         {
-          "text": "sweet,",
+          "text": "sweet",
           "start": 59.1,
           "end": 59.46
         }
@@ -947,10 +947,10 @@
     },
     {
       "id": "line-28",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
+      "speaker": "Thomas/Percy/Nia/Kana",
+      "speakerColor": "#38bdf8",
       "start": 59.84,
-      "end": 63.08,
+      "end": 62.52,
       "words": [
         {
           "text": "I",
@@ -981,21 +981,21 @@
           "text": "meet",
           "start": 62.2,
           "end": 62.52
-        },
-        {
-          "text": "I",
-          "start": 62.52,
-          "end": 63.08
         }
       ]
     },
     {
       "id": "line-29",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 63.08,
-      "end": 63.86,
+      "speaker": "Thomas/Percy/Nia/Kana",
+      "speakerColor": "#38bdf8",
+      "start": 62.52,
+      "end": 64.26,
       "words": [
+        {
+          "text": "I",
+          "start": 62.52,
+          "end": 63.08
+        },
         {
           "text": "give",
           "start": 63.08,
@@ -1007,26 +1007,26 @@
           "end": 63.5
         },
         {
-          "text": "the",
-          "start": 63.5,
-          "end": 63.64
+          "text": "a",
+          "start": 63.62,
+          "end": 63.94
         },
         {
-          "text": "tears,",
-          "start": 63.64,
-          "end": 63.86
+          "text": "toot",
+          "start": 63.94,
+          "end": 64.26
         }
       ]
     },
     {
       "id": "line-30",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
+      "speaker": "Thomas/Percy/Nia/Kana",
+      "speakerColor": "#38bdf8",
       "start": 64.26,
-      "end": 66.02,
+      "end": 65.76,
       "words": [
         {
-          "text": "as",
+          "text": "As",
           "start": 64.26,
           "end": 64.44
         },
@@ -1051,28 +1051,28 @@
           "end": 65.26
         },
         {
-          "text": "grooves",
+          "text": "route",
           "start": 65.26,
           "end": 65.76
-        },
-        {
-          "text": "It's",
-          "start": 65.76,
-          "end": 66.02
         }
       ]
     },
     {
       "id": "line-31",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 66.02,
+      "speaker": "Thomas/Percy/Nia/Kana",
+      "speakerColor": "#38bdf8",
+      "start": 65.76,
       "end": 68.06,
       "words": [
         {
+          "text": "It's",
+          "start": 65.76,
+          "end": 66.02
+        },
+        {
           "text": "a",
           "start": 66.02,
-          "end": 66.14
+          "end": 66.12
         },
         {
           "text": "feeling",
@@ -1097,7 +1097,7 @@
         {
           "text": "be",
           "start": 67.46,
-          "end": 67.58
+          "end": 67.56
         },
         {
           "text": "beat",
@@ -1108,8 +1108,8 @@
     },
     {
       "id": "line-32",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
+      "speaker": "Thomas/Percy/Nia/Kana",
+      "speakerColor": "#38bdf8",
       "start": 68.86,
       "end": 70.98,
       "words": [
@@ -1134,7 +1134,7 @@
           "end": 70.6
         },
         {
-          "text": "speed,",
+          "text": "speed",
           "start": 70.6,
           "end": 70.98
         }
@@ -1142,13 +1142,13 @@
     },
     {
       "id": "line-33",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
+      "speaker": "Thomas/Percy/Nia/Kana",
+      "speakerColor": "#38bdf8",
       "start": 70.98,
-      "end": 75.78,
+      "end": 74.14,
       "words": [
         {
-          "text": "when",
+          "text": "When",
           "start": 70.98,
           "end": 72.1
         },
@@ -1163,10 +1163,19 @@
           "end": 73.24
         },
         {
-          "text": "fast",
+          "text": "fast!",
           "start": 73.24,
           "end": 74.14
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-34",
+      "speaker": "Thomas/Percy/Nia",
+      "speakerColor": "#38bdf8",
+      "start": 74.14,
+      "end": 77.12,
+      "words": [
         {
           "text": "When",
           "start": 74.14,
@@ -1181,33 +1190,24 @@
           "text": "go",
           "start": 75.54,
           "end": 75.78
-        }
-      ]
-    },
-    {
-      "id": "line-34",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 75.78,
-      "end": 77.12,
-      "words": [
+        },
         {
-          "text": "fast,",
+          "text": "fast",
           "start": 75.78,
           "end": 76.08
         },
         {
           "text": "I",
           "start": 76.4,
-          "end": 76.52
+          "end": 76.5
         },
         {
           "text": "feel",
-          "start": 76.48,
+          "start": 76.5,
           "end": 76.66
         },
         {
-          "text": "strong,",
+          "text": "strong",
           "start": 76.66,
           "end": 77.12
         }
@@ -1215,19 +1215,19 @@
     },
     {
       "id": "line-35",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
+      "speaker": "Thomas/Percy/Nia",
+      "speakerColor": "#38bdf8",
       "start": 77.52,
-      "end": 80.46,
+      "end": 79.96,
       "words": [
         {
           "text": "I",
           "start": 77.52,
-          "end": 77.64
+          "end": 77.62
         },
         {
           "text": "laugh",
-          "start": 77.6,
+          "start": 77.62,
           "end": 77.74
         },
         {
@@ -1249,21 +1249,21 @@
           "text": "along",
           "start": 79.2,
           "end": 79.96
-        },
-        {
-          "text": "I",
-          "start": 79.96,
-          "end": 80.46
         }
       ]
     },
     {
       "id": "line-36",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 80.46,
-      "end": 82.38,
+      "speaker": "Thomas/Percy/Nia",
+      "speakerColor": "#38bdf8",
+      "start": 79.96,
+      "end": 81.58,
       "words": [
+        {
+          "text": "I",
+          "start": 79.96,
+          "end": 80.46
+        },
         {
           "text": "forget",
           "start": 80.46,
@@ -1283,9 +1283,18 @@
           "text": "fears",
           "start": 81.22,
           "end": 81.58
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-37",
+      "speaker": "Thomas/Percy/Nia",
+      "speakerColor": "#38bdf8",
+      "start": 81.58,
+      "end": 83.14,
+      "words": [
         {
-          "text": "with",
+          "text": "With",
           "start": 81.58,
           "end": 82.0
         },
@@ -1298,16 +1307,7 @@
           "text": "wind",
           "start": 82.16,
           "end": 82.38
-        }
-      ]
-    },
-    {
-      "id": "line-37",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 82.38,
-      "end": 84.66,
-      "words": [
+        },
         {
           "text": "in",
           "start": 82.38,
@@ -1319,10 +1319,19 @@
           "end": 82.84
         },
         {
-          "text": "ears",
+          "text": "gears",
           "start": 82.84,
           "end": 83.14
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-38",
+      "speaker": "Thomas/Percy/Nia",
+      "speakerColor": "#38bdf8",
+      "start": 83.14,
+      "end": 85.54,
+      "words": [
         {
           "text": "Like",
           "start": 83.14,
@@ -1342,16 +1351,7 @@
           "text": "ever",
           "start": 84.34,
           "end": 84.66
-        }
-      ]
-    },
-    {
-      "id": "line-38",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 84.66,
-      "end": 87.5,
-      "words": [
+        },
         {
           "text": "go",
           "start": 84.66,
@@ -1361,7 +1361,16 @@
           "text": "wrong",
           "start": 85.12,
           "end": 85.54
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-39",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
+      "start": 85.54,
+      "end": 88.48,
+      "words": [
         {
           "text": "When",
           "start": 85.54,
@@ -1378,19 +1387,10 @@
           "end": 87.2
         },
         {
-          "text": "fast,",
+          "text": "fast",
           "start": 87.2,
           "end": 87.5
-        }
-      ]
-    },
-    {
-      "id": "line-39",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 87.86,
-      "end": 90.94,
-      "words": [
+        },
         {
           "text": "I'm",
           "start": 87.86,
@@ -1399,13 +1399,22 @@
         {
           "text": "the",
           "start": 88.2,
-          "end": 88.32
+          "end": 88.3
         },
         {
           "text": "queen",
           "start": 88.3,
           "end": 88.48
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-40",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
+      "start": 88.48,
+      "end": 91.22,
+      "words": [
         {
           "text": "I'm",
           "start": 88.48,
@@ -1414,7 +1423,7 @@
         {
           "text": "the",
           "start": 89.44,
-          "end": 89.56
+          "end": 89.54
         },
         {
           "text": "ultimate",
@@ -1425,21 +1434,21 @@
           "text": "racing",
           "start": 90.1,
           "end": 90.94
-        }
-      ]
-    },
-    {
-      "id": "line-40",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 90.94,
-      "end": 93.42,
-      "words": [
+        },
         {
           "text": "machine",
           "start": 90.94,
           "end": 91.22
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-41",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
+      "start": 91.22,
+      "end": 92.92,
+      "words": [
         {
           "text": "I",
           "start": 91.22,
@@ -1451,41 +1460,46 @@
           "end": 92.1
         },
         {
-          "text": "wide",
-          "start": 92.1,
-          "end": 92.42
+          "text": "by",
+          "start": 92.136,
+          "end": 92.332
         },
         {
-          "text": "and",
-          "start": 92.42,
-          "end": 92.62
+          "text": "in",
+          "start": 92.332,
+          "end": 92.528
         },
         {
-          "text": "upward",
-          "start": 92.62,
+          "text": "a",
+          "start": 92.528,
+          "end": 92.724
+        },
+        {
+          "text": "blur",
+          "start": 92.724,
           "end": 92.92
-        },
-        {
-          "text": "They",
-          "start": 92.92,
-          "end": 93.42
         }
       ]
     },
     {
-      "id": "line-41",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 93.42,
-      "end": 95.6,
+      "id": "line-42",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
+      "start": 92.92,
+      "end": 94.42,
       "words": [
+        {
+          "text": "They",
+          "start": 92.92,
+          "end": 93.42
+        },
         {
           "text": "say,",
           "start": 93.42,
           "end": 93.58
         },
         {
-          "text": "look",
+          "text": "\"look",
           "start": 93.78,
           "end": 93.9
         },
@@ -1495,10 +1509,19 @@
           "end": 94.08
         },
         {
-          "text": "her",
+          "text": "her\"",
           "start": 94.08,
           "end": 94.42
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-43",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
+      "start": 94.42,
+      "end": 96.78,
+      "words": [
         {
           "text": "I'm",
           "start": 94.42,
@@ -1507,22 +1530,13 @@
         {
           "text": "the",
           "start": 95.06,
-          "end": 95.18
+          "end": 95.16
         },
         {
           "text": "fastest",
           "start": 95.16,
           "end": 95.6
-        }
-      ]
-    },
-    {
-      "id": "line-42",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 95.6,
-      "end": 96.78,
-      "words": [
+        },
         {
           "text": "you've",
           "start": 95.6,
@@ -1541,11 +1555,11 @@
       ]
     },
     {
-      "id": "line-43",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
+      "id": "line-44",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
       "start": 97.86,
-      "end": 101.46,
+      "end": 100.08,
       "words": [
         {
           "text": "Feeling",
@@ -1571,7 +1585,16 @@
           "text": "speed",
           "start": 99.64,
           "end": 100.08
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-45",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
+      "start": 100.08,
+      "end": 103.0,
+      "words": [
         {
           "text": "When",
           "start": 100.08,
@@ -1581,16 +1604,7 @@
           "text": "we",
           "start": 101.1,
           "end": 101.46
-        }
-      ]
-    },
-    {
-      "id": "line-44",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 101.46,
-      "end": 104.44,
-      "words": [
+        },
         {
           "text": "go",
           "start": 101.46,
@@ -1600,7 +1614,16 @@
           "text": "fast",
           "start": 102.34,
           "end": 103.0
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-46",
+      "speaker": "Thomas/Percy/Nia",
+      "speakerColor": "#38bdf8",
+      "start": 103.32,
+      "end": 105.46,
+      "words": [
         {
           "text": "When",
           "start": 103.32,
@@ -1617,34 +1640,34 @@
           "end": 104.1
         },
         {
-          "text": "fast,",
+          "text": "fast",
           "start": 104.1,
           "end": 104.44
-        }
-      ]
-    },
-    {
-      "id": "line-45",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 104.72,
-      "end": 107.12,
-      "words": [
+        },
         {
           "text": "I",
           "start": 104.72,
-          "end": 104.84
+          "end": 104.82
         },
         {
           "text": "feel",
-          "start": 104.8,
+          "start": 104.82,
           "end": 105.0
         },
         {
           "text": "strong",
           "start": 105.0,
           "end": 105.46
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-47",
+      "speaker": "Thomas/Percy/Nia",
+      "speakerColor": "#38bdf8",
+      "start": 105.46,
+      "end": 108.24,
+      "words": [
         {
           "text": "I",
           "start": 105.46,
@@ -1664,16 +1687,7 @@
           "text": "I'm",
           "start": 106.4,
           "end": 107.12
-        }
-      ]
-    },
-    {
-      "id": "line-46",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 107.12,
-      "end": 109.92,
-      "words": [
+        },
         {
           "text": "speeding",
           "start": 107.12,
@@ -1683,7 +1697,16 @@
           "text": "along",
           "start": 107.5,
           "end": 108.24
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-48",
+      "speaker": "Thomas/Percy/Nia",
+      "speakerColor": "#38bdf8",
+      "start": 108.24,
+      "end": 109.92,
+      "words": [
         {
           "text": "I",
           "start": 108.24,
@@ -1712,20 +1735,20 @@
       ]
     },
     {
-      "id": "line-47",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
+      "id": "line-49",
+      "speaker": "Thomas/Percy/Nia",
+      "speakerColor": "#38bdf8",
       "start": 109.92,
-      "end": 111.9,
+      "end": 111.44,
       "words": [
         {
           "text": "With",
           "start": 109.92,
-          "end": 110.3
+          "end": 110.19
         },
         {
-          "text": "a",
-          "start": 110.3,
+          "text": "the",
+          "start": 110.19,
           "end": 110.46
         },
         {
@@ -1744,24 +1767,24 @@
           "end": 111.12
         },
         {
-          "text": "ears",
+          "text": "gears",
           "start": 111.12,
           "end": 111.44
-        },
-        {
-          "text": "Like",
-          "start": 111.44,
-          "end": 111.9
         }
       ]
     },
     {
-      "id": "line-48",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 111.9,
+      "id": "line-50",
+      "speaker": "Thomas/Percy/Nia",
+      "speakerColor": "#38bdf8",
+      "start": 111.44,
       "end": 113.88,
       "words": [
+        {
+          "text": "Like",
+          "start": 111.44,
+          "end": 111.9
+        },
         {
           "text": "nothing",
           "start": 111.9,
@@ -1786,20 +1809,6 @@
           "text": "wrong",
           "start": 113.44,
           "end": 113.88
-        }
-      ]
-    },
-    {
-      "id": "line-49",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#fb923c",
-      "start": 115.54,
-      "end": 115.96,
-      "words": [
-        {
-          "text": "You",
-          "start": 115.54,
-          "end": 115.96
         }
       ]
     }

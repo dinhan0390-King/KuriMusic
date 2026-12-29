@@ -1256,7 +1256,7 @@
       "speaker": "Tất cả",
       "speakerColor": "#f472b6",
       "start": 106.36,
-      "end": 111.2,
+      "end": 108.05,
       "words": [
         {
           "text": "Rethink",
@@ -1267,7 +1267,16 @@
           "text": "and",
           "start": 107.1,
           "end": 108.05
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-43",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 109.85,
+      "end": 111.2,
+      "words": [
         {
           "text": "repair!",
           "start": 109.85,
@@ -1276,7 +1285,7 @@
       ]
     },
     {
-      "id": "line-43",
+      "id": "line-44",
       "speaker": "Tất cả",
       "speakerColor": "#f472b6",
       "start": 113.52,

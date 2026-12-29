@@ -80,7 +80,7 @@
       "speaker": "Thomas & Friends",
       "speakerColor": "#4ade80",
       "start": 13.68,
-      "end": 18.48,
+      "end": 17.86,
       "words": [
         {
           "text": "There's",
@@ -88,8 +88,13 @@
           "end": 14.92
         },
         {
-          "text": "modern",
+          "text": "mud",
           "start": 14.92,
+          "end": 15.15
+        },
+        {
+          "text": "and",
+          "start": 15.15,
           "end": 15.38
         },
         {
@@ -111,11 +116,6 @@
           "text": "plants",
           "start": 17.34,
           "end": 17.86
-        },
-        {
-          "text": "too",
-          "start": 17.86,
-          "end": 18.48
         }
       ]
     },
@@ -123,9 +123,14 @@
       "id": "line-4",
       "speaker": "Thomas & Friends",
       "speakerColor": "#4ade80",
-      "start": 18.48,
+      "start": 17.86,
       "end": 22.4,
       "words": [
+        {
+          "text": "too",
+          "start": 17.86,
+          "end": 18.48
+        },
         {
           "text": "So",
           "start": 18.48,
@@ -600,7 +605,7 @@
           "end": 66.94
         },
         {
-          "text": "cuz",
+          "text": "'Cause",
           "start": 66.94,
           "end": 67.52
         },
@@ -650,7 +655,7 @@
       "speaker": "Thomas & Friends",
       "speakerColor": "#4ade80",
       "start": 70.98,
-      "end": 73.06,
+      "end": 73.74,
       "words": [
         {
           "text": "Caves,",
@@ -665,27 +670,18 @@
         {
           "text": "or",
           "start": 72.32,
-          "end": 72.44
+          "end": 72.42
         },
         {
           "text": "broken",
-          "start": 72.38,
+          "start": 72.42,
           "end": 72.72
         },
         {
           "text": "tracks,",
           "start": 72.72,
           "end": 73.06
-        }
-      ]
-    },
-    {
-      "id": "line-19",
-      "speaker": "Thomas & Friends",
-      "speakerColor": "#4ade80",
-      "start": 73.34,
-      "end": 74.98,
-      "words": [
+        },
         {
           "text": "I",
           "start": 73.34,
@@ -695,7 +691,16 @@
           "text": "think",
           "start": 73.52,
           "end": 73.74
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-19",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 73.74,
+      "end": 74.98,
+      "words": [
         {
           "text": "I'll",
           "start": 73.74,
@@ -819,7 +824,7 @@
           "end": 82.06
         },
         {
-          "text": "cuz",
+          "text": "'Cause",
           "start": 82.06,
           "end": 82.58
         },
@@ -843,18 +848,13 @@
           "end": 83.0
         },
         {
-          "text": "I",
+          "text": "got",
           "start": 83.0,
-          "end": 83.12
-        },
-        {
-          "text": "bought",
-          "start": 83.06,
-          "end": 83.18
+          "end": 83.1
         },
         {
           "text": "this",
-          "start": 83.12,
+          "start": 83.1,
           "end": 83.26
         },
         {
@@ -1063,9 +1063,9 @@
           "end": 97.66
         },
         {
-          "text": "bought",
+          "text": "got",
           "start": 97.66,
-          "end": 97.78
+          "end": 97.76
         },
         {
           "text": "this",
@@ -1094,7 +1094,7 @@
       "speaker": "Thomas & Friends",
       "speakerColor": "#4ade80",
       "start": 115.46,
-      "end": 117.56,
+      "end": 118.24,
       "words": [
         {
           "text": "Caves,",
@@ -1107,19 +1107,29 @@
           "end": 116.62
         },
         {
-          "text": "a",
+          "text": "or",
           "start": 116.82,
-          "end": 116.94
+          "end": 116.92
         },
         {
           "text": "broken",
-          "start": 116.88,
+          "start": 116.92,
           "end": 117.12
         },
         {
           "text": "track,",
           "start": 117.12,
           "end": 117.56
+        },
+        {
+          "text": "I",
+          "start": 117.96,
+          "end": 118.06
+        },
+        {
+          "text": "think",
+          "start": 118.06,
+          "end": 118.24
         }
       ]
     },
@@ -1127,19 +1137,9 @@
       "id": "line-30",
       "speaker": "Thomas & Friends",
       "speakerColor": "#4ade80",
-      "start": 117.96,
+      "start": 118.24,
       "end": 119.42,
       "words": [
-        {
-          "text": "I",
-          "start": 117.96,
-          "end": 118.08
-        },
-        {
-          "text": "think",
-          "start": 118.02,
-          "end": 118.24
-        },
         {
           "text": "I'll",
           "start": 118.24,
@@ -1274,7 +1274,7 @@
         {
           "text": "cause",
           "start": 126.98,
-          "end": 127.1
+          "end": 127.08
         },
         {
           "text": "I've",
@@ -1313,12 +1313,12 @@
       "speaker": "Thomas & Friends",
       "speakerColor": "#4ade80",
       "start": 130.84,
-      "end": 132.4,
+      "end": 132.94,
       "words": [
         {
           "text": "Percy",
           "start": 130.84,
-          "end": 130.96
+          "end": 130.94
         },
         {
           "text": "gave",
@@ -1344,6 +1344,11 @@
           "text": "me,",
           "start": 132.22,
           "end": 132.4
+        },
+        {
+          "text": "I'm",
+          "start": 132.48,
+          "end": 132.94
         }
       ]
     },
@@ -1351,14 +1356,9 @@
       "id": "line-36",
       "speaker": "Thomas & Friends",
       "speakerColor": "#4ade80",
-      "start": 132.48,
+      "start": 132.94,
       "end": 134.4,
       "words": [
-        {
-          "text": "I'm",
-          "start": 132.48,
-          "end": 132.94
-        },
         {
           "text": "lucky",
           "start": 132.94,
@@ -1501,12 +1501,12 @@
           "end": 143.38
         },
         {
-          "text": "I'm",
+          "text": "I've",
           "start": 143.38,
           "end": 143.62
         },
         {
-          "text": "on",
+          "text": "got",
           "start": 143.62,
           "end": 143.74
         },
