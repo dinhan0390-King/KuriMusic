@@ -376,7 +376,7 @@
       "speaker": "Sandy",
       "speakerColor": "#facc15",
       "start": 50.73,
-      "end": 54.12,
+      "end": 52.16,
       "words": [
         {
           "text": "There's",
@@ -392,7 +392,16 @@
           "text": "enough,",
           "start": 51.6,
           "end": 52.16
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-13",
+      "speaker": "Sandy",
+      "speakerColor": "#facc15",
+      "start": 52.16,
+      "end": 54.12,
+      "words": [
         {
           "text": "it's",
           "start": 52.16,
@@ -416,7 +425,7 @@
       ]
     },
     {
-      "id": "line-13",
+      "id": "line-14",
       "speaker": "Sandy",
       "speakerColor": "#facc15",
       "start": 54.43,
@@ -450,7 +459,7 @@
       ]
     },
     {
-      "id": "line-14",
+      "id": "line-15",
       "speaker": "Sandy",
       "speakerColor": "#facc15",
       "start": 58.83,
@@ -484,7 +493,7 @@
       ]
     },
     {
-      "id": "line-15",
+      "id": "line-16",
       "speaker": "Sandy",
       "speakerColor": "#facc15",
       "start": 62.09,
@@ -523,7 +532,7 @@
       ]
     },
     {
-      "id": "line-16",
+      "id": "line-17",
       "speaker": "Whiff",
       "speakerColor": "#34d399",
       "start": 64.65,
@@ -557,7 +566,7 @@
       ]
     },
     {
-      "id": "line-17",
+      "id": "line-18",
       "speaker": "Whiff",
       "speakerColor": "#34d399",
       "start": 66.93,
@@ -586,7 +595,7 @@
       ]
     },
     {
-      "id": "line-18",
+      "id": "line-19",
       "speaker": "Whiff",
       "speakerColor": "#34d399",
       "start": 82.61,
@@ -625,7 +634,7 @@
       ]
     },
     {
-      "id": "line-19",
+      "id": "line-20",
       "speaker": "Whiff",
       "speakerColor": "#34d399",
       "start": 85.75,
@@ -664,7 +673,7 @@
       ]
     },
     {
-      "id": "line-20",
+      "id": "line-21",
       "speaker": "Whiff",
       "speakerColor": "#34d399",
       "start": 89.77,
@@ -703,7 +712,7 @@
       ]
     },
     {
-      "id": "line-21",
+      "id": "line-22",
       "speaker": "Whiff",
       "speakerColor": "#34d399",
       "start": 92.65,
@@ -742,9 +751,9 @@
       ]
     },
     {
-      "id": "line-22",
-      "speaker": "Whiff/Sandy",
-      "speakerColor": "#facc15",
+      "id": "line-23",
+      "speaker": "Whiff & Sandy",
+      "speakerColor": "#34d399",
       "start": 97.81,
       "end": 98.55,
       "words": [
@@ -761,9 +770,9 @@
       ]
     },
     {
-      "id": "line-23",
-      "speaker": "Whiff/Sandy",
-      "speakerColor": "#facc15",
+      "id": "line-24",
+      "speaker": "Whiff & Sandy",
+      "speakerColor": "#34d399",
       "start": 98.89,
       "end": 99.31,
       "words": [
@@ -785,9 +794,9 @@
       ]
     },
     {
-      "id": "line-24",
-      "speaker": "Whiff/Sandy",
-      "speakerColor": "#facc15",
+      "id": "line-25",
+      "speaker": "Whiff & Sandy",
+      "speakerColor": "#34d399",
       "start": 99.45,
       "end": 101.07,
       "words": [
@@ -834,9 +843,9 @@
       ]
     },
     {
-      "id": "line-25",
-      "speaker": "Whiff/Sandy",
-      "speakerColor": "#facc15",
+      "id": "line-26",
+      "speaker": "Whiff & Sandy",
+      "speakerColor": "#34d399",
       "start": 101.31,
       "end": 103.23,
       "words": [
@@ -873,9 +882,9 @@
       ]
     },
     {
-      "id": "line-26",
-      "speaker": "Whiff/Sandy",
-      "speakerColor": "#facc15",
+      "id": "line-27",
+      "speaker": "Whiff & Sandy",
+      "speakerColor": "#34d399",
       "start": 103.23,
       "end": 104.59,
       "words": [

@@ -9,7 +9,7 @@
   "lines": [
     {
       "id": "line-1",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 0.05,
       "end": 0.76,
@@ -28,7 +28,7 @@
     },
     {
       "id": "line-2",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 1.34,
       "end": 2.22,
@@ -57,7 +57,7 @@
     },
     {
       "id": "line-3",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 2.22,
       "end": 4.28,
@@ -96,7 +96,7 @@
     },
     {
       "id": "line-4",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 4.28,
       "end": 5.4,
@@ -130,7 +130,7 @@
     },
     {
       "id": "line-5",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 5.4,
       "end": 7.06,
@@ -174,7 +174,7 @@
     },
     {
       "id": "line-6",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 7.06,
       "end": 8.46,
@@ -198,7 +198,7 @@
     },
     {
       "id": "line-7",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 8.96,
       "end": 9.72,
@@ -217,7 +217,7 @@
     },
     {
       "id": "line-8",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 10.3,
       "end": 11.68,
@@ -251,7 +251,7 @@
     },
     {
       "id": "line-9",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 12.02,
       "end": 13.12,
@@ -285,7 +285,7 @@
     },
     {
       "id": "line-10",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 13.12,
       "end": 14.42,
@@ -324,7 +324,7 @@
     },
     {
       "id": "line-11",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 14.43,
       "end": 15.55,
@@ -348,7 +348,7 @@
     },
     {
       "id": "line-12",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 15.68,
       "end": 16.58,
@@ -387,7 +387,7 @@
     },
     {
       "id": "line-13",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 16.58,
       "end": 18.08,
@@ -431,10 +431,10 @@
     },
     {
       "id": "line-14",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 18.2,
-      "end": 20.7,
+      "end": 19.32,
       "words": [
         {
           "text": "The",
@@ -455,7 +455,16 @@
           "text": "sprung",
           "start": 19.02,
           "end": 19.32
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-15",
+      "speaker": "Thomas & Percy",
+      "speakerColor": "#38bdf8",
+      "start": 19.32,
+      "end": 20.7,
+      "words": [
         {
           "text": "in",
           "start": 19.32,
@@ -479,8 +488,8 @@
       ]
     },
     {
-      "id": "line-15",
-      "speaker": "Thomas/Percy",
+      "id": "line-16",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 20.7,
       "end": 22.48,
@@ -508,8 +517,8 @@
       ]
     },
     {
-      "id": "line-16",
-      "speaker": "Thomas/Percy",
+      "id": "line-17",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 22.82,
       "end": 23.74,
@@ -527,8 +536,8 @@
       ]
     },
     {
-      "id": "line-17",
-      "speaker": "Thomas/Percy",
+      "id": "line-18",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 24.24,
       "end": 25.94,
@@ -566,8 +575,8 @@
       ]
     },
     {
-      "id": "line-18",
-      "speaker": "Thomas/Percy",
+      "id": "line-19",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 25.94,
       "end": 26.92,
@@ -600,8 +609,8 @@
       ]
     },
     {
-      "id": "line-19",
-      "speaker": "Thomas/Percy",
+      "id": "line-20",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 26.92,
       "end": 28.86,
@@ -639,8 +648,8 @@
       ]
     },
     {
-      "id": "line-20",
-      "speaker": "Thomas/Percy",
+      "id": "line-21",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 28.86,
       "end": 30.18,
@@ -663,8 +672,8 @@
       ]
     },
     {
-      "id": "line-21",
-      "speaker": "Thomas/Percy",
+      "id": "line-22",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 30.86,
       "end": 31.4,
@@ -682,8 +691,8 @@
       ]
     },
     {
-      "id": "line-22",
-      "speaker": "Thomas/Percy",
+      "id": "line-23",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 31.72,
       "end": 33.56,
@@ -711,8 +720,8 @@
       ]
     },
     {
-      "id": "line-23",
-      "speaker": "Thomas/Percy",
+      "id": "line-24",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 33.56,
       "end": 34.78,
@@ -745,11 +754,11 @@
       ]
     },
     {
-      "id": "line-24",
-      "speaker": "Thomas/Percy",
+      "id": "line-25",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 34.78,
-      "end": 37.2,
+      "end": 35.84,
       "words": [
         {
           "text": "And",
@@ -770,7 +779,16 @@
           "text": "above",
           "start": 35.46,
           "end": 35.84
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-26",
+      "speaker": "Thomas & Percy",
+      "speakerColor": "#38bdf8",
+      "start": 35.84,
+      "end": 37.2,
+      "words": [
         {
           "text": "is",
           "start": 35.84,
@@ -794,8 +812,8 @@
       ]
     },
     {
-      "id": "line-25",
-      "speaker": "Thomas/Percy",
+      "id": "line-27",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 37.2,
       "end": 38.94,
@@ -833,8 +851,8 @@
       ]
     },
     {
-      "id": "line-26",
-      "speaker": "Thomas/Percy",
+      "id": "line-28",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 38.94,
       "end": 39.84,
@@ -857,11 +875,11 @@
       ]
     },
     {
-      "id": "line-27",
-      "speaker": "Thomas/Percy",
+      "id": "line-29",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 39.9,
-      "end": 42.28,
+      "end": 41.08,
       "words": [
         {
           "text": "Cause",
@@ -882,7 +900,16 @@
           "text": "that",
           "start": 40.86,
           "end": 41.08
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-30",
+      "speaker": "Thomas & Percy",
+      "speakerColor": "#38bdf8",
+      "start": 41.08,
+      "end": 42.28,
+      "words": [
         {
           "text": "springtime",
           "start": 41.08,
@@ -901,8 +928,8 @@
       ]
     },
     {
-      "id": "line-28",
-      "speaker": "Thomas/Percy",
+      "id": "line-31",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 42.78,
       "end": 44.24,
@@ -930,8 +957,8 @@
       ]
     },
     {
-      "id": "line-29",
-      "speaker": "Thomas/Percy",
+      "id": "line-32",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 44.56,
       "end": 45.42,
@@ -949,8 +976,8 @@
       ]
     },
     {
-      "id": "line-30",
-      "speaker": "Thomas/Percy",
+      "id": "line-33",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 45.42,
       "end": 47.64,
@@ -988,8 +1015,8 @@
       ]
     },
     {
-      "id": "line-31",
-      "speaker": "Thomas/Percy",
+      "id": "line-34",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 47.64,
       "end": 48.8,
@@ -1022,8 +1049,8 @@
       ]
     },
     {
-      "id": "line-32",
-      "speaker": "Thomas/Percy",
+      "id": "line-35",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 48.8,
       "end": 50.52,
@@ -1061,8 +1088,8 @@
       ]
     },
     {
-      "id": "line-33",
-      "speaker": "Thomas/Percy",
+      "id": "line-36",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 50.52,
       "end": 51.88,
@@ -1085,8 +1112,8 @@
       ]
     },
     {
-      "id": "line-34",
-      "speaker": "Thomas/Percy",
+      "id": "line-37",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 51.88,
       "end": 53.1,
@@ -1104,11 +1131,11 @@
       ]
     },
     {
-      "id": "line-35",
-      "speaker": "Thomas/Percy",
+      "id": "line-38",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 53.54,
-      "end": 55.82,
+      "end": 54.74,
       "words": [
         {
           "text": "There's",
@@ -1124,7 +1151,16 @@
           "text": "problem",
           "start": 54.22,
           "end": 54.74
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-39",
+      "speaker": "Thomas & Percy",
+      "speakerColor": "#38bdf8",
+      "start": 54.74,
+      "end": 55.82,
+      "words": [
         {
           "text": "that",
           "start": 54.74,
@@ -1148,11 +1184,11 @@
       ]
     },
     {
-      "id": "line-36",
-      "speaker": "Thomas/Percy",
+      "id": "line-40",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 55.82,
-      "end": 58.4,
+      "end": 57.14,
       "words": [
         {
           "text": "Cause",
@@ -1173,7 +1209,16 @@
           "text": "always",
           "start": 56.66,
           "end": 57.14
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-41",
+      "speaker": "Thomas & Percy",
+      "speakerColor": "#38bdf8",
+      "start": 57.14,
+      "end": 58.4,
+      "words": [
         {
           "text": "start",
           "start": 57.14,
@@ -1192,8 +1237,8 @@
       ]
     },
     {
-      "id": "line-37",
-      "speaker": "Thomas/Percy",
+      "id": "line-42",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 58.4,
       "end": 59.88,
@@ -1216,7 +1261,7 @@
       ]
     },
     {
-      "id": "line-38",
+      "id": "line-43",
       "speaker": "Thomas",
       "speakerColor": "#38bdf8",
       "start": 64.98,
@@ -1255,8 +1300,8 @@
       ]
     },
     {
-      "id": "line-39",
-      "speaker": "Thomas/Percy",
+      "id": "line-44",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 67.56,
       "end": 68.78,
@@ -1274,8 +1319,8 @@
       ]
     },
     {
-      "id": "line-40",
-      "speaker": "Thomas/Percy",
+      "id": "line-45",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 69.4,
       "end": 70.78,
@@ -1308,8 +1353,8 @@
       ]
     },
     {
-      "id": "line-41",
-      "speaker": "Thomas/Percy",
+      "id": "line-46",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 70.78,
       "end": 72.13,
@@ -1342,8 +1387,8 @@
       ]
     },
     {
-      "id": "line-42",
-      "speaker": "Thomas/Percy",
+      "id": "line-47",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 72.13,
       "end": 73.44,
@@ -1381,8 +1426,8 @@
       ]
     },
     {
-      "id": "line-43",
-      "speaker": "Thomas/Percy",
+      "id": "line-48",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 73.45,
       "end": 74.45,
@@ -1405,8 +1450,8 @@
       ]
     },
     {
-      "id": "line-44",
-      "speaker": "Thomas/Percy",
+      "id": "line-49",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 74.48,
       "end": 75.6,
@@ -1444,8 +1489,8 @@
       ]
     },
     {
-      "id": "line-45",
-      "speaker": "Thomas/Percy",
+      "id": "line-50",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 75.6,
       "end": 77.08,
@@ -1488,11 +1533,11 @@
       ]
     },
     {
-      "id": "line-46",
-      "speaker": "Thomas/Percy",
+      "id": "line-51",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 77.173,
-      "end": 79.72,
+      "end": 78.36,
       "words": [
         {
           "text": "The",
@@ -1513,7 +1558,16 @@
           "text": "sprung",
           "start": 78.08,
           "end": 78.36
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-52",
+      "speaker": "Thomas & Percy",
+      "speakerColor": "#38bdf8",
+      "start": 78.36,
+      "end": 79.72,
+      "words": [
         {
           "text": "in",
           "start": 78.36,
@@ -1537,8 +1591,8 @@
       ]
     },
     {
-      "id": "line-47",
-      "speaker": "Thomas/Percy",
+      "id": "line-53",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 79.72,
       "end": 81.54,
@@ -1566,8 +1620,8 @@
       ]
     },
     {
-      "id": "line-48",
-      "speaker": "Thomas/Percy",
+      "id": "line-54",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 81.54,
       "end": 82.84,
@@ -1585,8 +1639,8 @@
       ]
     },
     {
-      "id": "line-49",
-      "speaker": "Thomas/Percy",
+      "id": "line-55",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 82.84,
       "end": 84.98,
@@ -1624,8 +1678,8 @@
       ]
     },
     {
-      "id": "line-50",
-      "speaker": "Thomas/Percy",
+      "id": "line-56",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 84.98,
       "end": 86.2,
@@ -1658,8 +1712,8 @@
       ]
     },
     {
-      "id": "line-51",
-      "speaker": "Thomas/Percy",
+      "id": "line-57",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 86.36,
       "end": 87.96,
@@ -1697,8 +1751,8 @@
       ]
     },
     {
-      "id": "line-52",
-      "speaker": "Thomas/Percy",
+      "id": "line-58",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 87.96,
       "end": 89.24,
@@ -1721,8 +1775,8 @@
       ]
     },
     {
-      "id": "line-53",
-      "speaker": "Thomas/Percy",
+      "id": "line-59",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 89.54,
       "end": 90.46,
@@ -1740,8 +1794,8 @@
       ]
     },
     {
-      "id": "line-54",
-      "speaker": "Thomas/Percy",
+      "id": "line-60",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 91.14,
       "end": 92.56,
@@ -1769,8 +1823,8 @@
       ]
     },
     {
-      "id": "line-55",
-      "speaker": "Thomas/Percy",
+      "id": "line-61",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 92.56,
       "end": 93.86,
@@ -1803,11 +1857,11 @@
       ]
     },
     {
-      "id": "line-56",
-      "speaker": "Thomas/Percy",
+      "id": "line-62",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 93.86,
-      "end": 96.24,
+      "end": 94.92,
       "words": [
         {
           "text": "And",
@@ -1828,7 +1882,16 @@
           "text": "above",
           "start": 94.52,
           "end": 94.92
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-63",
+      "speaker": "Thomas & Percy",
+      "speakerColor": "#38bdf8",
+      "start": 94.92,
+      "end": 96.24,
+      "words": [
         {
           "text": "is",
           "start": 94.92,
@@ -1852,8 +1915,8 @@
       ]
     },
     {
-      "id": "line-57",
-      "speaker": "Thomas/Percy",
+      "id": "line-64",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 96.24,
       "end": 97.98,
@@ -1891,8 +1954,8 @@
       ]
     },
     {
-      "id": "line-58",
-      "speaker": "Thomas/Percy",
+      "id": "line-65",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 97.98,
       "end": 98.91,
@@ -1915,11 +1978,11 @@
       ]
     },
     {
-      "id": "line-59",
-      "speaker": "Thomas/Percy",
+      "id": "line-66",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 98.94,
-      "end": 101.76,
+      "end": 100.5,
       "words": [
         {
           "text": "Cause",
@@ -1940,7 +2003,16 @@
           "text": "that",
           "start": 100.14,
           "end": 100.5
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-67",
+      "speaker": "Thomas & Percy",
+      "speakerColor": "#38bdf8",
+      "start": 100.56,
+      "end": 101.76,
+      "words": [
         {
           "text": "springtime",
           "start": 100.56,
@@ -1959,8 +2031,8 @@
       ]
     },
     {
-      "id": "line-60",
-      "speaker": "Thomas/Percy",
+      "id": "line-68",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 101.82,
       "end": 103.3,
@@ -1988,8 +2060,8 @@
       ]
     },
     {
-      "id": "line-61",
-      "speaker": "Thomas/Percy",
+      "id": "line-69",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 103.64,
       "end": 104.5,
@@ -2007,8 +2079,8 @@
       ]
     },
     {
-      "id": "line-62",
-      "speaker": "Thomas/Percy",
+      "id": "line-70",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 104.98,
       "end": 106.64,
@@ -2046,8 +2118,8 @@
       ]
     },
     {
-      "id": "line-63",
-      "speaker": "Thomas/Percy",
+      "id": "line-71",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 106.64,
       "end": 107.86,
@@ -2080,8 +2152,8 @@
       ]
     },
     {
-      "id": "line-64",
-      "speaker": "Thomas/Percy",
+      "id": "line-72",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 107.86,
       "end": 109.62,
@@ -2119,8 +2191,8 @@
       ]
     },
     {
-      "id": "line-65",
-      "speaker": "Thomas/Percy",
+      "id": "line-73",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 109.62,
       "end": 110.94,
@@ -2143,8 +2215,8 @@
       ]
     },
     {
-      "id": "line-66",
-      "speaker": "Thomas/Percy",
+      "id": "line-74",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 111.24,
       "end": 112.16,
@@ -2162,11 +2234,11 @@
       ]
     },
     {
-      "id": "line-67",
-      "speaker": "Thomas/Percy",
+      "id": "line-75",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 112.74,
-      "end": 114.88,
+      "end": 113.78,
       "words": [
         {
           "text": "There's",
@@ -2182,7 +2254,16 @@
           "text": "problem",
           "start": 113.32,
           "end": 113.78
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-76",
+      "speaker": "Thomas & Percy",
+      "speakerColor": "#38bdf8",
+      "start": 113.78,
+      "end": 114.88,
+      "words": [
         {
           "text": "that",
           "start": 113.78,
@@ -2206,11 +2287,11 @@
       ]
     },
     {
-      "id": "line-68",
-      "speaker": "Thomas/Percy",
+      "id": "line-77",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 114.88,
-      "end": 117.38,
+      "end": 116.24,
       "words": [
         {
           "text": "Cause",
@@ -2231,7 +2312,16 @@
           "text": "always",
           "start": 116.04,
           "end": 116.24
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-78",
+      "speaker": "Thomas & Percy",
+      "speakerColor": "#38bdf8",
+      "start": 116.24,
+      "end": 117.38,
+      "words": [
         {
           "text": "start",
           "start": 116.24,
@@ -2250,8 +2340,8 @@
       ]
     },
     {
-      "id": "line-69",
-      "speaker": "Thomas/Percy",
+      "id": "line-79",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 117.38,
       "end": 118.97,

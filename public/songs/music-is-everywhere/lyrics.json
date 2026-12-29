@@ -9,8 +9,8 @@
   "lines": [
     {
       "id": "line-1",
-      "speaker": "Thomas/Percy/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 7.7,
       "end": 9.78,
       "words": [
@@ -48,8 +48,8 @@
     },
     {
       "id": "line-2",
-      "speaker": "Thomas/Percy/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 10.012,
       "end": 11.356,
       "words": [
@@ -72,8 +72,8 @@
     },
     {
       "id": "line-3",
-      "speaker": "Thomas/Percy/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 11.488,
       "end": 12.832,
       "words": [
@@ -96,8 +96,8 @@
     },
     {
       "id": "line-4",
-      "speaker": "Thomas/Percy/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 12.964,
       "end": 14.308,
       "words": [
@@ -120,8 +120,8 @@
     },
     {
       "id": "line-5",
-      "speaker": "Thomas/Percy/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 14.44,
       "end": 16.16,
       "words": [
@@ -159,8 +159,8 @@
     },
     {
       "id": "line-6",
-      "speaker": "Thomas/Percy/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 16.4,
       "end": 17.88,
       "words": [
@@ -183,8 +183,8 @@
     },
     {
       "id": "line-7",
-      "speaker": "Thomas/Percy/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 18.08,
       "end": 19.74,
       "words": [
@@ -207,10 +207,10 @@
     },
     {
       "id": "line-8",
-      "speaker": "Thomas/Percy/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 21.28,
-      "end": 23.8,
+      "end": 22.21,
       "words": [
         {
           "text": "Hooks",
@@ -226,7 +226,16 @@
           "text": "mailboxes;",
           "start": 21.8,
           "end": 22.21
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-9",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 22.21,
+      "end": 23.8,
+      "words": [
         {
           "text": "bong,",
           "start": 22.21,
@@ -250,9 +259,9 @@
       ]
     },
     {
-      "id": "line-9",
-      "speaker": "Thomas/Percy/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "id": "line-10",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 23.85,
       "end": 25.06,
       "words": [
@@ -274,9 +283,9 @@
       ]
     },
     {
-      "id": "line-10",
-      "speaker": "Thomas/Percy/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "id": "line-11",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 25.16,
       "end": 26.5,
       "words": [
@@ -298,11 +307,11 @@
       ]
     },
     {
-      "id": "line-11",
-      "speaker": "Thomas/Percy/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "id": "line-12",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 27.56,
-      "end": 29.8,
+      "end": 28.65,
       "words": [
         {
           "text": "Hooks",
@@ -318,7 +327,16 @@
           "text": "mailboxes;",
           "start": 28.14,
           "end": 28.65
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-13",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 28.65,
+      "end": 29.8,
+      "words": [
         {
           "text": "bong,",
           "start": 28.65,
@@ -342,9 +360,9 @@
       ]
     },
     {
-      "id": "line-12",
-      "speaker": "Thomas/Percy/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "id": "line-14",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 29.8,
       "end": 32.58,
       "words": [
@@ -366,11 +384,11 @@
       ]
     },
     {
-      "id": "line-13",
-      "speaker": "Thomas/Percy/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "id": "line-15",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 33.56,
-      "end": 36.52,
+      "end": 35.04,
       "words": [
         {
           "text": "Wind",
@@ -391,7 +409,16 @@
           "text": "pipes",
           "start": 34.74,
           "end": 35.04
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-16",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 35.04,
+      "end": 36.52,
+      "words": [
         {
           "text": "goes",
           "start": 35.04,
@@ -410,9 +437,9 @@
       ]
     },
     {
-      "id": "line-14",
-      "speaker": "Thomas/Percy/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "id": "line-17",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 38.38,
       "end": 38.66,
       "words": [
@@ -424,9 +451,9 @@
       ]
     },
     {
-      "id": "line-15",
-      "speaker": "Thomas/Percy/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "id": "line-18",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 38.666,
       "end": 39.523,
       "words": [
@@ -448,9 +475,9 @@
       ]
     },
     {
-      "id": "line-16",
-      "speaker": "Thomas/Percy/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "id": "line-19",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 39.523,
       "end": 40.38,
       "words": [
@@ -472,11 +499,11 @@
       ]
     },
     {
-      "id": "line-17",
-      "speaker": "Thomas/Percy/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "id": "line-20",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 40.38,
-      "end": 43.047,
+      "end": 42.273,
       "words": [
         {
           "text": "Wind",
@@ -507,7 +534,16 @@
           "text": "whoosh,",
           "start": 41.86,
           "end": 42.273
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-21",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 42.273,
+      "end": 43.047,
+      "words": [
         {
           "text": "whoosh,",
           "start": 42.273,
@@ -521,9 +557,9 @@
       ]
     },
     {
-      "id": "line-18",
-      "speaker": "Thomas/Percy/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "id": "line-22",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 43.1,
       "end": 45.24,
       "words": [
@@ -545,7 +581,7 @@
       ]
     },
     {
-      "id": "line-19",
+      "id": "line-23",
       "speaker": "Percy",
       "speakerColor": "#4ade80",
       "start": 46.0,
@@ -584,7 +620,7 @@
       ]
     },
     {
-      "id": "line-20",
+      "id": "line-24",
       "speaker": "Percy",
       "speakerColor": "#4ade80",
       "start": 47.98,
@@ -608,7 +644,7 @@
       ]
     },
     {
-      "id": "line-21",
+      "id": "line-25",
       "speaker": "Percy",
       "speakerColor": "#4ade80",
       "start": 48.4,
@@ -632,7 +668,7 @@
       ]
     },
     {
-      "id": "line-22",
+      "id": "line-26",
       "speaker": "Percy",
       "speakerColor": "#4ade80",
       "start": 49.14,
@@ -656,7 +692,7 @@
       ]
     },
     {
-      "id": "line-23",
+      "id": "line-27",
       "speaker": "Percy",
       "speakerColor": "#4ade80",
       "start": 52.26,
@@ -695,7 +731,7 @@
       ]
     },
     {
-      "id": "line-24",
+      "id": "line-28",
       "speaker": "Percy",
       "speakerColor": "#4ade80",
       "start": 56.38,
@@ -719,9 +755,9 @@
       ]
     },
     {
-      "id": "line-25",
-      "speaker": "Thomas/Percy/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "id": "line-29",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 58.14,
       "end": 61.62,
       "words": [
@@ -758,9 +794,9 @@
       ]
     },
     {
-      "id": "line-26",
-      "speaker": "Thomas/Percy/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "id": "line-30",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 65.36,
       "end": 67.5,
       "words": [
@@ -782,9 +818,9 @@
       ]
     },
     {
-      "id": "line-27",
-      "speaker": "Thomas/Percy/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "id": "line-31",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 71.88,
       "end": 73.88,
       "words": [
@@ -816,7 +852,7 @@
       ]
     },
     {
-      "id": "line-28",
+      "id": "line-32",
       "speaker": "Percy",
       "speakerColor": "#4ade80",
       "start": 77.88,
@@ -855,7 +891,7 @@
       ]
     },
     {
-      "id": "line-29",
+      "id": "line-33",
       "speaker": "Percy",
       "speakerColor": "#4ade80",
       "start": 84.5,
@@ -879,9 +915,9 @@
       ]
     },
     {
-      "id": "line-30",
-      "speaker": "Thomas/Percy/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "id": "line-34",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 88.14,
       "end": 91.08,
       "words": [
@@ -923,9 +959,9 @@
       ]
     },
     {
-      "id": "line-31",
-      "speaker": "Thomas/Percy/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "id": "line-35",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 91.28,
       "end": 92.72,
       "words": [
@@ -947,9 +983,9 @@
       ]
     },
     {
-      "id": "line-32",
-      "speaker": "Thomas/Percy/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "id": "line-36",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 92.76,
       "end": 94.16,
       "words": [
@@ -971,9 +1007,9 @@
       ]
     },
     {
-      "id": "line-33",
-      "speaker": "Thomas/Percy/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "id": "line-37",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 94.16,
       "end": 97.56,
       "words": [
@@ -1015,9 +1051,9 @@
       ]
     },
     {
-      "id": "line-34",
-      "speaker": "Thomas/Percy/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "id": "line-38",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 97.74,
       "end": 99.42,
       "words": [

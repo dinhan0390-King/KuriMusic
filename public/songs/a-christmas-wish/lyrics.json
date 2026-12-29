@@ -296,8 +296,8 @@
     },
     {
       "id": "line-9",
-      "speaker": "Nia/Kana",
-      "speakerColor": "#38bdf8",
+      "speaker": "Nia & Kana",
+      "speakerColor": "#fb923c",
       "start": 32.04,
       "end": 34.18,
       "words": [
@@ -325,8 +325,8 @@
     },
     {
       "id": "line-10",
-      "speaker": "Nia/Kana",
-      "speakerColor": "#38bdf8",
+      "speaker": "Nia & Kana",
+      "speakerColor": "#fb923c",
       "start": 34.18,
       "end": 36.14,
       "words": [
@@ -369,7 +369,7 @@
     },
     {
       "id": "line-11",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 36.14,
       "end": 38.48,
@@ -413,7 +413,7 @@
     },
     {
       "id": "line-12",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 38.82,
       "end": 40.12,
@@ -608,8 +608,8 @@
     },
     {
       "id": "line-17",
-      "speaker": "Nia/Kana",
-      "speakerColor": "#38bdf8",
+      "speaker": "Nia & Kana",
+      "speakerColor": "#fb923c",
       "start": 77.26,
       "end": 79.14,
       "words": [
@@ -637,8 +637,8 @@
     },
     {
       "id": "line-18",
-      "speaker": "Nia/Kana",
-      "speakerColor": "#38bdf8",
+      "speaker": "Nia & Kana",
+      "speakerColor": "#fb923c",
       "start": 79.14,
       "end": 81.16,
       "words": [
@@ -681,7 +681,7 @@
     },
     {
       "id": "line-19",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 81.16,
       "end": 83.52,
@@ -725,7 +725,7 @@
     },
     {
       "id": "line-20",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 83.84,
       "end": 85.5,

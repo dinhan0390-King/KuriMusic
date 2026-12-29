@@ -119,6 +119,26 @@ def audit_song(meta: dict) -> dict:
     if max_b >= 5:
         issues.append(f"BURST({max_b})")
 
+    # Layout checks: leaked speaker tokens, oversized speaker badges, overly long lines
+    leaked_sp = 0
+    long_sp = 0
+    long_lines = 0
+    for l in lines:
+        if len(str(l.get("speaker", ""))) > 22:
+            long_sp += 1
+        lw = l.get("words", [])
+        for w in lw:
+            if "/" in w["text"] and len(w["text"]) > 12:
+                leaked_sp += 1
+        if len(lw) >= 5 and len(" ".join(w["text"] for w in lw)) > 42:
+            long_lines += 1
+    if leaked_sp:
+        issues.append(f"LEAKED_SP({leaked_sp})")
+    if long_sp:
+        issues.append(f"LONG_SP({long_sp})")
+    if long_lines:
+        issues.append(f"LONG_LINE({long_lines})")
+
     first_t = words[0]["start"] if words else 0.0
     last_t = words[-1]["end"] if words else 0.0
     sample = " | ".join(" ".join(w["text"] for w in l["words"]) for l in lines[:2])

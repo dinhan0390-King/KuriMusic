@@ -601,7 +601,7 @@
       "speaker": "Bruno",
       "speakerColor": "#fb7185",
       "start": 43.58,
-      "end": 45.641,
+      "end": 44.188,
       "words": [
         {
           "text": "Don't",
@@ -622,7 +622,16 @@
           "text": "speed",
           "start": 44.0,
           "end": 44.188
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-18",
+      "speaker": "Bruno",
+      "speakerColor": "#fb7185",
+      "start": 44.2,
+      "end": 45.641,
+      "words": [
         {
           "text": "become",
           "start": 44.2,
@@ -641,7 +650,7 @@
       ]
     },
     {
-      "id": "line-18",
+      "id": "line-19",
       "speaker": "Bruno",
       "speakerColor": "#fb7185",
       "start": 45.67,
@@ -680,7 +689,7 @@
       ]
     },
     {
-      "id": "line-19",
+      "id": "line-20",
       "speaker": "Bruno & Diesel",
       "speakerColor": "#f59e0b",
       "start": 56.616,
@@ -709,7 +718,7 @@
       ]
     },
     {
-      "id": "line-20",
+      "id": "line-21",
       "speaker": "Bruno",
       "speakerColor": "#fb7185",
       "start": 64.98,
@@ -748,7 +757,7 @@
       ]
     },
     {
-      "id": "line-21",
+      "id": "line-22",
       "speaker": "Bruno & Diesel",
       "speakerColor": "#f59e0b",
       "start": 67.06,
@@ -787,7 +796,7 @@
       ]
     },
     {
-      "id": "line-22",
+      "id": "line-23",
       "speaker": "Bruno",
       "speakerColor": "#fb7185",
       "start": 69.2,
@@ -836,7 +845,7 @@
       ]
     },
     {
-      "id": "line-23",
+      "id": "line-24",
       "speaker": "Bruno",
       "speakerColor": "#fb7185",
       "start": 70.96,
@@ -880,7 +889,7 @@
       ]
     },
     {
-      "id": "line-24",
+      "id": "line-25",
       "speaker": "Bruno & Diesel",
       "speakerColor": "#f59e0b",
       "start": 72.72,
@@ -909,7 +918,7 @@
       ]
     },
     {
-      "id": "line-25",
+      "id": "line-26",
       "speaker": "Bruno",
       "speakerColor": "#fb7185",
       "start": 77.42,
@@ -938,7 +947,7 @@
       ]
     },
     {
-      "id": "line-26",
+      "id": "line-27",
       "speaker": "Bruno",
       "speakerColor": "#fb7185",
       "start": 78.86,
@@ -972,7 +981,7 @@
       ]
     },
     {
-      "id": "line-27",
+      "id": "line-28",
       "speaker": "Diesel",
       "speakerColor": "#94a3b8",
       "start": 81.04,
@@ -1021,7 +1030,7 @@
       ]
     },
     {
-      "id": "line-28",
+      "id": "line-29",
       "speaker": "Bruno",
       "speakerColor": "#fb7185",
       "start": 83.38,
@@ -1060,7 +1069,7 @@
       ]
     },
     {
-      "id": "line-29",
+      "id": "line-30",
       "speaker": "Bruno & Diesel",
       "speakerColor": "#f59e0b",
       "start": 85.685,
@@ -1089,7 +1098,7 @@
       ]
     },
     {
-      "id": "line-30",
+      "id": "line-31",
       "speaker": "Diesel",
       "speakerColor": "#94a3b8",
       "start": 90.1,
@@ -1113,7 +1122,7 @@
       ]
     },
     {
-      "id": "line-31",
+      "id": "line-32",
       "speaker": "Diesel",
       "speakerColor": "#94a3b8",
       "start": 91.38,
@@ -1152,7 +1161,7 @@
       ]
     },
     {
-      "id": "line-32",
+      "id": "line-33",
       "speaker": "Bruno & Diesel",
       "speakerColor": "#f59e0b",
       "start": 95.58,
@@ -1196,7 +1205,7 @@
       ]
     },
     {
-      "id": "line-33",
+      "id": "line-34",
       "speaker": "Bruno & Diesel",
       "speakerColor": "#f59e0b",
       "start": 97.58,
@@ -1245,7 +1254,7 @@
       ]
     },
     {
-      "id": "line-34",
+      "id": "line-35",
       "speaker": "Bruno & Diesel",
       "speakerColor": "#f59e0b",
       "start": 102.72,
@@ -1274,7 +1283,7 @@
       ]
     },
     {
-      "id": "line-35",
+      "id": "line-36",
       "speaker": "Bruno & Diesel",
       "speakerColor": "#f59e0b",
       "start": 103.54,

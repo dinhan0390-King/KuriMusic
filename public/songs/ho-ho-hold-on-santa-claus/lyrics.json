@@ -9,7 +9,7 @@
   "lines": [
     {
       "id": "line-1",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 2.58,
       "end": 5.58,
@@ -43,7 +43,7 @@
     },
     {
       "id": "line-2",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 5.58,
       "end": 7.58,
@@ -67,7 +67,7 @@
     },
     {
       "id": "line-3",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 20.66,
       "end": 21.08,
@@ -81,7 +81,7 @@
     },
     {
       "id": "line-4",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 21.08,
       "end": 21.78,
@@ -100,7 +100,7 @@
     },
     {
       "id": "line-5",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 58.54,
       "end": 60.7,
@@ -129,7 +129,7 @@
     },
     {
       "id": "line-6",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 60.7,
       "end": 63.16,
@@ -163,7 +163,7 @@
     },
     {
       "id": "line-7",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 64.22,
       "end": 65.74,
@@ -202,7 +202,7 @@
     },
     {
       "id": "line-8",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 65.74,
       "end": 67.02,
@@ -226,7 +226,7 @@
     },
     {
       "id": "line-9",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 67.02,
       "end": 68.36,
@@ -265,7 +265,7 @@
     },
     {
       "id": "line-10",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 68.41,
       "end": 69.92,
@@ -304,8 +304,8 @@
     },
     {
       "id": "line-11",
-      "speaker": "Nia/Kana",
-      "speakerColor": "#38bdf8",
+      "speaker": "Nia & Kana",
+      "speakerColor": "#fb923c",
       "start": 69.92,
       "end": 72.0,
       "words": [
@@ -343,8 +343,8 @@
     },
     {
       "id": "line-12",
-      "speaker": "Nia/Kana",
-      "speakerColor": "#38bdf8",
+      "speaker": "Nia & Kana",
+      "speakerColor": "#fb923c",
       "start": 72.0,
       "end": 73.04,
       "words": [
@@ -377,8 +377,8 @@
     },
     {
       "id": "line-13",
-      "speaker": "Nia/Kana",
-      "speakerColor": "#38bdf8",
+      "speaker": "Nia & Kana",
+      "speakerColor": "#fb923c",
       "start": 73.04,
       "end": 74.5,
       "words": [
@@ -416,8 +416,8 @@
     },
     {
       "id": "line-14",
-      "speaker": "Nia/Kana",
-      "speakerColor": "#38bdf8",
+      "speaker": "Nia & Kana",
+      "speakerColor": "#fb923c",
       "start": 74.55,
       "end": 76.08,
       "words": [
@@ -465,8 +465,8 @@
     },
     {
       "id": "line-15",
-      "speaker": "Thomas/Percy/Nia/Kana",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 76.6,
       "end": 79.02,
       "words": [
@@ -499,8 +499,8 @@
     },
     {
       "id": "line-16",
-      "speaker": "Thomas/Percy/Nia/Kana",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 79.94,
       "end": 81.83,
       "words": [
@@ -528,8 +528,8 @@
     },
     {
       "id": "line-17",
-      "speaker": "Thomas/Percy/Nia/Kana",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 82.36,
       "end": 85.1,
       "words": [
@@ -567,8 +567,8 @@
     },
     {
       "id": "line-18",
-      "speaker": "Thomas/Percy/Nia/Kana",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 85.1,
       "end": 87.56,
       "words": [
@@ -601,8 +601,8 @@
     },
     {
       "id": "line-19",
-      "speaker": "Percy/Nia",
-      "speakerColor": "#38bdf8",
+      "speaker": "Percy & Nia",
+      "speakerColor": "#4ade80",
       "start": 88.68,
       "end": 90.18,
       "words": [
@@ -645,8 +645,8 @@
     },
     {
       "id": "line-20",
-      "speaker": "Percy/Nia",
-      "speakerColor": "#38bdf8",
+      "speaker": "Percy & Nia",
+      "speakerColor": "#4ade80",
       "start": 90.3,
       "end": 91.6,
       "words": [
@@ -684,8 +684,8 @@
     },
     {
       "id": "line-21",
-      "speaker": "Percy/Nia",
-      "speakerColor": "#38bdf8",
+      "speaker": "Percy & Nia",
+      "speakerColor": "#4ade80",
       "start": 91.86,
       "end": 93.38,
       "words": [
@@ -723,8 +723,8 @@
     },
     {
       "id": "line-22",
-      "speaker": "Percy/Nia",
-      "speakerColor": "#38bdf8",
+      "speaker": "Percy & Nia",
+      "speakerColor": "#4ade80",
       "start": 93.38,
       "end": 94.64,
       "words": [
@@ -765,7 +765,7 @@
       "speaker": "Kana",
       "speakerColor": "#c084fc",
       "start": 94.9,
-      "end": 96.28,
+      "end": 95.5,
       "words": [
         {
           "text": "I'll",
@@ -786,7 +786,16 @@
           "text": "first",
           "start": 95.32,
           "end": 95.5
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-24",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
+      "start": 95.593,
+      "end": 96.28,
+      "words": [
         {
           "text": "with",
           "start": 95.593,
@@ -805,7 +814,7 @@
       ]
     },
     {
-      "id": "line-24",
+      "id": "line-25",
       "speaker": "Kana",
       "speakerColor": "#c084fc",
       "start": 96.28,
@@ -844,7 +853,7 @@
       ]
     },
     {
-      "id": "line-25",
+      "id": "line-26",
       "speaker": "Kana",
       "speakerColor": "#c084fc",
       "start": 97.82,
@@ -883,7 +892,7 @@
       ]
     },
     {
-      "id": "line-26",
+      "id": "line-27",
       "speaker": "Kana",
       "speakerColor": "#c084fc",
       "start": 99.94,
@@ -907,9 +916,9 @@
       ]
     },
     {
-      "id": "line-27",
-      "speaker": "Carly/Bruno",
-      "speakerColor": "#38bdf8",
+      "id": "line-28",
+      "speaker": "Carly & Bruno",
+      "speakerColor": "#fde047",
       "start": 101.4,
       "end": 104.32,
       "words": [
@@ -941,9 +950,9 @@
       ]
     },
     {
-      "id": "line-28",
-      "speaker": "Carly/Bruno",
-      "speakerColor": "#38bdf8",
+      "id": "line-29",
+      "speaker": "Carly & Bruno",
+      "speakerColor": "#fde047",
       "start": 104.6,
       "end": 105.84,
       "words": [
@@ -970,9 +979,9 @@
       ]
     },
     {
-      "id": "line-29",
-      "speaker": "Carly/Bruno",
-      "speakerColor": "#38bdf8",
+      "id": "line-30",
+      "speaker": "Carly & Bruno",
+      "speakerColor": "#fde047",
       "start": 105.905,
       "end": 109.62,
       "words": [
@@ -1009,9 +1018,9 @@
       ]
     },
     {
-      "id": "line-30",
-      "speaker": "Carly/Bruno",
-      "speakerColor": "#38bdf8",
+      "id": "line-31",
+      "speaker": "Carly & Bruno",
+      "speakerColor": "#fde047",
       "start": 109.62,
       "end": 112.0,
       "words": [

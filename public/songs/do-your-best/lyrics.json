@@ -9,8 +9,8 @@
   "lines": [
     {
       "id": "line-1",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 1.88,
       "end": 3.9,
       "words": [
@@ -48,8 +48,8 @@
     },
     {
       "id": "line-2",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 3.9,
       "end": 5.26,
       "words": [
@@ -77,8 +77,8 @@
     },
     {
       "id": "line-3",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 5.74,
       "end": 7.72,
       "words": [
@@ -116,8 +116,8 @@
     },
     {
       "id": "line-4",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 7.72,
       "end": 10.16,
       "words": [
@@ -160,8 +160,8 @@
     },
     {
       "id": "line-5",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 10.5,
       "end": 11.78,
       "words": [
@@ -189,8 +189,8 @@
     },
     {
       "id": "line-6",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 12.06,
       "end": 14.345,
       "words": [
@@ -223,7 +223,7 @@
     },
     {
       "id": "line-7",
-      "speaker": "Thomas/Bruno",
+      "speaker": "Thomas & Bruno",
       "speakerColor": "#38bdf8",
       "start": 14.56,
       "end": 15.58,
@@ -252,7 +252,7 @@
     },
     {
       "id": "line-8",
-      "speaker": "Thomas/Bruno",
+      "speaker": "Thomas & Bruno",
       "speakerColor": "#38bdf8",
       "start": 15.58,
       "end": 17.54,
@@ -281,7 +281,7 @@
     },
     {
       "id": "line-9",
-      "speaker": "Thomas/Bruno",
+      "speaker": "Thomas & Bruno",
       "speakerColor": "#38bdf8",
       "start": 18.6,
       "end": 20.24,
@@ -320,7 +320,7 @@
     },
     {
       "id": "line-10",
-      "speaker": "Thomas/Bruno",
+      "speaker": "Thomas & Bruno",
       "speakerColor": "#38bdf8",
       "start": 20.24,
       "end": 22.64,
@@ -349,8 +349,8 @@
     },
     {
       "id": "line-11",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 24.84,
       "end": 26.84,
       "words": [
@@ -388,8 +388,8 @@
     },
     {
       "id": "line-12",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 26.84,
       "end": 28.18,
       "words": [
@@ -417,8 +417,8 @@
     },
     {
       "id": "line-13",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 28.7,
       "end": 30.68,
       "words": [
@@ -456,8 +456,8 @@
     },
     {
       "id": "line-14",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 30.68,
       "end": 33.1,
       "words": [
@@ -500,8 +500,8 @@
     },
     {
       "id": "line-15",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 33.52,
       "end": 34.74,
       "words": [
@@ -529,8 +529,8 @@
     },
     {
       "id": "line-16",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 34.74,
       "end": 36.74,
       "words": [
@@ -563,7 +563,7 @@
     },
     {
       "id": "line-17",
-      "speaker": "Thomas/Bruno",
+      "speaker": "Thomas & Bruno",
       "speakerColor": "#38bdf8",
       "start": 37.36,
       "end": 38.98,
@@ -597,7 +597,7 @@
     },
     {
       "id": "line-18",
-      "speaker": "Thomas/Bruno",
+      "speaker": "Thomas & Bruno",
       "speakerColor": "#38bdf8",
       "start": 38.98,
       "end": 40.78,
@@ -631,7 +631,7 @@
     },
     {
       "id": "line-19",
-      "speaker": "Thomas/Bruno",
+      "speaker": "Thomas & Bruno",
       "speakerColor": "#38bdf8",
       "start": 41.42,
       "end": 43.06,
@@ -665,7 +665,7 @@
     },
     {
       "id": "line-20",
-      "speaker": "Thomas/Bruno",
+      "speaker": "Thomas & Bruno",
       "speakerColor": "#38bdf8",
       "start": 43.66,
       "end": 45.48,
@@ -709,8 +709,8 @@
     },
     {
       "id": "line-21",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 47.78,
       "end": 49.74,
       "words": [
@@ -748,8 +748,8 @@
     },
     {
       "id": "line-22",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 49.74,
       "end": 51.12,
       "words": [
@@ -777,8 +777,8 @@
     },
     {
       "id": "line-23",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 51.64,
       "end": 53.64,
       "words": [
@@ -816,8 +816,8 @@
     },
     {
       "id": "line-24",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 53.64,
       "end": 56.1,
       "words": [
@@ -860,8 +860,8 @@
     },
     {
       "id": "line-25",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 56.4,
       "end": 57.68,
       "words": [
@@ -889,8 +889,8 @@
     },
     {
       "id": "line-26",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 57.68,
       "end": 59.64,
       "words": [
@@ -923,7 +923,7 @@
     },
     {
       "id": "line-27",
-      "speaker": "Thomas/Bruno",
+      "speaker": "Thomas & Bruno",
       "speakerColor": "#38bdf8",
       "start": 60.34,
       "end": 61.52,
@@ -952,7 +952,7 @@
     },
     {
       "id": "line-28",
-      "speaker": "Thomas/Bruno",
+      "speaker": "Thomas & Bruno",
       "speakerColor": "#38bdf8",
       "start": 61.52,
       "end": 63.44,
@@ -981,7 +981,7 @@
     },
     {
       "id": "line-29",
-      "speaker": "Thomas/Bruno",
+      "speaker": "Thomas & Bruno",
       "speakerColor": "#38bdf8",
       "start": 64.46,
       "end": 66.16,
@@ -1020,7 +1020,7 @@
     },
     {
       "id": "line-30",
-      "speaker": "Thomas/Bruno",
+      "speaker": "Thomas & Bruno",
       "speakerColor": "#38bdf8",
       "start": 66.16,
       "end": 68.56,
@@ -1049,8 +1049,8 @@
     },
     {
       "id": "line-31",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 70.78,
       "end": 72.74,
       "words": [
@@ -1088,8 +1088,8 @@
     },
     {
       "id": "line-32",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 72.74,
       "end": 74.14,
       "words": [
@@ -1117,8 +1117,8 @@
     },
     {
       "id": "line-33",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 74.62,
       "end": 76.56,
       "words": [
@@ -1156,8 +1156,8 @@
     },
     {
       "id": "line-34",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 76.56,
       "end": 79.0,
       "words": [
@@ -1200,8 +1200,8 @@
     },
     {
       "id": "line-35",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 79.38,
       "end": 80.64,
       "words": [
@@ -1229,8 +1229,8 @@
     },
     {
       "id": "line-36",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 80.88,
       "end": 82.62,
       "words": [
@@ -1263,7 +1263,7 @@
     },
     {
       "id": "line-37",
-      "speaker": "Thomas/Bruno",
+      "speaker": "Thomas & Bruno",
       "speakerColor": "#38bdf8",
       "start": 83.58,
       "end": 84.92,
@@ -1297,7 +1297,7 @@
     },
     {
       "id": "line-38",
-      "speaker": "Thomas/Bruno",
+      "speaker": "Thomas & Bruno",
       "speakerColor": "#38bdf8",
       "start": 85.38,
       "end": 86.68,
@@ -1331,7 +1331,7 @@
     },
     {
       "id": "line-39",
-      "speaker": "Thomas/Bruno",
+      "speaker": "Thomas & Bruno",
       "speakerColor": "#38bdf8",
       "start": 87.26,
       "end": 88.96,
@@ -1365,7 +1365,7 @@
     },
     {
       "id": "line-40",
-      "speaker": "Thomas/Bruno",
+      "speaker": "Thomas & Bruno",
       "speakerColor": "#38bdf8",
       "start": 89.56,
       "end": 91.36,
@@ -1409,8 +1409,8 @@
     },
     {
       "id": "line-41",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 93.68,
       "end": 95.68,
       "words": [
@@ -1448,8 +1448,8 @@
     },
     {
       "id": "line-42",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 95.68,
       "end": 97.02,
       "words": [
@@ -1477,8 +1477,8 @@
     },
     {
       "id": "line-43",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 97.02,
       "end": 99.52,
       "words": [
@@ -1516,8 +1516,8 @@
     },
     {
       "id": "line-44",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 99.52,
       "end": 101.96,
       "words": [
@@ -1560,8 +1560,8 @@
     },
     {
       "id": "line-45",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 102.36,
       "end": 103.58,
       "words": [
@@ -1589,8 +1589,8 @@
     },
     {
       "id": "line-46",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 103.58,
       "end": 105.58,
       "words": [
@@ -1623,8 +1623,8 @@
     },
     {
       "id": "line-47",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 106.16,
       "end": 108.26,
       "words": [
@@ -1662,8 +1662,8 @@
     },
     {
       "id": "line-48",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 108.26,
       "end": 109.58,
       "words": [
@@ -1691,8 +1691,8 @@
     },
     {
       "id": "line-49",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 109.58,
       "end": 112.08,
       "words": [
@@ -1730,8 +1730,8 @@
     },
     {
       "id": "line-50",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 112.08,
       "end": 114.56,
       "words": [
@@ -1774,8 +1774,8 @@
     },
     {
       "id": "line-51",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 114.56,
       "end": 116.08,
       "words": [
@@ -1803,8 +1803,8 @@
     },
     {
       "id": "line-52",
-      "speaker": "Thomas/Diesel/Bruno",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 116.08,
       "end": 118.2,
       "words": [

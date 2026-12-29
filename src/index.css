@@ -971,82 +971,94 @@ button:active {
   min-height: 0;
   width: 100%;
   max-width: none;
-  padding: 60px calc(22px + env(safe-area-inset-right)) calc(16px + env(safe-area-inset-bottom)) calc(22px + env(safe-area-inset-left));
+  padding: 68px calc(22px + env(safe-area-inset-right)) calc(14px + env(safe-area-inset-bottom)) calc(22px + env(safe-area-inset-left));
   background: linear-gradient(
     180deg,
     rgba(0, 0, 0, 0) 0%,
-    rgba(8, 12, 20, 0.28) 38%,
-    rgba(8, 12, 20, 0.72) 100%
+    rgba(8, 12, 20, 0.24) 42%,
+    rgba(8, 12, 20, 0.7) 100%
   );
   pointer-events: none;
   transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), padding-bottom 0.28s ease;
 }
 
 .singalong-stage.is-overlay.with-chrome {
-  padding-bottom: calc(92px + env(safe-area-inset-bottom));
+  padding-bottom: calc(86px + env(safe-area-inset-bottom));
 }
 
-.speaker-badge-inline {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
+/* Position speaker pill neatly at bottom-left, 100% clear of words & bouncing puff arc! */
+.singalong-stage.is-overlay .speaker-badge {
+  position: absolute;
+  top: auto;
+  bottom: calc(18px + env(safe-area-inset-bottom));
+  left: calc(18px + env(safe-area-inset-left));
+  transform: none;
+  margin: 0;
+  font-size: 0.72rem;
   padding: 3px 10px;
-  border-radius: 999px;
-  font-family: 'Nunito', sans-serif;
-  font-size: 0.74rem;
-  font-weight: 800;
-  color: #1e293b;
-  vertical-align: middle;
-  margin-right: 4px;
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.5);
+  transition: bottom 0.28s ease;
+}
+
+.singalong-stage.is-overlay.with-chrome .speaker-badge {
+  bottom: calc(88px + env(safe-area-inset-bottom));
 }
 
 .singalong-stage.is-overlay .lyric-line-active {
-  column-gap: 14px;
-  row-gap: 20px;
-  padding: 4px 10px;
+  background: rgba(10, 14, 24, 0.56);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border-radius: 18px;
+  padding: 9px 24px;
+  column-gap: 18px;
+  row-gap: 44px;
+  max-width: min(92%, 900px);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.34);
 }
 
 .singalong-stage.is-overlay .lyric-word {
-  font-size: clamp(1.5rem, 3.6vw, 2.75rem);
+  font-size: clamp(1.45rem, 3.2vw, 2.45rem);
+  letter-spacing: 0.035em;
   color: #f8fafc;
-  -webkit-text-stroke: 4px rgba(15, 23, 42, 0.92);
+  -webkit-text-stroke: 2.5px rgba(10, 15, 28, 0.94);
   paint-order: stroke fill;
-  text-shadow: 0 4px 14px rgba(0, 0, 0, 0.85);
+  text-shadow: 0 3px 10px rgba(0, 0, 0, 0.85);
 }
 
 .singalong-stage.is-overlay .lyric-word.is-past {
   color: #ffe066;
-  -webkit-text-stroke: 4px rgba(66, 32, 6, 0.92);
+  -webkit-text-stroke: 2.5px rgba(56, 28, 4, 0.92);
   paint-order: stroke fill;
 }
 
 .singalong-stage.is-overlay .lyric-word.is-active {
   color: #ffffff;
-  -webkit-text-stroke: 4px rgba(12, 74, 110, 0.96);
+  transform: scale(1.05) translateY(-2px);
+  -webkit-text-stroke: 2.5px rgba(12, 74, 110, 0.96);
   paint-order: stroke fill;
   text-shadow:
-    0 0 22px rgba(255, 224, 102, 0.9),
-    0 4px 16px rgba(0, 0, 0, 0.85);
+    0 0 18px rgba(255, 224, 102, 0.85),
+    0 3px 12px rgba(0, 0, 0, 0.85);
 }
 
+/* Remove conflicting outer stroke on fill layer so karaoke sweep stays razor-sharp! */
 .singalong-stage.is-overlay .lyric-word-fill {
   color: #ffd43b;
-  -webkit-text-stroke: 4px rgba(66, 32, 6, 0.9);
+  -webkit-text-stroke: 0;
   paint-order: stroke fill;
-  text-shadow: 0 0 18px rgba(255, 212, 59, 0.65);
+  text-shadow: none;
 }
 
 .singalong-stage.is-overlay .lyric-interlude {
   font-size: clamp(1.25rem, 2.6vw, 1.8rem);
-  -webkit-text-stroke: 3px rgba(15, 23, 42, 0.88);
+  -webkit-text-stroke: 2.5px rgba(15, 23, 42, 0.88);
   paint-order: stroke fill;
 }
 
 .singalong-stage.is-overlay .lyric-line-next {
-  margin-top: 6px;
-  font-size: clamp(0.88rem, 1.6vw, 1.15rem);
-  color: rgba(255, 255, 255, 0.82);
+  margin-top: 7px;
+  font-size: clamp(0.86rem, 1.5vw, 1.08rem);
+  color: rgba(255, 255, 255, 0.84);
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.95);
 }
 
@@ -1105,19 +1117,36 @@ button:active {
     display: none;
   }
   .singalong-stage.is-overlay {
-    padding-top: 52px;
+    padding-top: 58px;
   }
   .singalong-stage.is-overlay.with-chrome {
     padding-bottom: calc(74px + env(safe-area-inset-bottom));
   }
-  .singalong-stage.is-overlay .lyric-word {
-    font-size: clamp(1.25rem, 4.2vw, 1.85rem);
-    -webkit-text-stroke: 3px rgba(15, 23, 42, 0.92);
+  .singalong-stage.is-overlay .speaker-badge {
+    font-size: 0.66rem;
+    padding: 2px 8px;
+    bottom: calc(12px + env(safe-area-inset-bottom));
   }
-  .singalong-stage.is-overlay .lyric-word.is-past,
-  .singalong-stage.is-overlay .lyric-word.is-active,
+  .singalong-stage.is-overlay.with-chrome .speaker-badge {
+    bottom: calc(76px + env(safe-area-inset-bottom));
+  }
+  .singalong-stage.is-overlay .lyric-line-active {
+    padding: 7px 16px;
+    column-gap: 14px;
+    row-gap: 38px;
+  }
+  .singalong-stage.is-overlay .lyric-word {
+    font-size: clamp(1.2rem, 3.6vw, 1.65rem);
+    -webkit-text-stroke: 2px rgba(10, 15, 28, 0.94);
+  }
+  .singalong-stage.is-overlay .lyric-word.is-past {
+    -webkit-text-stroke: 2px rgba(56, 28, 4, 0.92);
+  }
+  .singalong-stage.is-overlay .lyric-word.is-active {
+    -webkit-text-stroke: 2px rgba(12, 74, 110, 0.96);
+  }
   .singalong-stage.is-overlay .lyric-word-fill {
-    -webkit-text-stroke: 3px rgba(66, 32, 6, 0.92);
+    -webkit-text-stroke: 0;
   }
   .singalong-stage.is-overlay .lyric-line-next {
     display: none;

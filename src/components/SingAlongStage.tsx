@@ -419,7 +419,7 @@ export const SingAlongStage: React.FC<SingAlongStageProps> = ({
         </div>
       </div>
 
-      {activeLine && !overlayMode && (
+      {activeLine && (
         <div className="speaker-badge" style={{ background: activeLine.speakerColor }}>
           <span>🚂</span>
           <span>{activeLine.speaker}</span>
@@ -428,11 +428,6 @@ export const SingAlongStage: React.FC<SingAlongStageProps> = ({
 
       {!isInterlude && activeLine ? (
         <div className="lyric-line-active">
-          {overlayMode && (
-            <span className="speaker-badge-inline" style={{ background: activeLine.speakerColor }}>
-              🚂 {activeLine.speaker}
-            </span>
-          )}
           {activeLine.words.map((w, idx) => (
             <span
               key={`${activeLine.id}-${idx}`}

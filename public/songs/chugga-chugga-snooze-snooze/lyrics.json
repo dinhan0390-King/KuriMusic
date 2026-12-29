@@ -516,7 +516,7 @@
       "speaker": "Thomas & Friends",
       "speakerColor": "#38bdf8",
       "start": 128.08,
-      "end": 131.94,
+      "end": 129.88,
       "words": [
         {
           "text": "When",
@@ -537,7 +537,16 @@
           "text": "train",
           "start": 129.18,
           "end": 129.88
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-18",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 129.88,
+      "end": 131.94,
+      "words": [
         {
           "text": "goes",
           "start": 129.88,

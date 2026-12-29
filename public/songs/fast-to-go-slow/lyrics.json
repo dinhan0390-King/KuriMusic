@@ -12,7 +12,7 @@
       "speaker": "Kana",
       "speakerColor": "#c084fc",
       "start": 4.86,
-      "end": 7.02,
+      "end": 6.2,
       "words": [
         {
           "text": "When",
@@ -33,7 +33,16 @@
           "text": "job",
           "start": 6.04,
           "end": 6.2
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-2",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
+      "start": 6.2,
+      "end": 7.02,
+      "words": [
         {
           "text": "that",
           "start": 6.2,
@@ -52,7 +61,7 @@
       ]
     },
     {
-      "id": "line-2",
+      "id": "line-3",
       "speaker": "Kana",
       "speakerColor": "#c084fc",
       "start": 7.02,
@@ -91,7 +100,7 @@
       ]
     },
     {
-      "id": "line-3",
+      "id": "line-4",
       "speaker": "Kana",
       "speakerColor": "#c084fc",
       "start": 8.82,
@@ -130,7 +139,7 @@
       ]
     },
     {
-      "id": "line-4",
+      "id": "line-5",
       "speaker": "Kana",
       "speakerColor": "#c084fc",
       "start": 10.44,
@@ -154,7 +163,7 @@
       ]
     },
     {
-      "id": "line-5",
+      "id": "line-6",
       "speaker": "Kana",
       "speakerColor": "#c084fc",
       "start": 11.7,
@@ -193,7 +202,7 @@
       ]
     },
     {
-      "id": "line-6",
+      "id": "line-7",
       "speaker": "Kana",
       "speakerColor": "#c084fc",
       "start": 12.94,
@@ -232,7 +241,7 @@
       ]
     },
     {
-      "id": "line-7",
+      "id": "line-8",
       "speaker": "Kana",
       "speakerColor": "#c084fc",
       "start": 13.91,
@@ -266,11 +275,11 @@
       ]
     },
     {
-      "id": "line-8",
+      "id": "line-9",
       "speaker": "Kana",
       "speakerColor": "#c084fc",
       "start": 14.54,
-      "end": 17.28,
+      "end": 15.76,
       "words": [
         {
           "text": "Sometimes",
@@ -291,7 +300,16 @@
           "text": "fast,",
           "start": 15.36,
           "end": 15.76
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-10",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
+      "start": 15.92,
+      "end": 17.28,
+      "words": [
         {
           "text": "you've",
           "start": 15.92,
@@ -315,7 +333,7 @@
       ]
     },
     {
-      "id": "line-9",
+      "id": "line-11",
       "speaker": "Kana",
       "speakerColor": "#c084fc",
       "start": 17.66,
@@ -354,7 +372,7 @@
       ]
     },
     {
-      "id": "line-10",
+      "id": "line-12",
       "speaker": "Kana",
       "speakerColor": "#c084fc",
       "start": 21.3,
@@ -398,11 +416,11 @@
       ]
     },
     {
-      "id": "line-11",
+      "id": "line-13",
       "speaker": "Kana",
       "speakerColor": "#c084fc",
       "start": 24.52,
-      "end": 27.42,
+      "end": 25.8,
       "words": [
         {
           "text": "You",
@@ -423,7 +441,16 @@
           "text": "something",
           "start": 25.36,
           "end": 25.8
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-14",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
+      "start": 25.8,
+      "end": 27.42,
+      "words": [
         {
           "text": "you",
           "start": 25.8,
@@ -447,11 +474,11 @@
       ]
     },
     {
-      "id": "line-12",
+      "id": "line-15",
       "speaker": "Kana",
       "speakerColor": "#c084fc",
       "start": 27.42,
-      "end": 30.8,
+      "end": 28.52,
       "words": [
         {
           "text": "Like",
@@ -467,7 +494,16 @@
           "text": "it",
           "start": 28.36,
           "end": 28.52
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-16",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
+      "start": 28.52,
+      "end": 30.8,
+      "words": [
         {
           "text": "smart",
           "start": 28.52,
@@ -491,11 +527,11 @@
       ]
     },
     {
-      "id": "line-13",
+      "id": "line-17",
       "speaker": "Kana",
       "speakerColor": "#c084fc",
       "start": 30.8,
-      "end": 33.96,
+      "end": 32.66,
       "words": [
         {
           "text": "Slow",
@@ -511,7 +547,16 @@
           "text": "curves,",
           "start": 32.32,
           "end": 32.66
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-18",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
+      "start": 32.9,
+      "end": 33.96,
+      "words": [
         {
           "text": "now",
           "start": 32.9,
@@ -540,11 +585,11 @@
       ]
     },
     {
-      "id": "line-14",
+      "id": "line-19",
       "speaker": "Kana",
       "speakerColor": "#c084fc",
       "start": 33.96,
-      "end": 37.5,
+      "end": 35.56,
       "words": [
         {
           "text": "Sometimes",
@@ -565,7 +610,16 @@
           "text": "fast,",
           "start": 35.06,
           "end": 35.56
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-20",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
+      "start": 35.72,
+      "end": 37.5,
+      "words": [
         {
           "text": "you've",
           "start": 35.72,
@@ -589,7 +643,7 @@
       ]
     },
     {
-      "id": "line-15",
+      "id": "line-21",
       "speaker": "Nia",
       "speakerColor": "#fb923c",
       "start": 49.74,
@@ -638,7 +692,7 @@
       ]
     },
     {
-      "id": "line-16",
+      "id": "line-22",
       "speaker": "Nia",
       "speakerColor": "#fb923c",
       "start": 51.64,
@@ -682,7 +736,7 @@
       ]
     },
     {
-      "id": "line-17",
+      "id": "line-23",
       "speaker": "Nia",
       "speakerColor": "#fb923c",
       "start": 53.18,
@@ -716,7 +770,7 @@
       ]
     },
     {
-      "id": "line-18",
+      "id": "line-24",
       "speaker": "Nia",
       "speakerColor": "#fb923c",
       "start": 54.26,
@@ -745,7 +799,7 @@
       ]
     },
     {
-      "id": "line-19",
+      "id": "line-25",
       "speaker": "Nia",
       "speakerColor": "#fb923c",
       "start": 55.44,
@@ -784,7 +838,7 @@
       ]
     },
     {
-      "id": "line-20",
+      "id": "line-26",
       "speaker": "Nia",
       "speakerColor": "#fb923c",
       "start": 57.54,
@@ -823,7 +877,7 @@
       ]
     },
     {
-      "id": "line-21",
+      "id": "line-27",
       "speaker": "Nia",
       "speakerColor": "#fb923c",
       "start": 58.55,
@@ -857,7 +911,7 @@
       ]
     },
     {
-      "id": "line-22",
+      "id": "line-28",
       "speaker": "Nia",
       "speakerColor": "#fb923c",
       "start": 59.38,
@@ -896,7 +950,7 @@
       ]
     },
     {
-      "id": "line-23",
+      "id": "line-29",
       "speaker": "Nia",
       "speakerColor": "#fb923c",
       "start": 60.82,
@@ -920,9 +974,9 @@
       ]
     },
     {
-      "id": "line-24",
-      "speaker": "Nia/Kana",
-      "speakerColor": "#c084fc",
+      "id": "line-30",
+      "speaker": "Nia & Kana",
+      "speakerColor": "#fb923c",
       "start": 62.12,
       "end": 65.88,
       "words": [
@@ -959,9 +1013,9 @@
       ]
     },
     {
-      "id": "line-25",
-      "speaker": "Nia/Kana",
-      "speakerColor": "#c084fc",
+      "id": "line-31",
+      "speaker": "Nia & Kana",
+      "speakerColor": "#fb923c",
       "start": 65.88,
       "end": 69.18,
       "words": [
@@ -1003,11 +1057,11 @@
       ]
     },
     {
-      "id": "line-26",
-      "speaker": "Nia/Kana",
-      "speakerColor": "#c084fc",
+      "id": "line-32",
+      "speaker": "Nia & Kana",
+      "speakerColor": "#fb923c",
       "start": 69.18,
-      "end": 72.28,
+      "end": 70.64,
       "words": [
         {
           "text": "You",
@@ -1028,7 +1082,16 @@
           "text": "something",
           "start": 70.08,
           "end": 70.64
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-33",
+      "speaker": "Nia & Kana",
+      "speakerColor": "#fb923c",
+      "start": 70.64,
+      "end": 72.28,
+      "words": [
         {
           "text": "you",
           "start": 70.64,
@@ -1052,9 +1115,9 @@
       ]
     },
     {
-      "id": "line-27",
-      "speaker": "Nia/Kana",
-      "speakerColor": "#c084fc",
+      "id": "line-34",
+      "speaker": "Nia & Kana",
+      "speakerColor": "#fb923c",
       "start": 72.28,
       "end": 73.44,
       "words": [
@@ -1076,9 +1139,9 @@
       ]
     },
     {
-      "id": "line-28",
-      "speaker": "Nia/Kana",
-      "speakerColor": "#c084fc",
+      "id": "line-35",
+      "speaker": "Nia & Kana",
+      "speakerColor": "#fb923c",
       "start": 93.86,
       "end": 96.32,
       "words": [
@@ -1105,11 +1168,11 @@
       ]
     },
     {
-      "id": "line-29",
-      "speaker": "Nia/Kana",
-      "speakerColor": "#c084fc",
+      "id": "line-36",
+      "speaker": "Nia & Kana",
+      "speakerColor": "#fb923c",
       "start": 96.76,
-      "end": 99.4,
+      "end": 98.16,
       "words": [
         {
           "text": "Slow",
@@ -1125,7 +1188,16 @@
           "text": "curves,",
           "start": 97.84,
           "end": 98.16
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-37",
+      "speaker": "Nia & Kana",
+      "speakerColor": "#fb923c",
+      "start": 98.16,
+      "end": 99.4,
+      "words": [
         {
           "text": "now",
           "start": 98.16,
@@ -1154,11 +1226,11 @@
       ]
     },
     {
-      "id": "line-30",
-      "speaker": "Nia/Kana",
-      "speakerColor": "#c084fc",
+      "id": "line-38",
+      "speaker": "Nia & Kana",
+      "speakerColor": "#fb923c",
       "start": 99.58,
-      "end": 102.86,
+      "end": 101.04,
       "words": [
         {
           "text": "Sometimes",
@@ -1179,7 +1251,16 @@
           "text": "fast,",
           "start": 100.56,
           "end": 101.04
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-39",
+      "speaker": "Nia & Kana",
+      "speakerColor": "#fb923c",
+      "start": 101.04,
+      "end": 102.86,
+      "words": [
         {
           "text": "you've",
           "start": 101.04,

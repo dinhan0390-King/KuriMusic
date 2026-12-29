@@ -119,7 +119,7 @@
       "speaker": "Carly",
       "speakerColor": "#fde047",
       "start": 9.0,
-      "end": 11.52,
+      "end": 10.22,
       "words": [
         {
           "text": "There's",
@@ -140,7 +140,16 @@
           "text": "out",
           "start": 9.99,
           "end": 10.22
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-5",
+      "speaker": "Carly",
+      "speakerColor": "#fde047",
+      "start": 10.22,
+      "end": 11.52,
+      "words": [
         {
           "text": "there",
           "start": 10.22,
@@ -164,7 +173,7 @@
       ]
     },
     {
-      "id": "line-5",
+      "id": "line-6",
       "speaker": "Carly",
       "speakerColor": "#fde047",
       "start": 11.52,
@@ -208,7 +217,7 @@
       ]
     },
     {
-      "id": "line-6",
+      "id": "line-7",
       "speaker": "Carly",
       "speakerColor": "#fde047",
       "start": 13.98,
@@ -257,11 +266,11 @@
       ]
     },
     {
-      "id": "line-7",
+      "id": "line-8",
       "speaker": "Carly",
       "speakerColor": "#fde047",
       "start": 16.24,
-      "end": 18.68,
+      "end": 17.52,
       "words": [
         {
           "text": "We",
@@ -282,7 +291,16 @@
           "text": "different",
           "start": 17.26,
           "end": 17.52
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-9",
+      "speaker": "Carly",
+      "speakerColor": "#fde047",
+      "start": 17.52,
+      "end": 18.68,
+      "words": [
         {
           "text": "points",
           "start": 17.52,
@@ -301,7 +319,7 @@
       ]
     },
     {
-      "id": "line-8",
+      "id": "line-10",
       "speaker": "Carly",
       "speakerColor": "#fde047",
       "start": 18.68,
@@ -340,7 +358,7 @@
       ]
     },
     {
-      "id": "line-9",
+      "id": "line-11",
       "speaker": "Carly",
       "speakerColor": "#fde047",
       "start": 20.62,
@@ -379,7 +397,7 @@
       ]
     },
     {
-      "id": "line-10",
+      "id": "line-12",
       "speaker": "Yong Bao",
       "speakerColor": "#f87171",
       "start": 23.18,
@@ -418,7 +436,7 @@
       ]
     },
     {
-      "id": "line-11",
+      "id": "line-13",
       "speaker": "Yong Bao",
       "speakerColor": "#f87171",
       "start": 26.52,
@@ -462,7 +480,7 @@
       ]
     },
     {
-      "id": "line-12",
+      "id": "line-14",
       "speaker": "Yong Bao",
       "speakerColor": "#f87171",
       "start": 29.48,
@@ -506,7 +524,7 @@
       ]
     },
     {
-      "id": "line-13",
+      "id": "line-15",
       "speaker": "Yong Bao",
       "speakerColor": "#f87171",
       "start": 31.84,
@@ -540,9 +558,9 @@
       ]
     },
     {
-      "id": "line-14",
-      "speaker": "Yong Bao/Carly",
-      "speakerColor": "#38bdf8",
+      "id": "line-16",
+      "speaker": "Yong Bao & Carly",
+      "speakerColor": "#f87171",
       "start": 35.8,
       "end": 38.0,
       "words": [
@@ -579,9 +597,9 @@
       ]
     },
     {
-      "id": "line-15",
-      "speaker": "Yong Bao/Carly",
-      "speakerColor": "#38bdf8",
+      "id": "line-17",
+      "speaker": "Yong Bao & Carly",
+      "speakerColor": "#f87171",
       "start": 38.0,
       "end": 40.36,
       "words": [
@@ -618,9 +636,9 @@
       ]
     },
     {
-      "id": "line-16",
-      "speaker": "Yong Bao/Carly",
-      "speakerColor": "#38bdf8",
+      "id": "line-18",
+      "speaker": "Yong Bao & Carly",
+      "speakerColor": "#f87171",
       "start": 40.36,
       "end": 42.84,
       "words": [
@@ -662,11 +680,11 @@
       ]
     },
     {
-      "id": "line-17",
-      "speaker": "Yong Bao/Carly",
-      "speakerColor": "#38bdf8",
+      "id": "line-19",
+      "speaker": "Yong Bao & Carly",
+      "speakerColor": "#f87171",
       "start": 42.84,
-      "end": 45.64,
+      "end": 44.02,
       "words": [
         {
           "text": "How",
@@ -682,7 +700,16 @@
           "text": "different",
           "start": 43.64,
           "end": 44.02
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-20",
+      "speaker": "Yong Bao & Carly",
+      "speakerColor": "#f87171",
+      "start": 44.02,
+      "end": 45.64,
+      "words": [
         {
           "text": "is",
           "start": 44.02,
@@ -706,9 +733,9 @@
       ]
     },
     {
-      "id": "line-18",
-      "speaker": "Yong Bao/Carly",
-      "speakerColor": "#38bdf8",
+      "id": "line-21",
+      "speaker": "Yong Bao & Carly",
+      "speakerColor": "#f87171",
       "start": 46.32,
       "end": 48.74,
       "words": [
@@ -750,9 +777,9 @@
       ]
     },
     {
-      "id": "line-19",
-      "speaker": "Yong Bao/Carly",
-      "speakerColor": "#38bdf8",
+      "id": "line-22",
+      "speaker": "Yong Bao & Carly",
+      "speakerColor": "#f87171",
       "start": 48.74,
       "end": 51.02,
       "words": [
@@ -799,11 +826,11 @@
       ]
     },
     {
-      "id": "line-20",
-      "speaker": "Yong Bao/Carly",
-      "speakerColor": "#38bdf8",
+      "id": "line-23",
+      "speaker": "Yong Bao & Carly",
+      "speakerColor": "#f87171",
       "start": 51.02,
-      "end": 53.54,
+      "end": 52.34,
       "words": [
         {
           "text": "We",
@@ -824,7 +851,16 @@
           "text": "different",
           "start": 52.06,
           "end": 52.34
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-24",
+      "speaker": "Yong Bao & Carly",
+      "speakerColor": "#f87171",
+      "start": 52.34,
+      "end": 53.54,
+      "words": [
         {
           "text": "points",
           "start": 52.34,
@@ -843,9 +879,9 @@
       ]
     },
     {
-      "id": "line-21",
-      "speaker": "Yong Bao/Carly",
-      "speakerColor": "#38bdf8",
+      "id": "line-25",
+      "speaker": "Yong Bao & Carly",
+      "speakerColor": "#f87171",
       "start": 53.54,
       "end": 55.34,
       "words": [
@@ -882,9 +918,9 @@
       ]
     },
     {
-      "id": "line-22",
-      "speaker": "Yong Bao/Carly",
-      "speakerColor": "#38bdf8",
+      "id": "line-26",
+      "speaker": "Yong Bao & Carly",
+      "speakerColor": "#f87171",
       "start": 55.34,
       "end": 57.84,
       "words": [
@@ -921,7 +957,7 @@
       ]
     },
     {
-      "id": "line-23",
+      "id": "line-27",
       "speaker": "Carly",
       "speakerColor": "#fde047",
       "start": 68.08,
@@ -965,7 +1001,7 @@
       ]
     },
     {
-      "id": "line-24",
+      "id": "line-28",
       "speaker": "Carly",
       "speakerColor": "#fde047",
       "start": 70.62,
@@ -1014,11 +1050,11 @@
       ]
     },
     {
-      "id": "line-25",
+      "id": "line-29",
       "speaker": "Carly",
       "speakerColor": "#fde047",
       "start": 72.96,
-      "end": 75.32,
+      "end": 73.9,
       "words": [
         {
           "text": "We",
@@ -1039,7 +1075,16 @@
           "text": "different",
           "start": 73.68,
           "end": 73.9
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-30",
+      "speaker": "Carly",
+      "speakerColor": "#fde047",
+      "start": 73.9,
+      "end": 75.32,
+      "words": [
         {
           "text": "points",
           "start": 73.9,
@@ -1058,7 +1103,7 @@
       ]
     },
     {
-      "id": "line-26",
+      "id": "line-31",
       "speaker": "Carly",
       "speakerColor": "#fde047",
       "start": 75.36,
@@ -1097,7 +1142,7 @@
       ]
     },
     {
-      "id": "line-27",
+      "id": "line-32",
       "speaker": "Carly",
       "speakerColor": "#fde047",
       "start": 77.46,
@@ -1136,7 +1181,7 @@
       ]
     },
     {
-      "id": "line-28",
+      "id": "line-33",
       "speaker": "Yong Bao",
       "speakerColor": "#f87171",
       "start": 80.52,
@@ -1175,7 +1220,7 @@
       ]
     },
     {
-      "id": "line-29",
+      "id": "line-34",
       "speaker": "Yong Bao",
       "speakerColor": "#f87171",
       "start": 83.22,
@@ -1219,7 +1264,7 @@
       ]
     },
     {
-      "id": "line-30",
+      "id": "line-35",
       "speaker": "Yong Bao",
       "speakerColor": "#f87171",
       "start": 86.06,
@@ -1263,7 +1308,7 @@
       ]
     },
     {
-      "id": "line-31",
+      "id": "line-36",
       "speaker": "Yong Bao",
       "speakerColor": "#f87171",
       "start": 88.52,
@@ -1297,9 +1342,9 @@
       ]
     },
     {
-      "id": "line-32",
-      "speaker": "Yong Bao/Carly",
-      "speakerColor": "#38bdf8",
+      "id": "line-37",
+      "speaker": "Yong Bao & Carly",
+      "speakerColor": "#f87171",
       "start": 92.26,
       "end": 94.38,
       "words": [
@@ -1336,9 +1381,9 @@
       ]
     },
     {
-      "id": "line-33",
-      "speaker": "Yong Bao/Carly",
-      "speakerColor": "#38bdf8",
+      "id": "line-38",
+      "speaker": "Yong Bao & Carly",
+      "speakerColor": "#f87171",
       "start": 94.8,
       "end": 96.78,
       "words": [
@@ -1375,9 +1420,9 @@
       ]
     },
     {
-      "id": "line-34",
-      "speaker": "Yong Bao/Carly",
-      "speakerColor": "#38bdf8",
+      "id": "line-39",
+      "speaker": "Yong Bao & Carly",
+      "speakerColor": "#f87171",
       "start": 97.08,
       "end": 99.18,
       "words": [
@@ -1419,11 +1464,11 @@
       ]
     },
     {
-      "id": "line-35",
-      "speaker": "Yong Bao/Carly",
-      "speakerColor": "#38bdf8",
+      "id": "line-40",
+      "speaker": "Yong Bao & Carly",
+      "speakerColor": "#f87171",
       "start": 99.72,
-      "end": 101.96,
+      "end": 100.24,
       "words": [
         {
           "text": "How",
@@ -1439,7 +1484,16 @@
           "text": "different",
           "start": 100.06,
           "end": 100.24
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-41",
+      "speaker": "Yong Bao & Carly",
+      "speakerColor": "#f87171",
+      "start": 100.24,
+      "end": 101.96,
+      "words": [
         {
           "text": "is",
           "start": 100.24,
@@ -1463,9 +1517,9 @@
       ]
     },
     {
-      "id": "line-36",
-      "speaker": "Yong Bao/Carly",
-      "speakerColor": "#38bdf8",
+      "id": "line-42",
+      "speaker": "Yong Bao & Carly",
+      "speakerColor": "#f87171",
       "start": 103.22,
       "end": 105.12,
       "words": [
@@ -1507,9 +1561,9 @@
       ]
     },
     {
-      "id": "line-37",
-      "speaker": "Yong Bao/Carly",
-      "speakerColor": "#38bdf8",
+      "id": "line-43",
+      "speaker": "Yong Bao & Carly",
+      "speakerColor": "#f87171",
       "start": 105.32,
       "end": 107.36,
       "words": [
@@ -1556,11 +1610,11 @@
       ]
     },
     {
-      "id": "line-38",
-      "speaker": "Yong Bao/Carly",
-      "speakerColor": "#38bdf8",
+      "id": "line-44",
+      "speaker": "Yong Bao & Carly",
+      "speakerColor": "#f87171",
       "start": 107.36,
-      "end": 109.9,
+      "end": 108.74,
       "words": [
         {
           "text": "We",
@@ -1581,7 +1635,16 @@
           "text": "different",
           "start": 108.44,
           "end": 108.74
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-45",
+      "speaker": "Yong Bao & Carly",
+      "speakerColor": "#f87171",
+      "start": 108.74,
+      "end": 109.9,
+      "words": [
         {
           "text": "points",
           "start": 108.74,
@@ -1600,9 +1663,9 @@
       ]
     },
     {
-      "id": "line-39",
-      "speaker": "Yong Bao/Carly",
-      "speakerColor": "#38bdf8",
+      "id": "line-46",
+      "speaker": "Yong Bao & Carly",
+      "speakerColor": "#f87171",
       "start": 109.9,
       "end": 111.7,
       "words": [
@@ -1639,9 +1702,9 @@
       ]
     },
     {
-      "id": "line-40",
-      "speaker": "Yong Bao/Carly",
-      "speakerColor": "#38bdf8",
+      "id": "line-47",
+      "speaker": "Yong Bao & Carly",
+      "speakerColor": "#f87171",
       "start": 111.7,
       "end": 114.34,
       "words": [

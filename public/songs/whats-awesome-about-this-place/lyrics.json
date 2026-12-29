@@ -238,10 +238,10 @@
     },
     {
       "id": "line-7",
-      "speaker": "Thomas/Nia/Diesel/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 24.5,
-      "end": 28.88,
+      "end": 27.3,
       "words": [
         {
           "text": "You'll",
@@ -262,7 +262,16 @@
           "text": "can",
           "start": 26.46,
           "end": 27.3
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 27.3,
+      "end": 28.88,
+      "words": [
         {
           "text": "be",
           "start": 27.3,
@@ -286,11 +295,11 @@
       ]
     },
     {
-      "id": "line-8",
-      "speaker": "Thomas/Nia/Diesel/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "id": "line-9",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 28.88,
-      "end": 33.08,
+      "end": 31.04,
       "words": [
         {
           "text": "Just",
@@ -311,7 +320,16 @@
           "text": "awesome",
           "start": 30.18,
           "end": 31.04
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-10",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 31.04,
+      "end": 33.08,
+      "words": [
         {
           "text": "about",
           "start": 31.04,
@@ -330,7 +348,7 @@
       ]
     },
     {
-      "id": "line-9",
+      "id": "line-11",
       "speaker": "Thomas",
       "speakerColor": "#38bdf8",
       "start": 33.08,
@@ -374,11 +392,11 @@
       ]
     },
     {
-      "id": "line-10",
+      "id": "line-12",
       "speaker": "Thomas",
       "speakerColor": "#38bdf8",
       "start": 35.42,
-      "end": 38.02,
+      "end": 36.78,
       "words": [
         {
           "text": "Heading",
@@ -394,7 +412,16 @@
           "text": "for",
           "start": 36.42,
           "end": 36.78
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-13",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 36.78,
+      "end": 38.02,
+      "words": [
         {
           "text": "my",
           "start": 36.78,
@@ -413,7 +440,7 @@
       ]
     },
     {
-      "id": "line-11",
+      "id": "line-14",
       "speaker": "Sandy",
       "speakerColor": "#facc15",
       "start": 38.18,
@@ -457,7 +484,7 @@
       ]
     },
     {
-      "id": "line-12",
+      "id": "line-15",
       "speaker": "Sandy",
       "speakerColor": "#facc15",
       "start": 39.74,
@@ -501,11 +528,11 @@
       ]
     },
     {
-      "id": "line-13",
+      "id": "line-16",
       "speaker": "Diesel",
       "speakerColor": "#94a3b8",
       "start": 41.94,
-      "end": 44.16,
+      "end": 43.04,
       "words": [
         {
           "text": "These",
@@ -521,7 +548,16 @@
           "text": "look",
           "start": 42.76,
           "end": 43.04
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-17",
+      "speaker": "Diesel",
+      "speakerColor": "#94a3b8",
+      "start": 43.04,
+      "end": 44.16,
+      "words": [
         {
           "text": "just",
           "start": 43.04,
@@ -540,7 +576,7 @@
       ]
     },
     {
-      "id": "line-14",
+      "id": "line-18",
       "speaker": "Thomas",
       "speakerColor": "#38bdf8",
       "start": 44.16,
@@ -574,11 +610,11 @@
       ]
     },
     {
-      "id": "line-15",
-      "speaker": "Thomas/Nia/Diesel/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "id": "line-19",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 46.46,
-      "end": 50.68,
+      "end": 47.48,
       "words": [
         {
           "text": "You'll",
@@ -599,7 +635,16 @@
           "text": "are",
           "start": 47.293,
           "end": 47.48
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-20",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 47.48,
+      "end": 50.68,
+      "words": [
         {
           "text": "wonders",
           "start": 47.48,
@@ -623,11 +668,11 @@
       ]
     },
     {
-      "id": "line-16",
-      "speaker": "Thomas/Nia/Diesel/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "id": "line-21",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 50.68,
-      "end": 55.2,
+      "end": 52.82,
       "words": [
         {
           "text": "Just",
@@ -648,7 +693,16 @@
           "text": "awesome",
           "start": 52.02,
           "end": 52.82
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-22",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 52.82,
+      "end": 55.2,
+      "words": [
         {
           "text": "about",
           "start": 52.82,
@@ -667,7 +721,7 @@
       ]
     },
     {
-      "id": "line-17",
+      "id": "line-23",
       "speaker": "Nia",
       "speakerColor": "#fb923c",
       "start": 72.36,
@@ -706,7 +760,7 @@
       ]
     },
     {
-      "id": "line-18",
+      "id": "line-24",
       "speaker": "Nia",
       "speakerColor": "#fb923c",
       "start": 74.76,
@@ -750,7 +804,7 @@
       ]
     },
     {
-      "id": "line-19",
+      "id": "line-25",
       "speaker": "Thomas",
       "speakerColor": "#38bdf8",
       "start": 77.3,
@@ -779,7 +833,7 @@
       ]
     },
     {
-      "id": "line-20",
+      "id": "line-26",
       "speaker": "Thomas",
       "speakerColor": "#38bdf8",
       "start": 78.34,
@@ -818,7 +872,7 @@
       ]
     },
     {
-      "id": "line-21",
+      "id": "line-27",
       "speaker": "Carly",
       "speakerColor": "#fde047",
       "start": 81.52,
@@ -857,7 +911,7 @@
       ]
     },
     {
-      "id": "line-22",
+      "id": "line-28",
       "speaker": "Carly",
       "speakerColor": "#fde047",
       "start": 83.8,
@@ -896,11 +950,11 @@
       ]
     },
     {
-      "id": "line-23",
-      "speaker": "Thomas/Nia/Diesel/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "id": "line-29",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 86.02,
-      "end": 89.86,
+      "end": 88.32,
       "words": [
         {
           "text": "You'll",
@@ -921,7 +975,16 @@
           "text": "can",
           "start": 87.48,
           "end": 88.32
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-30",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 88.32,
+      "end": 89.86,
+      "words": [
         {
           "text": "be",
           "start": 88.32,
@@ -945,11 +1008,11 @@
       ]
     },
     {
-      "id": "line-24",
-      "speaker": "Thomas/Nia/Diesel/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "id": "line-31",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 90.22,
-      "end": 94.14,
+      "end": 92.08,
       "words": [
         {
           "text": "Just",
@@ -970,7 +1033,16 @@
           "text": "awesome",
           "start": 91.18,
           "end": 92.08
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-32",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 92.08,
+      "end": 94.14,
+      "words": [
         {
           "text": "about",
           "start": 92.08,
@@ -989,7 +1061,7 @@
       ]
     },
     {
-      "id": "line-25",
+      "id": "line-33",
       "speaker": "Nia",
       "speakerColor": "#fb923c",
       "start": 94.86,
@@ -1023,7 +1095,7 @@
       ]
     },
     {
-      "id": "line-26",
+      "id": "line-34",
       "speaker": "Nia",
       "speakerColor": "#fb923c",
       "start": 96.88,
@@ -1062,7 +1134,7 @@
       ]
     },
     {
-      "id": "line-27",
+      "id": "line-35",
       "speaker": "Carly",
       "speakerColor": "#fde047",
       "start": 98.94,
@@ -1096,7 +1168,7 @@
       ]
     },
     {
-      "id": "line-28",
+      "id": "line-36",
       "speaker": "Sandy",
       "speakerColor": "#facc15",
       "start": 100.53,
@@ -1145,11 +1217,11 @@
       ]
     },
     {
-      "id": "line-29",
-      "speaker": "Thomas/Nia/Diesel/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "id": "line-37",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 102.88,
-      "end": 107.06,
+      "end": 104.58,
       "words": [
         {
           "text": "You'll",
@@ -1170,7 +1242,16 @@
           "text": "you",
           "start": 104.18,
           "end": 104.58
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-38",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 104.58,
+      "end": 107.06,
+      "words": [
         {
           "text": "look",
           "start": 104.58,
@@ -1194,11 +1275,11 @@
       ]
     },
     {
-      "id": "line-30",
-      "speaker": "Thomas/Nia/Diesel/Carly/Sandy",
-      "speakerColor": "#38bdf8",
+      "id": "line-39",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 107.48,
-      "end": 112.12,
+      "end": 109.42,
       "words": [
         {
           "text": "Just",
@@ -1219,7 +1300,16 @@
           "text": "awesome",
           "start": 108.78,
           "end": 109.42
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-40",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 109.42,
+      "end": 112.12,
+      "words": [
         {
           "text": "right",
           "start": 109.42,

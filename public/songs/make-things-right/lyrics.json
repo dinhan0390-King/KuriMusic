@@ -106,7 +106,7 @@
     },
     {
       "id": "line-4",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 6.68,
       "end": 8.48,
@@ -135,7 +135,7 @@
     },
     {
       "id": "line-5",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 8.48,
       "end": 9.98,
@@ -164,7 +164,7 @@
     },
     {
       "id": "line-6",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 9.98,
       "end": 11.72,
@@ -193,7 +193,7 @@
     },
     {
       "id": "line-7",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 11.72,
       "end": 13.24,
@@ -222,7 +222,7 @@
     },
     {
       "id": "line-8",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 13.24,
       "end": 16.44,
@@ -266,10 +266,10 @@
     },
     {
       "id": "line-9",
-      "speaker": "Thomas/Percy",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 16.44,
-      "end": 19.94,
+      "end": 18.62,
       "words": [
         {
           "text": "Don't,",
@@ -290,7 +290,16 @@
           "text": "all",
           "start": 18.38,
           "end": 18.62
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-10",
+      "speaker": "Thomas & Percy",
+      "speakerColor": "#38bdf8",
+      "start": 18.62,
+      "end": 19.94,
+      "words": [
         {
           "text": "those",
           "start": 18.62,
@@ -309,9 +318,9 @@
       ]
     },
     {
-      "id": "line-10",
-      "speaker": "Thomas/Percy/Diesel",
-      "speakerColor": "#38bdf8",
+      "id": "line-11",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 19.94,
       "end": 21.9,
       "words": [
@@ -338,9 +347,9 @@
       ]
     },
     {
-      "id": "line-11",
-      "speaker": "Thomas/Percy/Diesel",
-      "speakerColor": "#38bdf8",
+      "id": "line-12",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 21.9,
       "end": 23.26,
       "words": [
@@ -367,9 +376,9 @@
       ]
     },
     {
-      "id": "line-12",
-      "speaker": "Thomas/Percy/Diesel",
-      "speakerColor": "#38bdf8",
+      "id": "line-13",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 23.26,
       "end": 24.48,
       "words": [
@@ -391,8 +400,8 @@
       ]
     },
     {
-      "id": "line-13",
-      "speaker": "Thomas/Percy",
+      "id": "line-14",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 30.3,
       "end": 33.02,
@@ -430,11 +439,11 @@
       ]
     },
     {
-      "id": "line-14",
-      "speaker": "Thomas/Percy",
+      "id": "line-15",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 33.02,
-      "end": 36.34,
+      "end": 35.18,
       "words": [
         {
           "text": "Don't,",
@@ -455,7 +464,16 @@
           "text": "all",
           "start": 34.96,
           "end": 35.18
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-16",
+      "speaker": "Thomas & Percy",
+      "speakerColor": "#38bdf8",
+      "start": 35.18,
+      "end": 36.34,
+      "words": [
         {
           "text": "those",
           "start": 35.18,
@@ -474,9 +492,9 @@
       ]
     },
     {
-      "id": "line-15",
-      "speaker": "Thomas/Percy/Diesel",
-      "speakerColor": "#38bdf8",
+      "id": "line-17",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 36.52,
       "end": 38.46,
       "words": [
@@ -503,9 +521,9 @@
       ]
     },
     {
-      "id": "line-16",
-      "speaker": "Thomas/Percy/Diesel",
-      "speakerColor": "#38bdf8",
+      "id": "line-18",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 38.46,
       "end": 39.88,
       "words": [
@@ -532,9 +550,9 @@
       ]
     },
     {
-      "id": "line-17",
-      "speaker": "Thomas/Percy/Diesel",
-      "speakerColor": "#38bdf8",
+      "id": "line-19",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 39.88,
       "end": 41.38,
       "words": [
@@ -556,9 +574,9 @@
       ]
     },
     {
-      "id": "line-18",
-      "speaker": "Thomas/Percy/Diesel",
-      "speakerColor": "#38bdf8",
+      "id": "line-20",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 41.56,
       "end": 43.0,
       "words": [
@@ -580,9 +598,9 @@
       ]
     },
     {
-      "id": "line-19",
-      "speaker": "Thomas/Percy/Diesel",
-      "speakerColor": "#38bdf8",
+      "id": "line-21",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 43.0,
       "end": 45.14,
       "words": [
@@ -604,9 +622,9 @@
       ]
     },
     {
-      "id": "line-20",
-      "speaker": "Thomas/Percy/Diesel",
-      "speakerColor": "#38bdf8",
+      "id": "line-22",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 45.14,
       "end": 47.3,
       "words": [
@@ -638,8 +656,8 @@
       ]
     },
     {
-      "id": "line-21",
-      "speaker": "Thomas/Percy",
+      "id": "line-23",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 47.3,
       "end": 49.94,
@@ -667,7 +685,7 @@
       ]
     },
     {
-      "id": "line-22",
+      "id": "line-24",
       "speaker": "Percy",
       "speakerColor": "#4ade80",
       "start": 49.94,
@@ -711,7 +729,7 @@
       ]
     },
     {
-      "id": "line-23",
+      "id": "line-25",
       "speaker": "Diesel",
       "speakerColor": "#94a3b8",
       "start": 53.26,
@@ -750,9 +768,9 @@
       ]
     },
     {
-      "id": "line-24",
-      "speaker": "Thomas/Percy/Diesel",
-      "speakerColor": "#38bdf8",
+      "id": "line-26",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 56.72,
       "end": 59.32,
       "words": [
@@ -799,8 +817,8 @@
       ]
     },
     {
-      "id": "line-25",
-      "speaker": "Thomas/Percy",
+      "id": "line-27",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 59.32,
       "end": 62.76,
@@ -838,11 +856,11 @@
       ]
     },
     {
-      "id": "line-26",
-      "speaker": "Thomas/Percy",
+      "id": "line-28",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 62.76,
-      "end": 66.34,
+      "end": 65.02,
       "words": [
         {
           "text": "Don't,",
@@ -863,7 +881,16 @@
           "text": "all",
           "start": 64.78,
           "end": 65.02
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-29",
+      "speaker": "Thomas & Percy",
+      "speakerColor": "#38bdf8",
+      "start": 65.02,
+      "end": 66.34,
+      "words": [
         {
           "text": "those",
           "start": 65.02,
@@ -882,9 +909,9 @@
       ]
     },
     {
-      "id": "line-27",
-      "speaker": "Thomas/Percy/Diesel",
-      "speakerColor": "#38bdf8",
+      "id": "line-30",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 66.34,
       "end": 68.3,
       "words": [
@@ -911,9 +938,9 @@
       ]
     },
     {
-      "id": "line-28",
-      "speaker": "Thomas/Percy/Diesel",
-      "speakerColor": "#38bdf8",
+      "id": "line-31",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 68.3,
       "end": 69.68,
       "words": [
@@ -940,9 +967,9 @@
       ]
     },
     {
-      "id": "line-29",
-      "speaker": "Thomas/Percy/Diesel",
-      "speakerColor": "#38bdf8",
+      "id": "line-32",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 69.68,
       "end": 71.68,
       "words": [
@@ -964,8 +991,8 @@
       ]
     },
     {
-      "id": "line-30",
-      "speaker": "Thomas/Percy",
+      "id": "line-33",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 89.32,
       "end": 92.52,
@@ -1008,11 +1035,11 @@
       ]
     },
     {
-      "id": "line-31",
-      "speaker": "Thomas/Percy",
+      "id": "line-34",
+      "speaker": "Thomas & Percy",
       "speakerColor": "#38bdf8",
       "start": 92.52,
-      "end": 95.98,
+      "end": 94.78,
       "words": [
         {
           "text": "Don't,",
@@ -1033,7 +1060,16 @@
           "text": "all",
           "start": 94.56,
           "end": 94.78
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-35",
+      "speaker": "Thomas & Percy",
+      "speakerColor": "#38bdf8",
+      "start": 94.78,
+      "end": 95.98,
+      "words": [
         {
           "text": "those",
           "start": 94.78,
@@ -1052,9 +1088,9 @@
       ]
     },
     {
-      "id": "line-32",
-      "speaker": "Thomas/Percy/Diesel",
-      "speakerColor": "#38bdf8",
+      "id": "line-36",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 96.24,
       "end": 98.1,
       "words": [
@@ -1081,9 +1117,9 @@
       ]
     },
     {
-      "id": "line-33",
-      "speaker": "Thomas/Percy/Diesel",
-      "speakerColor": "#38bdf8",
+      "id": "line-37",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 98.1,
       "end": 99.5,
       "words": [
@@ -1110,9 +1146,9 @@
       ]
     },
     {
-      "id": "line-34",
-      "speaker": "Thomas/Percy/Diesel",
-      "speakerColor": "#38bdf8",
+      "id": "line-38",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 99.5,
       "end": 102.56,
       "words": [
@@ -1134,9 +1170,9 @@
       ]
     },
     {
-      "id": "line-35",
-      "speaker": "Thomas/Percy/Diesel",
-      "speakerColor": "#38bdf8",
+      "id": "line-39",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 102.634,
       "end": 103.863,
       "words": [
@@ -1158,9 +1194,9 @@
       ]
     },
     {
-      "id": "line-36",
-      "speaker": "Thomas/Percy/Diesel",
-      "speakerColor": "#38bdf8",
+      "id": "line-40",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 103.937,
       "end": 105.166,
       "words": [
@@ -1182,9 +1218,9 @@
       ]
     },
     {
-      "id": "line-37",
-      "speaker": "Thomas/Percy/Diesel",
-      "speakerColor": "#38bdf8",
+      "id": "line-41",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 105.24,
       "end": 106.92,
       "words": [

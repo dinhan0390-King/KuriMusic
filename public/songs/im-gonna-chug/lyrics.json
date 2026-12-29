@@ -90,7 +90,7 @@
       "speaker": "Thomas",
       "speakerColor": "#38bdf8",
       "start": 14.7,
-      "end": 19.006,
+      "end": 16.976,
       "words": [
         {
           "text": "Up",
@@ -111,7 +111,16 @@
           "text": "hills,",
           "start": 16.28,
           "end": 16.976
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-4",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 17.02,
+      "end": 19.006,
+      "words": [
         {
           "text": "around",
           "start": 17.02,
@@ -130,7 +139,7 @@
       ]
     },
     {
-      "id": "line-4",
+      "id": "line-5",
       "speaker": "Thomas",
       "speakerColor": "#38bdf8",
       "start": 19.08,
@@ -169,7 +178,7 @@
       ]
     },
     {
-      "id": "line-5",
+      "id": "line-6",
       "speaker": "Diesel",
       "speakerColor": "#94a3b8",
       "start": 25.96,
@@ -208,7 +217,7 @@
       ]
     },
     {
-      "id": "line-6",
+      "id": "line-7",
       "speaker": "Diesel",
       "speakerColor": "#94a3b8",
       "start": 30.44,
@@ -257,7 +266,7 @@
       ]
     },
     {
-      "id": "line-7",
+      "id": "line-8",
       "speaker": "Diesel",
       "speakerColor": "#94a3b8",
       "start": 32.62,
@@ -296,7 +305,7 @@
       ]
     },
     {
-      "id": "line-8",
+      "id": "line-9",
       "speaker": "Thomas",
       "speakerColor": "#38bdf8",
       "start": 41.9,
@@ -335,7 +344,7 @@
       ]
     },
     {
-      "id": "line-9",
+      "id": "line-10",
       "speaker": "Thomas",
       "speakerColor": "#38bdf8",
       "start": 46.44,
@@ -369,11 +378,11 @@
       ]
     },
     {
-      "id": "line-10",
+      "id": "line-11",
       "speaker": "Thomas",
       "speakerColor": "#38bdf8",
       "start": 49.14,
-      "end": 52.463,
+      "end": 50.976,
       "words": [
         {
           "text": "Up",
@@ -394,7 +403,16 @@
           "text": "hills,",
           "start": 50.28,
           "end": 50.976
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-12",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 51.02,
+      "end": 52.463,
+      "words": [
         {
           "text": "around",
           "start": 51.02,
@@ -413,7 +431,7 @@
       ]
     },
     {
-      "id": "line-11",
+      "id": "line-13",
       "speaker": "Thomas",
       "speakerColor": "#38bdf8",
       "start": 52.5,
@@ -452,7 +470,7 @@
       ]
     },
     {
-      "id": "line-12",
+      "id": "line-14",
       "speaker": "Thomas",
       "speakerColor": "#38bdf8",
       "start": 71.62,
@@ -491,7 +509,7 @@
       ]
     },
     {
-      "id": "line-13",
+      "id": "line-15",
       "speaker": "Thomas",
       "speakerColor": "#38bdf8",
       "start": 76.22,
@@ -530,11 +548,11 @@
       ]
     },
     {
-      "id": "line-14",
+      "id": "line-16",
       "speaker": "Thomas",
       "speakerColor": "#38bdf8",
       "start": 78.396,
-      "end": 82.268,
+      "end": 80.744,
       "words": [
         {
           "text": "Up",
@@ -555,7 +573,16 @@
           "text": "hills,",
           "start": 80.184,
           "end": 80.744
-        },
+        }
+      ]
+    },
+    {
+      "id": "line-17",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 80.78,
+      "end": 82.268,
+      "words": [
         {
           "text": "around",
           "start": 80.78,
@@ -574,7 +601,7 @@
       ]
     },
     {
-      "id": "line-15",
+      "id": "line-18",
       "speaker": "Thomas",
       "speakerColor": "#38bdf8",
       "start": 82.3,
@@ -613,7 +640,7 @@
       ]
     },
     {
-      "id": "line-16",
+      "id": "line-19",
       "speaker": "Diesel",
       "speakerColor": "#94a3b8",
       "start": 89.76,
@@ -652,7 +679,7 @@
       ]
     },
     {
-      "id": "line-17",
+      "id": "line-20",
       "speaker": "Diesel",
       "speakerColor": "#94a3b8",
       "start": 94.24,
@@ -701,7 +728,7 @@
       ]
     },
     {
-      "id": "line-18",
+      "id": "line-21",
       "speaker": "Diesel",
       "speakerColor": "#94a3b8",
       "start": 96.54,
@@ -740,7 +767,7 @@
       ]
     },
     {
-      "id": "line-19",
+      "id": "line-22",
       "speaker": "Thomas",
       "speakerColor": "#38bdf8",
       "start": 111.04,
@@ -779,7 +806,7 @@
       ]
     },
     {
-      "id": "line-20",
+      "id": "line-23",
       "speaker": "Thomas",
       "speakerColor": "#38bdf8",
       "start": 116.26,
@@ -818,7 +845,7 @@
       ]
     },
     {
-      "id": "line-21",
+      "id": "line-24",
       "speaker": "Thomas",
       "speakerColor": "#38bdf8",
       "start": 128.56,
@@ -857,7 +884,7 @@
       ]
     },
     {
-      "id": "line-22",
+      "id": "line-25",
       "speaker": "Thomas",
       "speakerColor": "#38bdf8",
       "start": 132.207,
@@ -896,7 +923,7 @@
       ]
     },
     {
-      "id": "line-23",
+      "id": "line-26",
       "speaker": "Tất cả",
       "speakerColor": "#f472b6",
       "start": 134.56,
@@ -935,7 +962,7 @@
       ]
     },
     {
-      "id": "line-24",
+      "id": "line-27",
       "speaker": "Tất cả",
       "speakerColor": "#f472b6",
       "start": 137.98,
