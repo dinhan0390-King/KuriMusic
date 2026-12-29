@@ -9,7 +9,7 @@ interface PhoneFrameProps {
 
 export const PhoneFrame: React.FC<PhoneFrameProps> = ({ warmFilter, children }) => {
   const isNative = Capacitor.isNativePlatform();
-  const [isWide, setIsWide] = useState(false);
+  const [isWide, setIsWide] = useState(true);
 
   if (isNative) {
     return (
@@ -26,10 +26,10 @@ export const PhoneFrame: React.FC<PhoneFrameProps> = ({ warmFilter, children }) 
         type="button"
         className="frame-mode-switch"
         onClick={() => setIsWide((v) => !v)}
-        title={isWide ? 'Chuyển sang khung điện thoại' : 'Mở rộng toàn màn hình'}
+        title={isWide ? 'Chuyển sang khung dọc' : 'Mở màn hình ngang'}
       >
         {isWide ? <Smartphone size={15} /> : <Maximize2 size={15} />}
-        <span>{isWide ? 'Khung điện thoại' : 'Toàn màn hình'}</span>
+        <span>{isWide ? 'Khung dọc' : 'Màn hình ngang'}</span>
       </button>
 
       <div className="phone-device">

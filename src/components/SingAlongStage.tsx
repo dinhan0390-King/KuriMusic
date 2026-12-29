@@ -6,6 +6,8 @@ interface SingAlongStageProps {
   videoRef: React.RefObject<HTMLVideoElement | null>;
   lines: LyricLine[];
   cursorMode: CursorMode;
+  overlayMode?: boolean;
+  chromeVisible?: boolean;
 }
 
 interface WordRect {
@@ -51,7 +53,13 @@ function findUpcomingLineIndex(lines: LyricLine[], t: number): number {
   return -1;
 }
 
-export const SingAlongStage: React.FC<SingAlongStageProps> = ({ videoRef, lines, cursorMode }) => {
+export const SingAlongStage: React.FC<SingAlongStageProps> = ({
+  videoRef,
+  lines,
+  cursorMode,
+  overlayMode = false,
+  chromeVisible = true,
+}) => {
   const stageRef = useRef<HTMLDivElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const cursorOuterRef = useRef<HTMLDivElement>(null);
@@ -163,7 +171,7 @@ export const SingAlongStage: React.FC<SingAlongStageProps> = ({ videoRef, lines,
       cancelAnimationFrame(rafId);
       ro?.disconnect();
     };
-  }, [activeLineIdx, lines, measureWords]);
+  }, [activeLineIdx, lines, overlayMode, chromeVisible, measureWords]);
 
   // Size particle canvas sharply with DPR
   useEffect(() => {
@@ -397,7 +405,10 @@ export const SingAlongStage: React.FC<SingAlongStageProps> = ({ videoRef, lines,
   const nextLine = nextLineIdx >= 0 && nextLineIdx < lines.length ? lines[nextLineIdx] : null;
 
   return (
-    <div ref={stageRef} className="singalong-stage">
+    <div
+      ref={stageRef}
+      className={`singalong-stage ${overlayMode ? 'is-overlay' : ''} ${overlayMode && chromeVisible ? 'with-chrome' : ''}`}
+    >
       {/* Smoke trail canvas */}
       <canvas ref={canvasRef} className="puff-canvas" aria-hidden="true" />
 
@@ -408,7 +419,7 @@ export const SingAlongStage: React.FC<SingAlongStageProps> = ({ videoRef, lines,
         </div>
       </div>
 
-      {activeLine && (
+      {activeLine && !overlayMode && (
         <div className="speaker-badge" style={{ background: activeLine.speakerColor }}>
           <span>🚂</span>
           <span>{activeLine.speaker}</span>
@@ -417,6 +428,11 @@ export const SingAlongStage: React.FC<SingAlongStageProps> = ({ videoRef, lines,
 
       {!isInterlude && activeLine ? (
         <div className="lyric-line-active">
+          {overlayMode && (
+            <span className="speaker-badge-inline" style={{ background: activeLine.speakerColor }}>
+              🚂 {activeLine.speaker}
+            </span>
+          )}
           {activeLine.words.map((w, idx) => (
             <span
               key={`${activeLine.id}-${idx}`}
@@ -446,7 +462,7 @@ export const SingAlongStage: React.FC<SingAlongStageProps> = ({ videoRef, lines,
         </div>
       )}
 
-      {lines.length > 0 && (
+      {lines.length > 0 && !overlayMode && (
         <div className="lyric-progress-dots">
           {activeLineIdx >= 0 ? `Câu ${activeLineIdx + 1} / ${lines.length}` : 'Chuẩn bị hát nhé!'}
         </div>
