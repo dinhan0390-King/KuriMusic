@@ -1,5 +1,7 @@
 export type CursorMode = 'steam' | 'stone' | 'star';
 
+export type PlayMode = 'auto-next' | 'shuffle' | 'repeat-one';
+
 export type AppScreen = 'library' | 'player' | 'sync';
 
 export interface LyricWord {

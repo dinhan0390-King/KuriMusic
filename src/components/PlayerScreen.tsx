@@ -2,22 +2,24 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Capacitor } from '@capacitor/core';
 import {
   ChevronLeft,
+  ListVideo,
   Maximize2,
   Minimize2,
   Moon,
   Music,
   Pause,
   Play,
-  Repeat,
+  Repeat1,
   RotateCcw,
   RotateCw,
+  Shuffle,
   SkipBack,
   SkipForward,
   SlidersHorizontal,
   Volume2,
   VolumeX,
 } from 'lucide-react';
-import type { CursorMode, SongData } from '../types/song';
+import type { CursorMode, PlayMode, SongData } from '../types/song';
 import { formatTime } from '../data/songs';
 import { SingAlongStage } from './SingAlongStage';
 
@@ -25,6 +27,8 @@ interface PlayerScreenProps {
   song: SongData;
   songIndex: number;
   totalSongs: number;
+  playMode: PlayMode;
+  onCyclePlayMode: () => void;
   warmFilter: boolean;
   onToggleWarmFilter: () => void;
   onBack: () => void;
@@ -39,6 +43,12 @@ const CURSOR_OPTIONS: { mode: CursorMode; label: string; emoji: string }[] = [
   { mode: 'star', label: 'Ngôi sao', emoji: '⭐' },
 ];
 
+const PLAY_MODE_META: Record<PlayMode, { label: string; title: string }> = {
+  'auto-next': { label: 'Tự chuyển', title: 'Chế độ: Tự chuyển bài tiếp theo' },
+  shuffle: { label: 'Ngẫu nhiên', title: 'Chế độ: Tự phát ngẫu nhiên' },
+  'repeat-one': { label: 'Lặp 1 bài', title: 'Chế độ: Lặp lại bài hiện tại' },
+};
+
 function checkIsLandscape(): boolean {
   if (typeof window === 'undefined') return true;
   return window.innerWidth > window.innerHeight || window.innerWidth >= 700;
@@ -48,6 +58,8 @@ export const PlayerScreen: React.FC<PlayerScreenProps> = ({
   song,
   songIndex,
   totalSongs,
+  playMode,
+  onCyclePlayMode,
   warmFilter,
   onToggleWarmFilter,
   onBack,
@@ -57,18 +69,26 @@ export const PlayerScreen: React.FC<PlayerScreenProps> = ({
 }) => {
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const hideTimerRef = useRef<number | null>(null);
+  const toastTimerRef = useRef<number | null>(null);
+  const wantAutoPlayRef = useRef<boolean>(true);
+  const prevSongIdRef = useRef<string | null>(null);
+  const playbackRateRef = useRef<0.75 | 1>(1);
+  const togglePlayRef = useRef<() => void>(() => {});
   const isNative = Capacitor.isNativePlatform();
 
   const [cursorMode, setCursorMode] = useState<CursorMode>(song.defaultCursor || 'steam');
   const [isPlaying, setIsPlaying] = useState(false);
   const [isMuted, setIsMuted] = useState(false);
-  const [isLooping, setIsLooping] = useState(false);
   const [playbackRate, setPlaybackRate] = useState<0.75 | 1>(1);
   const [currentTime, setCurrentTime] = useState(0);
   const [duration, setDuration] = useState(song.duration || 0);
   const [isLandscape, setIsLandscape] = useState<boolean>(checkIsLandscape);
   const [chromeVisible, setChromeVisible] = useState<boolean>(true);
   const [isFullscreen, setIsFullscreen] = useState<boolean>(false);
+  const [transitionToast, setTransitionToast] = useState<{ seq: number; title: string } | null>(null);
+  const toastSeqRef = useRef<number>(0);
+
+  playbackRateRef.current = playbackRate;
 
   // Track viewport orientation & browser fullscreen state
   useEffect(() => {
@@ -81,6 +101,14 @@ export const PlayerScreen: React.FC<PlayerScreenProps> = ({
       window.removeEventListener('resize', onResize);
       window.removeEventListener('orientationchange', onResize);
       document.removeEventListener('fullscreenchange', onFsChange);
+    };
+  }, []);
+
+  useEffect(() => {
+    return () => {
+      if (toastTimerRef.current !== null) {
+        window.clearTimeout(toastTimerRef.current);
+      }
     };
   }, []);
 
@@ -114,24 +142,48 @@ export const PlayerScreen: React.FC<PlayerScreenProps> = ({
     scheduleAutoHide();
   }, [scheduleAutoHide]);
 
-  // Auto-play immediately when selecting a song from the list or advancing
-  useEffect(() => {
+  const tryAutoPlay = useCallback(() => {
     const v = videoRef.current;
-    setCurrentTime(0);
-    setDuration(song.duration || 0);
-    setCursorMode(song.defaultCursor || 'steam');
-    setChromeVisible(true);
-    if (!v) return;
-    v.currentTime = 0;
-    v.playbackRate = playbackRate;
+    if (!v || !wantAutoPlayRef.current) return;
+    v.playbackRate = playbackRateRef.current;
     const playPromise = v.play();
     if (playPromise && typeof playPromise.catch === 'function') {
       playPromise.catch(() => {
         // Browser may block unmuted autoplay until direct tap
       });
     }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [song.id]);
+  }, []);
+
+  // Reliably reload & auto-play when selecting a song or auto-advancing
+  useEffect(() => {
+    const isSongSwitch = prevSongIdRef.current !== null && prevSongIdRef.current !== song.id;
+    prevSongIdRef.current = song.id;
+    wantAutoPlayRef.current = true;
+
+    setCurrentTime(0);
+    setDuration(song.duration || 0);
+    setCursorMode(song.defaultCursor || 'steam');
+    setChromeVisible(true);
+
+    if (isSongSwitch) {
+      if (toastTimerRef.current !== null) {
+        window.clearTimeout(toastTimerRef.current);
+      }
+      toastSeqRef.current += 1;
+      setTransitionToast({ seq: toastSeqRef.current, title: song.title });
+      toastTimerRef.current = window.setTimeout(() => {
+        setTransitionToast(null);
+        toastTimerRef.current = null;
+      }, 2800);
+    }
+
+    const v = videoRef.current;
+    if (!v) return;
+    v.currentTime = 0;
+    v.playbackRate = playbackRateRef.current;
+    v.load();
+    tryAutoPlay();
+  }, [song.id, song.duration, song.defaultCursor, song.title, tryAutoPlay]);
 
   useEffect(() => {
     const v = videoRef.current;
@@ -139,26 +191,30 @@ export const PlayerScreen: React.FC<PlayerScreenProps> = ({
     v.playbackRate = playbackRate;
   }, [playbackRate]);
 
+  const togglePlay = useCallback(() => {
+    const v = videoRef.current;
+    if (!v) return;
+    if (v.paused || v.ended) {
+      wantAutoPlayRef.current = true;
+      v.play().catch(() => {});
+    } else {
+      wantAutoPlayRef.current = false;
+      v.pause();
+    }
+  }, []);
+
+  togglePlayRef.current = togglePlay;
+
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.code === 'Space' && !(e.target instanceof HTMLInputElement)) {
         e.preventDefault();
-        togglePlay();
+        togglePlayRef.current();
       }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  });
-
-  const togglePlay = () => {
-    const v = videoRef.current;
-    if (!v) return;
-    if (v.paused || v.ended) {
-      v.play().catch(() => {});
-    } else {
-      v.pause();
-    }
-  };
+  }, []);
 
   const handleStageTap = () => {
     if (isLandscape) {
@@ -210,6 +266,7 @@ export const PlayerScreen: React.FC<PlayerScreenProps> = ({
   };
 
   const chromeHidden = isLandscape && !chromeVisible && isPlaying;
+  const modeMeta = PLAY_MODE_META[playMode];
 
   return (
     <div
@@ -311,6 +368,14 @@ export const PlayerScreen: React.FC<PlayerScreenProps> = ({
       )}
 
       <main className="player-main">
+        {transitionToast && (
+          <div key={transitionToast.seq} className="next-song-toast" role="status" aria-live="polite">
+            <span className="next-song-toast-icon" aria-hidden="true">⏭</span>
+            <span className="next-song-toast-label">Đang chuyển:</span>
+            <span className="next-song-toast-title">{transitionToast.title}</span>
+          </div>
+        )}
+
         <div className="video-stage">
           {song.isAudioOnly && (
             <div className="audio-poster-bg">
@@ -326,18 +391,24 @@ export const PlayerScreen: React.FC<PlayerScreenProps> = ({
             poster={song.posterUrl}
             playsInline
             autoPlay
-            loop={isLooping}
+            loop={playMode === 'repeat-one'}
             muted={isMuted}
             preload="auto"
             onLoadedMetadata={(e) => {
               const dur = e.currentTarget.duration;
               if (Number.isFinite(dur) && dur > 0) setDuration(dur);
             }}
-            onPlay={() => setIsPlaying(true)}
+            onLoadedData={tryAutoPlay}
+            onCanPlay={tryAutoPlay}
+            onPlay={() => {
+              wantAutoPlayRef.current = false;
+              setIsPlaying(true);
+            }}
             onPause={() => setIsPlaying(false)}
             onEnded={() => {
               setIsPlaying(false);
-              if (!isLooping && totalSongs > 1) {
+              if (playMode !== 'repeat-one' && totalSongs > 1) {
+                wantAutoPlayRef.current = true;
                 onNextSong();
               }
             }}
@@ -405,6 +476,7 @@ export const PlayerScreen: React.FC<PlayerScreenProps> = ({
                 type="button"
                 className="ctrl-btn"
                 onClick={() => {
+                  wantAutoPlayRef.current = true;
                   onPrevSong();
                   revealChrome();
                 }}
@@ -455,6 +527,7 @@ export const PlayerScreen: React.FC<PlayerScreenProps> = ({
                 type="button"
                 className="ctrl-btn"
                 onClick={() => {
+                  wantAutoPlayRef.current = true;
                   onNextSong();
                   revealChrome();
                 }}
@@ -467,15 +540,18 @@ export const PlayerScreen: React.FC<PlayerScreenProps> = ({
 
               <button
                 type="button"
-                className={`ctrl-btn ctrl-btn-sm ${isLooping ? 'active' : ''}`}
+                className={`ctrl-mode-pill is-${playMode}`}
                 onClick={() => {
-                  setIsLooping((l) => !l);
+                  onCyclePlayMode();
                   revealChrome();
                 }}
-                title={isLooping ? 'Đang lặp 1 bài' : 'Tự chuyển bài tiếp'}
-                aria-label="Lặp lại bài hát"
+                title={modeMeta.title}
+                aria-label={modeMeta.title}
               >
-                <Repeat size={16} />
+                {playMode === 'auto-next' && <ListVideo size={15} />}
+                {playMode === 'shuffle' && <Shuffle size={15} />}
+                {playMode === 'repeat-one' && <Repeat1 size={15} />}
+                <span className="ctrl-mode-label">{modeMeta.label}</span>
               </button>
 
               {isLandscape && (

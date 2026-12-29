@@ -1,12 +1,14 @@
-import React, { useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Capacitor } from '@capacitor/core';
 import { App as CapApp } from '@capacitor/app';
-import type { AppScreen, LyricLine, SongData } from './types/song';
+import type { AppScreen, LyricLine, PlayMode, SongData } from './types/song';
 import { clearLyricsOverride, loadBuiltInSongs, saveLyricsOverride } from './data/songs';
 import { PhoneFrame } from './components/PhoneFrame';
 import { LibraryScreen } from './components/LibraryScreen';
 import { PlayerScreen } from './components/PlayerScreen';
 import { SyncStudio } from './components/SyncStudio';
+
+const PLAY_MODE_ORDER: PlayMode[] = ['auto-next', 'shuffle', 'repeat-one'];
 
 export const App: React.FC = () => {
   const [songs, setSongs] = useState<SongData[]>([]);
@@ -14,7 +16,10 @@ export const App: React.FC = () => {
   const [error, setError] = useState<string | null>(null);
   const [screen, setScreen] = useState<AppScreen>('library');
   const [activeSongId, setActiveSongId] = useState<string | null>(null);
+  const [playMode, setPlayMode] = useState<PlayMode>('auto-next');
+  const [queueIds, setQueueIds] = useState<string[] | null>(null);
   const [warmFilter, setWarmFilter] = useState(false);
+  const historyRef = useRef<string[]>([]);
 
   useEffect(() => {
     loadBuiltInSongs()
@@ -44,16 +49,70 @@ export const App: React.FC = () => {
     };
   }, []);
 
+  const activeQueue = useMemo(() => {
+    if (queueIds && queueIds.length > 0) {
+      const byId = new Map(songs.map((s) => [s.id, s]));
+      const resolved = queueIds
+        .map((id) => byId.get(id))
+        .filter((s): s is SongData => Boolean(s));
+      if (resolved.length > 0) return resolved;
+    }
+    return songs;
+  }, [songs, queueIds]);
+
   const activeIdx = Math.max(
     0,
-    songs.findIndex((s) => s.id === activeSongId),
+    activeQueue.findIndex((s) => s.id === activeSongId),
   );
-  const activeSong = songs[activeIdx] ?? songs[0] ?? null;
+  const activeSong = activeQueue[activeIdx] ?? songs[0] ?? null;
 
-  const handlePlaySong = (song: SongData) => {
-    setActiveSongId(song.id);
-    setScreen('player');
-  };
+  const pushHistory = useCallback((songId: string) => {
+    const prev = historyRef.current;
+    if (prev[prev.length - 1] === songId) return;
+    historyRef.current = [...prev.slice(-24), songId];
+  }, []);
+
+  const handlePlaySong = useCallback(
+    (song: SongData, list?: SongData[]) => {
+      if (list && list.length > 0 && list.length < songs.length) {
+        setQueueIds(list.map((s) => s.id));
+      } else {
+        setQueueIds(null);
+      }
+      historyRef.current = [song.id];
+      setActiveSongId(song.id);
+      setScreen('player');
+    },
+    [songs.length],
+  );
+
+  const handleStartPlaylist = useCallback(
+    (list: SongData[], mode: PlayMode) => {
+      const pool = list.length > 0 ? list : songs;
+      if (pool.length === 0) return;
+      if (list.length > 0 && list.length < songs.length) {
+        setQueueIds(list.map((s) => s.id));
+      } else {
+        setQueueIds(null);
+      }
+      setPlayMode(mode);
+      const picked =
+        mode === 'shuffle'
+          ? pool[Math.floor(Math.random() * pool.length)]
+          : pool[0];
+      historyRef.current = [picked.id];
+      setActiveSongId(picked.id);
+      setScreen('player');
+    },
+    [songs],
+  );
+
+  const handleCyclePlayMode = useCallback(() => {
+    setPlayMode((prev) => {
+      const idx = PLAY_MODE_ORDER.indexOf(prev);
+      return PLAY_MODE_ORDER[(idx + 1) % PLAY_MODE_ORDER.length];
+    });
+  }, []);
 
   const handleOpenSync = (song: SongData) => {
     setActiveSongId(song.id);
@@ -62,20 +121,50 @@ export const App: React.FC = () => {
 
   const handleAddLocalSong = (song: SongData) => {
     setSongs((prev) => [song, ...prev]);
+    setQueueIds(null);
     setActiveSongId(song.id);
   };
 
-  const handleNextSong = () => {
-    if (songs.length <= 1) return;
-    const next = songs[(activeIdx + 1) % songs.length];
+  const handleNextSong = useCallback(() => {
+    if (activeQueue.length <= 1 || !activeSong) return;
+    if (playMode === 'shuffle') {
+      const recentWindow = Math.min(10, activeQueue.length - 1);
+      const recentSet = new Set(historyRef.current.slice(-recentWindow));
+      let candidates = activeQueue.filter(
+        (s) => s.id !== activeSong.id && !recentSet.has(s.id),
+      );
+      if (candidates.length === 0) {
+        candidates = activeQueue.filter((s) => s.id !== activeSong.id);
+        historyRef.current = [activeSong.id];
+      }
+      const next =
+        candidates[Math.floor(Math.random() * candidates.length)] ??
+        activeQueue[(activeIdx + 1) % activeQueue.length];
+      pushHistory(next.id);
+      setActiveSongId(next.id);
+      return;
+    }
+    const next = activeQueue[(activeIdx + 1) % activeQueue.length];
+    pushHistory(next.id);
     setActiveSongId(next.id);
-  };
+  }, [activeIdx, activeQueue, activeSong, playMode, pushHistory]);
 
-  const handlePrevSong = () => {
-    if (songs.length <= 1) return;
-    const prev = songs[(activeIdx - 1 + songs.length) % songs.length];
+  const handlePrevSong = useCallback(() => {
+    if (activeQueue.length <= 1) return;
+    if (playMode === 'shuffle' && historyRef.current.length > 1) {
+      const nextHistory = historyRef.current.slice(0, -1);
+      const prevId = nextHistory[nextHistory.length - 1];
+      const match = activeQueue.find((s) => s.id === prevId);
+      if (match) {
+        historyRef.current = nextHistory;
+        setActiveSongId(match.id);
+        return;
+      }
+    }
+    const prev = activeQueue[(activeIdx - 1 + activeQueue.length) % activeQueue.length];
+    pushHistory(prev.id);
     setActiveSongId(prev.id);
-  };
+  }, [activeIdx, activeQueue, playMode, pushHistory]);
 
   const handleSaveLines = (songId: string, lines: LyricLine[]) => {
     saveLyricsOverride(songId, lines);
@@ -133,6 +222,7 @@ export const App: React.FC = () => {
           warmFilter={warmFilter}
           onToggleWarmFilter={() => setWarmFilter((v) => !v)}
           onPlaySong={handlePlaySong}
+          onStartPlaylist={handleStartPlaylist}
           onOpenSync={handleOpenSync}
           onAddLocalSong={handleAddLocalSong}
         />
@@ -142,7 +232,9 @@ export const App: React.FC = () => {
         <PlayerScreen
           song={activeSong}
           songIndex={activeIdx}
-          totalSongs={songs.length}
+          totalSongs={activeQueue.length}
+          playMode={playMode}
+          onCyclePlayMode={handleCyclePlayMode}
           warmFilter={warmFilter}
           onToggleWarmFilter={() => setWarmFilter((v) => !v)}
           onBack={() => setScreen('library')}

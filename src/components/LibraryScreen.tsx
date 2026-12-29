@@ -1,6 +1,6 @@
 import React, { useMemo, useRef, useState } from 'react';
 import { Moon, Music, Play, Plus, Search, Shuffle, SlidersHorizontal, Upload, X } from 'lucide-react';
-import type { SongData } from '../types/song';
+import type { PlayMode, SongData } from '../types/song';
 import { formatTime, hasLyricsOverride, parsePlainLyricsToLines } from '../data/songs';
 import { KuriMusicLogo } from './CursorIcon';
 
@@ -8,7 +8,8 @@ interface LibraryScreenProps {
   songs: SongData[];
   warmFilter: boolean;
   onToggleWarmFilter: () => void;
-  onPlaySong: (song: SongData) => void;
+  onPlaySong: (song: SongData, list?: SongData[]) => void;
+  onStartPlaylist: (list: SongData[], mode: PlayMode) => void;
   onOpenSync: (song: SongData) => void;
   onAddLocalSong: (song: SongData) => void;
 }
@@ -18,6 +19,7 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
   warmFilter,
   onToggleWarmFilter,
   onPlaySong,
+  onStartPlaylist,
   onOpenSync,
   onAddLocalSong,
 }) => {
@@ -85,42 +87,57 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
       </header>
 
       <div className="library-scroll">
-        {songs.length > 6 && (
+        {(songs.length > 6 || songs.length > 1) && (
           <div className="search-toolbar">
-            <div className="search-box">
-              <Search size={16} className="search-icon" aria-hidden="true" />
-              <input
-                type="text"
-                className="search-input"
-                placeholder="Tìm bài hát..."
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-                aria-label="Tìm bài hát"
-              />
-              {searchQuery && (
-                <button
-                  type="button"
-                  className="search-clear"
-                  onClick={() => setSearchQuery('')}
-                  aria-label="Xóa tìm kiếm"
-                >
-                  <X size={15} />
-                </button>
-              )}
+            {songs.length > 6 && (
+              <div className="search-box">
+                <Search size={16} className="search-icon" aria-hidden="true" />
+                <input
+                  type="text"
+                  className="search-input"
+                  placeholder="Tìm bài hát..."
+                  value={searchQuery}
+                  onChange={(e) => setSearchQuery(e.target.value)}
+                  aria-label="Tìm bài hát"
+                />
+                {searchQuery && (
+                  <button
+                    type="button"
+                    className="search-clear"
+                    onClick={() => setSearchQuery('')}
+                    aria-label="Xóa tìm kiếm"
+                  >
+                    <X size={15} />
+                  </button>
+                )}
+              </div>
+            )}
+            <div className="toolbar-actions">
+              <button
+                type="button"
+                className="btn-play-all"
+                onClick={() => {
+                  const pool = filteredSongs.length > 0 ? filteredSongs : songs;
+                  onStartPlaylist(pool, 'auto-next');
+                }}
+                title="Phát tất cả theo thứ tự"
+              >
+                <Play size={14} fill="currentColor" />
+                <span>Phát tất cả</span>
+              </button>
+              <button
+                type="button"
+                className="btn-shuffle"
+                onClick={() => {
+                  const pool = filteredSongs.length > 0 ? filteredSongs : songs;
+                  onStartPlaylist(pool, 'shuffle');
+                }}
+                title="Phát ngẫu nhiên cả danh sách"
+              >
+                <Shuffle size={15} />
+                <span>Ngẫu nhiên</span>
+              </button>
             </div>
-            <button
-              type="button"
-              className="btn-shuffle"
-              onClick={() => {
-                const pool = filteredSongs.length > 0 ? filteredSongs : songs;
-                const pick = pool[Math.floor(Math.random() * pool.length)];
-                if (pick) onPlaySong(pick);
-              }}
-              title="Phát ngẫu nhiên 1 bài"
-            >
-              <Shuffle size={15} />
-              <span>Ngẫu nhiên</span>
-            </button>
           </div>
         )}
 
@@ -133,11 +150,11 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
                 className="song-card is-tappable"
                 role="button"
                 tabIndex={0}
-                onClick={() => onPlaySong(song)}
+                onClick={() => onPlaySong(song, filteredSongs)}
                 onKeyDown={(e) => {
                   if (e.key === 'Enter' || e.key === ' ') {
                     e.preventDefault();
-                    onPlaySong(song);
+                    onPlaySong(song, filteredSongs);
                   }
                 }}
               >

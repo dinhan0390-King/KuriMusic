@@ -168,6 +168,7 @@ button:active {
 .search-toolbar {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 8px;
   width: 100%;
 }
@@ -182,12 +183,39 @@ button:active {
   display: flex;
   align-items: center;
   flex: 1;
-  min-width: 0;
+  min-width: 180px;
   background: var(--kuri-card);
   border: 1.5px solid var(--kuri-border);
   border-radius: 16px;
   padding: 0 10px 0 12px;
   box-shadow: 0 3px 10px rgba(44, 40, 34, 0.06);
+}
+
+.toolbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.btn-play-all {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 14px;
+  border-radius: 16px;
+  background: linear-gradient(180deg, #ff8f5e 0%, #f96838 100%);
+  color: #fff;
+  font-size: 0.82rem;
+  font-weight: 800;
+  white-space: nowrap;
+  flex-shrink: 0;
+  box-shadow: 0 3px 0 #c9461a;
+}
+
+.btn-play-all:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #c9461a;
 }
 
 .btn-shuffle {
@@ -1116,6 +1144,16 @@ button:active {
   .cursor-pill-text {
     display: none;
   }
+  .ctrl-mode-pill {
+    height: 34px;
+    padding: 0 9px;
+    font-size: 0.7rem;
+  }
+  .next-song-toast {
+    top: calc(52px + env(safe-area-inset-top));
+    font-size: 0.76rem;
+    padding: 6px 12px;
+  }
   .singalong-stage.is-overlay {
     padding-top: 58px;
   }
@@ -1411,6 +1449,102 @@ button:active {
   color: #7dd3fc;
 }
 
+.ctrl-mode-pill {
+  height: 36px;
+  padding: 0 11px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.12);
+  color: #f8fafc;
+}
+
+.ctrl-mode-pill.is-auto-next {
+  background: rgba(56, 189, 248, 0.26);
+  border-color: rgba(125, 211, 252, 0.55);
+  color: #e0f2fe;
+}
+
+.ctrl-mode-pill.is-shuffle {
+  background: rgba(47, 184, 114, 0.28);
+  border-color: rgba(110, 231, 183, 0.55);
+  color: #d1fae5;
+}
+
+.ctrl-mode-pill.is-repeat-one {
+  background: rgba(255, 212, 59, 0.26);
+  border-color: rgba(255, 224, 102, 0.65);
+  color: #fef08a;
+}
+
+/* Transition toast when switching to next/previous song */
+@keyframes nextToastIn {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -10px) scale(0.96);
+  }
+  12% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+  84% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -8px) scale(0.98);
+  }
+}
+
+.next-song-toast {
+  position: absolute;
+  top: calc(62px + env(safe-area-inset-top));
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 40;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  max-width: min(88vw, 480px);
+  padding: 8px 15px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.84);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #f8fafc;
+  font-size: 0.84rem;
+  font-weight: 800;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.42);
+  pointer-events: none;
+  white-space: nowrap;
+  overflow: hidden;
+  animation: nextToastIn 2.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.next-song-toast-icon {
+  flex-shrink: 0;
+}
+
+.next-song-toast-label {
+  color: #7dd3fc;
+  flex-shrink: 0;
+}
+
+.next-song-toast-title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: #ffffff;
+}
+
 .ctrl-btn-play {
   width: 58px;
   height: 58px;
@@ -1426,6 +1560,25 @@ button:active {
 .ctrl-btn-play:active {
   transform: translateY(2px);
   box-shadow: 0 2px 0 #c9461a;
+}
+
+@media (max-width: 539px) {
+  .controls-row {
+    gap: 8px;
+  }
+  .ctrl-btn {
+    width: 38px;
+    height: 38px;
+  }
+  .ctrl-btn-play {
+    width: 52px;
+    height: 52px;
+  }
+  .ctrl-mode-pill {
+    height: 34px;
+    padding: 0 9px;
+    font-size: 0.7rem;
+  }
 }
 
 /* ── Sync Studio Screen ── */
