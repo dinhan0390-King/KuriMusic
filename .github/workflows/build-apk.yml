@@ -82,9 +82,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           VERSION="${{ steps.meta.outputs.version }}"
-          NOTES="Tải trực tiếp file **KuriMusic.apk** bên dưới để cài trên điện thoại Android (đã tích hợp sẵn 6 bài hát HD >= 720p & phụ đề khói tàu nảy theo nhịp). Commit: ${GITHUB_SHA::7}."
+          SONG_COUNT=$(node -e "console.log(require('./public/songs/catalog.json').length)")
+          NOTES="Tải trực tiếp file **KuriMusic.apk** bên dưới để cài trên điện thoại Android (đã tích hợp sẵn ${SONG_COUNT} bài hát HD >= 720p & phụ đề khói tàu nảy theo nhịp). Commit: ${GITHUB_SHA::7}."
           if gh release view latest >/dev/null 2>&1; then
-            gh release upload latest KuriMusic.apk --clobber
+            for attempt in 1 2 3; do
+              gh release upload latest KuriMusic.apk --clobber && break || sleep 5
+            done
             gh release edit latest \
               --title "KuriMusic v${VERSION} (Latest APK)" \
               --notes "$NOTES"
