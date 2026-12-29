@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">KuriMusic</string>
+    <string name="title_activity_main">KuriMusic</string>
+    <string name="package_name">com.kurimusic.app</string>
+    <string name="custom_url_scheme">com.kurimusic.app</string>
+</resources>

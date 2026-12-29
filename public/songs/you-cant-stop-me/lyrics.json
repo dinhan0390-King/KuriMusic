@@ -1,0 +1,1306 @@
+{
+  "id": "you-cant-stop-me",
+  "title": "You Can't Stop Me",
+  "subtitle": "Bruno & Diesel • All Engines Go",
+  "videoUrl": "songs/you-cant-stop-me/video.mp4",
+  "posterUrl": "songs/you-cant-stop-me/poster.jpg",
+  "duration": 113.06,
+  "defaultCursor": "steam",
+  "lines": [
+    {
+      "id": "line-1",
+      "speaker": "Bruno",
+      "speakerColor": "#fb7185",
+      "start": 7.34,
+      "end": 9.292,
+      "words": [
+        {
+          "text": "You",
+          "start": 7.34,
+          "end": 7.791
+        },
+        {
+          "text": "can",
+          "start": 7.82,
+          "end": 8.027
+        },
+        {
+          "text": "pull",
+          "start": 8.04,
+          "end": 8.284
+        },
+        {
+          "text": "me",
+          "start": 8.3,
+          "end": 8.526
+        },
+        {
+          "text": "fast",
+          "start": 8.54,
+          "end": 9.292
+        }
+      ]
+    },
+    {
+      "id": "line-2",
+      "speaker": "Bruno",
+      "speakerColor": "#fb7185",
+      "start": 9.34,
+      "end": 11.005,
+      "words": [
+        {
+          "text": "I",
+          "start": 9.34,
+          "end": 9.754
+        },
+        {
+          "text": "don't",
+          "start": 9.78,
+          "end": 9.949
+        },
+        {
+          "text": "mind",
+          "start": 9.96,
+          "end": 10.28
+        },
+        {
+          "text": "the",
+          "start": 10.3,
+          "end": 10.45
+        },
+        {
+          "text": "speed",
+          "start": 10.46,
+          "end": 11.005
+        }
+      ]
+    },
+    {
+      "id": "line-3",
+      "speaker": "Bruno",
+      "speakerColor": "#fb7185",
+      "start": 11.04,
+      "end": 13.457,
+      "words": [
+        {
+          "text": "But",
+          "start": 11.04,
+          "end": 11.416
+        },
+        {
+          "text": "if",
+          "start": 11.44,
+          "end": 11.666
+        },
+        {
+          "text": "you",
+          "start": 11.68,
+          "end": 11.824
+        },
+        {
+          "text": "want",
+          "start": 11.833,
+          "end": 11.977
+        },
+        {
+          "text": "to",
+          "start": 11.987,
+          "end": 12.131
+        },
+        {
+          "text": "slow",
+          "start": 12.14,
+          "end": 12.46
+        },
+        {
+          "text": "your",
+          "start": 12.48,
+          "end": 12.762
+        },
+        {
+          "text": "roll",
+          "start": 12.78,
+          "end": 13.457
+        }
+      ]
+    },
+    {
+      "id": "line-4",
+      "speaker": "Bruno",
+      "speakerColor": "#fb7185",
+      "start": 13.5,
+      "end": 15.369,
+      "words": [
+        {
+          "text": "I",
+          "start": 13.5,
+          "end": 13.64
+        },
+        {
+          "text": "got",
+          "start": 13.64,
+          "end": 13.809
+        },
+        {
+          "text": "what",
+          "start": 13.82,
+          "end": 14.046
+        },
+        {
+          "text": "you",
+          "start": 14.06,
+          "end": 14.248
+        },
+        {
+          "text": "need!",
+          "start": 14.26,
+          "end": 15.369
+        }
+      ]
+    },
+    {
+      "id": "line-5",
+      "speaker": "Bruno",
+      "speakerColor": "#fb7185",
+      "start": 15.44,
+      "end": 17.13,
+      "words": [
+        {
+          "text": "Here",
+          "start": 15.44,
+          "end": 15.58
+        },
+        {
+          "text": "we",
+          "start": 15.58,
+          "end": 15.73
+        },
+        {
+          "text": "go,",
+          "start": 15.74,
+          "end": 16.304
+        },
+        {
+          "text": "fast",
+          "start": 16.34,
+          "end": 16.48
+        },
+        {
+          "text": "and",
+          "start": 16.48,
+          "end": 16.649
+        },
+        {
+          "text": "slow",
+          "start": 16.66,
+          "end": 17.13
+        }
+      ]
+    },
+    {
+      "id": "line-6",
+      "speaker": "Bruno & Diesel",
+      "speakerColor": "#f59e0b",
+      "start": 17.16,
+      "end": 18.76,
+      "words": [
+        {
+          "text": "It's",
+          "start": 17.16,
+          "end": 17.3
+        },
+        {
+          "text": "all",
+          "start": 17.3,
+          "end": 17.488
+        },
+        {
+          "text": "a",
+          "start": 17.5,
+          "end": 17.688
+        },
+        {
+          "text": "give",
+          "start": 17.7,
+          "end": 17.888
+        },
+        {
+          "text": "and",
+          "start": 17.9,
+          "end": 18.126
+        },
+        {
+          "text": "take!",
+          "start": 18.14,
+          "end": 18.76
+        }
+      ]
+    },
+    {
+      "id": "line-7",
+      "speaker": "Bruno",
+      "speakerColor": "#fb7185",
+      "start": 18.8,
+      "end": 21.009,
+      "words": [
+        {
+          "text": "If",
+          "start": 18.8,
+          "end": 19.001
+        },
+        {
+          "text": "the",
+          "start": 19.013,
+          "end": 19.214
+        },
+        {
+          "text": "speed",
+          "start": 19.227,
+          "end": 19.427
+        },
+        {
+          "text": "you",
+          "start": 19.44,
+          "end": 19.628
+        },
+        {
+          "text": "pick",
+          "start": 19.64,
+          "end": 20.185
+        },
+        {
+          "text": "is",
+          "start": 20.22,
+          "end": 20.36
+        },
+        {
+          "text": "too",
+          "start": 20.36,
+          "end": 20.51
+        },
+        {
+          "text": "quick",
+          "start": 20.52,
+          "end": 21.009
+        }
+      ]
+    },
+    {
+      "id": "line-8",
+      "speaker": "Bruno",
+      "speakerColor": "#fb7185",
+      "start": 21.04,
+      "end": 23.086,
+      "words": [
+        {
+          "text": "I",
+          "start": 21.04,
+          "end": 21.266
+        },
+        {
+          "text": "just",
+          "start": 21.28,
+          "end": 21.487
+        },
+        {
+          "text": "say,",
+          "start": 21.5,
+          "end": 22.102
+        },
+        {
+          "text": "Give",
+          "start": 22.14,
+          "end": 22.28
+        },
+        {
+          "text": "me",
+          "start": 22.28,
+          "end": 22.42
+        },
+        {
+          "text": "a",
+          "start": 22.42,
+          "end": 22.56
+        },
+        {
+          "text": "brake!",
+          "start": 22.56,
+          "end": 23.086
+        }
+      ]
+    },
+    {
+      "id": "line-9",
+      "speaker": "Bruno & Diesel",
+      "speakerColor": "#f59e0b",
+      "start": 23.12,
+      "end": 25.95,
+      "words": [
+        {
+          "text": "Give",
+          "start": 23.12,
+          "end": 23.327
+        },
+        {
+          "text": "me",
+          "start": 23.34,
+          "end": 23.791
+        },
+        {
+          "text": "a",
+          "start": 23.82,
+          "end": 24.647
+        },
+        {
+          "text": "brake!",
+          "start": 24.7,
+          "end": 25.95
+        }
+      ]
+    },
+    {
+      "id": "line-10",
+      "speaker": "Bruno",
+      "speakerColor": "#fb7185",
+      "start": 26.72,
+      "end": 29.55,
+      "words": [
+        {
+          "text": "Rolling",
+          "start": 26.72,
+          "end": 27.57
+        },
+        {
+          "text": "down",
+          "start": 28.02,
+          "end": 28.49
+        },
+        {
+          "text": "the",
+          "start": 28.52,
+          "end": 28.746
+        },
+        {
+          "text": "rails",
+          "start": 28.76,
+          "end": 29.55
+        }
+      ]
+    },
+    {
+      "id": "line-11",
+      "speaker": "Bruno",
+      "speakerColor": "#fb7185",
+      "start": 29.6,
+      "end": 31.272,
+      "words": [
+        {
+          "text": "You're",
+          "start": 29.6,
+          "end": 29.769
+        },
+        {
+          "text": "always",
+          "start": 29.78,
+          "end": 30.034
+        },
+        {
+          "text": "taking",
+          "start": 30.05,
+          "end": 30.304
+        },
+        {
+          "text": "up",
+          "start": 30.32,
+          "end": 30.508
+        },
+        {
+          "text": "speed",
+          "start": 30.52,
+          "end": 31.272
+        }
+      ]
+    },
+    {
+      "id": "line-12",
+      "speaker": "Diesel",
+      "speakerColor": "#94a3b8",
+      "start": 31.32,
+      "end": 33.434,
+      "words": [
+        {
+          "text": "I",
+          "start": 31.32,
+          "end": 31.536
+        },
+        {
+          "text": "got",
+          "start": 31.55,
+          "end": 31.766
+        },
+        {
+          "text": "your",
+          "start": 31.78,
+          "end": 32.062
+        },
+        {
+          "text": "back",
+          "start": 32.08,
+          "end": 32.306
+        },
+        {
+          "text": "to",
+          "start": 32.32,
+          "end": 32.508
+        },
+        {
+          "text": "keep",
+          "start": 32.52,
+          "end": 32.764
+        },
+        {
+          "text": "on",
+          "start": 32.78,
+          "end": 33.006
+        },
+        {
+          "text": "track",
+          "start": 33.02,
+          "end": 33.434
+        }
+      ]
+    },
+    {
+      "id": "line-13",
+      "speaker": "Bruno",
+      "speakerColor": "#fb7185",
+      "start": 33.46,
+      "end": 35.345,
+      "words": [
+        {
+          "text": "That's",
+          "start": 33.46,
+          "end": 33.629
+        },
+        {
+          "text": "why",
+          "start": 33.64,
+          "end": 33.79
+        },
+        {
+          "text": "I",
+          "start": 33.8,
+          "end": 34.007
+        },
+        {
+          "text": "take",
+          "start": 34.02,
+          "end": 34.246
+        },
+        {
+          "text": "the",
+          "start": 34.26,
+          "end": 34.467
+        },
+        {
+          "text": "lead!",
+          "start": 34.48,
+          "end": 35.345
+        }
+      ]
+    },
+    {
+      "id": "line-14",
+      "speaker": "Bruno & Diesel",
+      "speakerColor": "#f59e0b",
+      "start": 35.4,
+      "end": 38.41,
+      "words": [
+        {
+          "text": "Give",
+          "start": 35.4,
+          "end": 35.72
+        },
+        {
+          "text": "me",
+          "start": 35.74,
+          "end": 36.248
+        },
+        {
+          "text": "a",
+          "start": 36.28,
+          "end": 37.107
+        },
+        {
+          "text": "brake!",
+          "start": 37.16,
+          "end": 38.41
+        }
+      ]
+    },
+    {
+      "id": "line-15",
+      "speaker": "Diesel",
+      "speakerColor": "#94a3b8",
+      "start": 40.08,
+      "end": 41.52,
+      "words": [
+        {
+          "text": "Getting",
+          "start": 40.08,
+          "end": 40.569
+        },
+        {
+          "text": "there",
+          "start": 40.6,
+          "end": 40.938
+        },
+        {
+          "text": "on",
+          "start": 40.96,
+          "end": 41.186
+        },
+        {
+          "text": "time",
+          "start": 41.2,
+          "end": 41.52
+        }
+      ]
+    },
+    {
+      "id": "line-16",
+      "speaker": "Diesel",
+      "speakerColor": "#94a3b8",
+      "start": 41.54,
+      "end": 43.536,
+      "words": [
+        {
+          "text": "Isn't",
+          "start": 41.54,
+          "end": 42.123
+        },
+        {
+          "text": "just",
+          "start": 42.16,
+          "end": 42.367
+        },
+        {
+          "text": "about",
+          "start": 42.38,
+          "end": 42.812
+        },
+        {
+          "text": "luck",
+          "start": 42.84,
+          "end": 43.536
+        }
+      ]
+    },
+    {
+      "id": "line-17",
+      "speaker": "Bruno",
+      "speakerColor": "#fb7185",
+      "start": 43.58,
+      "end": 45.641,
+      "words": [
+        {
+          "text": "Don't",
+          "start": 43.58,
+          "end": 43.72
+        },
+        {
+          "text": "let",
+          "start": 43.72,
+          "end": 43.86
+        },
+        {
+          "text": "your",
+          "start": 43.86,
+          "end": 44.0
+        },
+        {
+          "text": "speed",
+          "start": 44.0,
+          "end": 44.188
+        },
+        {
+          "text": "become",
+          "start": 44.2,
+          "end": 44.661
+        },
+        {
+          "text": "a",
+          "start": 44.69,
+          "end": 45.151
+        },
+        {
+          "text": "stampede",
+          "start": 45.18,
+          "end": 45.641
+        }
+      ]
+    },
+    {
+      "id": "line-18",
+      "speaker": "Bruno",
+      "speakerColor": "#fb7185",
+      "start": 45.67,
+      "end": 55.774,
+      "words": [
+        {
+          "text": "You",
+          "start": 45.67,
+          "end": 46.131
+        },
+        {
+          "text": "just",
+          "start": 46.16,
+          "end": 47.01
+        },
+        {
+          "text": "might",
+          "start": 48.251,
+          "end": 49.101
+        },
+        {
+          "text": "save",
+          "start": 50.342,
+          "end": 51.192
+        },
+        {
+          "text": "a",
+          "start": 52.433,
+          "end": 53.283
+        },
+        {
+          "text": "duck!",
+          "start": 54.524,
+          "end": 55.774
+        }
+      ]
+    },
+    {
+      "id": "line-19",
+      "speaker": "Bruno & Diesel",
+      "speakerColor": "#f59e0b",
+      "start": 56.616,
+      "end": 64.139,
+      "words": [
+        {
+          "text": "Give",
+          "start": 56.616,
+          "end": 57.466
+        },
+        {
+          "text": "me",
+          "start": 58.707,
+          "end": 59.557
+        },
+        {
+          "text": "a",
+          "start": 60.798,
+          "end": 61.648
+        },
+        {
+          "text": "brake!",
+          "start": 62.889,
+          "end": 64.139
+        }
+      ]
+    },
+    {
+      "id": "line-20",
+      "speaker": "Bruno",
+      "speakerColor": "#fb7185",
+      "start": 64.98,
+      "end": 67.031,
+      "words": [
+        {
+          "text": "Here",
+          "start": 64.98,
+          "end": 65.412
+        },
+        {
+          "text": "we",
+          "start": 65.44,
+          "end": 65.628
+        },
+        {
+          "text": "go,",
+          "start": 65.64,
+          "end": 66.054
+        },
+        {
+          "text": "fast",
+          "start": 66.08,
+          "end": 66.343
+        },
+        {
+          "text": "and",
+          "start": 66.36,
+          "end": 66.567
+        },
+        {
+          "text": "slow",
+          "start": 66.58,
+          "end": 67.031
+        }
+      ]
+    },
+    {
+      "id": "line-21",
+      "speaker": "Bruno & Diesel",
+      "speakerColor": "#f59e0b",
+      "start": 67.06,
+      "end": 69.2,
+      "words": [
+        {
+          "text": "It's",
+          "start": 67.06,
+          "end": 67.2
+        },
+        {
+          "text": "all",
+          "start": 67.2,
+          "end": 67.943
+        },
+        {
+          "text": "a",
+          "start": 67.99,
+          "end": 68.733
+        },
+        {
+          "text": "give",
+          "start": 68.78,
+          "end": 68.92
+        },
+        {
+          "text": "and",
+          "start": 68.92,
+          "end": 69.06
+        },
+        {
+          "text": "take!",
+          "start": 69.06,
+          "end": 69.2
+        }
+      ]
+    },
+    {
+      "id": "line-22",
+      "speaker": "Bruno",
+      "speakerColor": "#fb7185",
+      "start": 69.2,
+      "end": 70.929,
+      "words": [
+        {
+          "text": "If",
+          "start": 69.2,
+          "end": 69.34
+        },
+        {
+          "text": "the",
+          "start": 69.34,
+          "end": 69.48
+        },
+        {
+          "text": "speed",
+          "start": 69.48,
+          "end": 69.62
+        },
+        {
+          "text": "you",
+          "start": 69.62,
+          "end": 69.789
+        },
+        {
+          "text": "pick",
+          "start": 69.8,
+          "end": 70.101
+        },
+        {
+          "text": "is",
+          "start": 70.12,
+          "end": 70.26
+        },
+        {
+          "text": "too",
+          "start": 70.26,
+          "end": 70.429
+        },
+        {
+          "text": "quick",
+          "start": 70.44,
+          "end": 70.929
+        }
+      ]
+    },
+    {
+      "id": "line-23",
+      "speaker": "Bruno",
+      "speakerColor": "#fb7185",
+      "start": 70.96,
+      "end": 72.71,
+      "words": [
+        {
+          "text": "I",
+          "start": 70.96,
+          "end": 71.167
+        },
+        {
+          "text": "just",
+          "start": 71.18,
+          "end": 71.387
+        },
+        {
+          "text": "say,",
+          "start": 71.4,
+          "end": 72.096
+        },
+        {
+          "text": "Give",
+          "start": 72.14,
+          "end": 72.28
+        },
+        {
+          "text": "me",
+          "start": 72.28,
+          "end": 72.42
+        },
+        {
+          "text": "a",
+          "start": 72.42,
+          "end": 72.56
+        },
+        {
+          "text": "brake!",
+          "start": 72.56,
+          "end": 72.71
+        }
+      ]
+    },
+    {
+      "id": "line-24",
+      "speaker": "Bruno & Diesel",
+      "speakerColor": "#f59e0b",
+      "start": 72.72,
+      "end": 75.89,
+      "words": [
+        {
+          "text": "Give",
+          "start": 72.72,
+          "end": 73.134
+        },
+        {
+          "text": "me",
+          "start": 73.16,
+          "end": 73.78
+        },
+        {
+          "text": "a",
+          "start": 73.82,
+          "end": 74.591
+        },
+        {
+          "text": "brake!",
+          "start": 74.64,
+          "end": 75.89
+        }
+      ]
+    },
+    {
+      "id": "line-25",
+      "speaker": "Bruno",
+      "speakerColor": "#fb7185",
+      "start": 77.42,
+      "end": 78.838,
+      "words": [
+        {
+          "text": "Rolling",
+          "start": 77.42,
+          "end": 77.946
+        },
+        {
+          "text": "down",
+          "start": 77.98,
+          "end": 78.281
+        },
+        {
+          "text": "the",
+          "start": 78.3,
+          "end": 78.488
+        },
+        {
+          "text": "rails",
+          "start": 78.5,
+          "end": 78.838
+        }
+      ]
+    },
+    {
+      "id": "line-26",
+      "speaker": "Bruno",
+      "speakerColor": "#fb7185",
+      "start": 78.86,
+      "end": 80.99,
+      "words": [
+        {
+          "text": "You're",
+          "start": 78.86,
+          "end": 79.161
+        },
+        {
+          "text": "always",
+          "start": 79.18,
+          "end": 79.5
+        },
+        {
+          "text": "taking",
+          "start": 79.52,
+          "end": 79.84
+        },
+        {
+          "text": "up",
+          "start": 79.86,
+          "end": 80.18
+        },
+        {
+          "text": "speed",
+          "start": 80.2,
+          "end": 80.99
+        }
+      ]
+    },
+    {
+      "id": "line-27",
+      "speaker": "Diesel",
+      "speakerColor": "#94a3b8",
+      "start": 81.04,
+      "end": 83.355,
+      "words": [
+        {
+          "text": "I",
+          "start": 81.04,
+          "end": 81.435
+        },
+        {
+          "text": "got",
+          "start": 81.46,
+          "end": 81.648
+        },
+        {
+          "text": "your",
+          "start": 81.66,
+          "end": 81.923
+        },
+        {
+          "text": "back",
+          "start": 81.94,
+          "end": 82.184
+        },
+        {
+          "text": "to",
+          "start": 82.2,
+          "end": 82.407
+        },
+        {
+          "text": "keep",
+          "start": 82.42,
+          "end": 82.664
+        },
+        {
+          "text": "on",
+          "start": 82.68,
+          "end": 82.943
+        },
+        {
+          "text": "track",
+          "start": 82.96,
+          "end": 83.355
+        }
+      ]
+    },
+    {
+      "id": "line-28",
+      "speaker": "Bruno",
+      "speakerColor": "#fb7185",
+      "start": 83.38,
+      "end": 85.608,
+      "words": [
+        {
+          "text": "That's",
+          "start": 83.38,
+          "end": 83.53
+        },
+        {
+          "text": "why",
+          "start": 83.54,
+          "end": 83.69
+        },
+        {
+          "text": "I",
+          "start": 83.7,
+          "end": 83.907
+        },
+        {
+          "text": "take",
+          "start": 83.92,
+          "end": 84.127
+        },
+        {
+          "text": "the",
+          "start": 84.14,
+          "end": 84.384
+        },
+        {
+          "text": "lead!",
+          "start": 84.4,
+          "end": 85.608
+        }
+      ]
+    },
+    {
+      "id": "line-29",
+      "speaker": "Bruno & Diesel",
+      "speakerColor": "#f59e0b",
+      "start": 85.685,
+      "end": 90.066,
+      "words": [
+        {
+          "text": "Give",
+          "start": 85.685,
+          "end": 86.535
+        },
+        {
+          "text": "me",
+          "start": 86.97,
+          "end": 87.82
+        },
+        {
+          "text": "a",
+          "start": 88.255,
+          "end": 89.105
+        },
+        {
+          "text": "brake!",
+          "start": 89.54,
+          "end": 90.066
+        }
+      ]
+    },
+    {
+      "id": "line-30",
+      "speaker": "Diesel",
+      "speakerColor": "#94a3b8",
+      "start": 90.1,
+      "end": 91.364,
+      "words": [
+        {
+          "text": "Fast",
+          "start": 90.1,
+          "end": 90.626
+        },
+        {
+          "text": "isn't",
+          "start": 90.66,
+          "end": 91.092
+        },
+        {
+          "text": "faster",
+          "start": 91.12,
+          "end": 91.364
+        }
+      ]
+    },
+    {
+      "id": "line-31",
+      "speaker": "Diesel",
+      "speakerColor": "#94a3b8",
+      "start": 91.38,
+      "end": 94.27,
+      "words": [
+        {
+          "text": "If",
+          "start": 91.38,
+          "end": 91.812
+        },
+        {
+          "text": "you",
+          "start": 91.84,
+          "end": 92.066
+        },
+        {
+          "text": "roll",
+          "start": 92.08,
+          "end": 92.456
+        },
+        {
+          "text": "into",
+          "start": 92.48,
+          "end": 92.743
+        },
+        {
+          "text": "a",
+          "start": 92.76,
+          "end": 93.004
+        },
+        {
+          "text": "lake!",
+          "start": 93.02,
+          "end": 94.27
+        }
+      ]
+    },
+    {
+      "id": "line-32",
+      "speaker": "Bruno & Diesel",
+      "speakerColor": "#f59e0b",
+      "start": 95.58,
+      "end": 97.56,
+      "words": [
+        {
+          "text": "Save",
+          "start": 95.58,
+          "end": 96.106
+        },
+        {
+          "text": "the",
+          "start": 96.14,
+          "end": 96.366
+        },
+        {
+          "text": "day",
+          "start": 96.38,
+          "end": 96.606
+        },
+        {
+          "text": "in",
+          "start": 96.62,
+          "end": 96.827
+        },
+        {
+          "text": "a",
+          "start": 96.84,
+          "end": 96.98
+        },
+        {
+          "text": "different",
+          "start": 96.98,
+          "end": 97.224
+        },
+        {
+          "text": "way",
+          "start": 97.24,
+          "end": 97.56
+        }
+      ]
+    },
+    {
+      "id": "line-33",
+      "speaker": "Bruno & Diesel",
+      "speakerColor": "#f59e0b",
+      "start": 97.58,
+      "end": 100.57,
+      "words": [
+        {
+          "text": "You",
+          "start": 97.58,
+          "end": 97.843
+        },
+        {
+          "text": "can",
+          "start": 97.86,
+          "end": 98.048
+        },
+        {
+          "text": "just",
+          "start": 98.06,
+          "end": 98.342
+        },
+        {
+          "text": "say,",
+          "start": 98.36,
+          "end": 98.548
+        },
+        {
+          "text": "Give",
+          "start": 98.56,
+          "end": 98.823
+        },
+        {
+          "text": "me",
+          "start": 98.84,
+          "end": 99.066
+        },
+        {
+          "text": "a",
+          "start": 99.08,
+          "end": 99.306
+        },
+        {
+          "text": "brake!",
+          "start": 99.32,
+          "end": 100.57
+        }
+      ]
+    },
+    {
+      "id": "line-34",
+      "speaker": "Bruno & Diesel",
+      "speakerColor": "#f59e0b",
+      "start": 102.72,
+      "end": 103.528,
+      "words": [
+        {
+          "text": "Give",
+          "start": 102.72,
+          "end": 103.04
+        },
+        {
+          "text": "me",
+          "start": 103.06,
+          "end": 103.2
+        },
+        {
+          "text": "a",
+          "start": 103.2,
+          "end": 103.34
+        },
+        {
+          "text": "brake!",
+          "start": 103.34,
+          "end": 103.528
+        }
+      ]
+    },
+    {
+      "id": "line-35",
+      "speaker": "Bruno & Diesel",
+      "speakerColor": "#f59e0b",
+      "start": 103.54,
+      "end": 106.76,
+      "words": [
+        {
+          "text": "Give",
+          "start": 103.54,
+          "end": 104.029
+        },
+        {
+          "text": "me",
+          "start": 104.06,
+          "end": 104.906
+        },
+        {
+          "text": "a",
+          "start": 104.96,
+          "end": 105.768
+        },
+        {
+          "text": "brake!",
+          "start": 105.82,
+          "end": 106.76
+        }
+      ]
+    }
+  ]
+}

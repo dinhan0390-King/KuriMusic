@@ -1,0 +1,217 @@
+import React, { useRef, useState } from 'react';
+import { Moon, Music, Play, Plus, SlidersHorizontal, Upload } from 'lucide-react';
+import type { SongData } from '../types/song';
+import { formatTime, hasLyricsOverride, parsePlainLyricsToLines } from '../data/songs';
+import { KuriMusicLogo } from './CursorIcon';
+
+interface LibraryScreenProps {
+  songs: SongData[];
+  warmFilter: boolean;
+  onToggleWarmFilter: () => void;
+  onPlaySong: (song: SongData) => void;
+  onOpenSync: (song: SongData) => void;
+  onAddLocalSong: (song: SongData) => void;
+}
+
+export const LibraryScreen: React.FC<LibraryScreenProps> = ({
+  songs,
+  warmFilter,
+  onToggleWarmFilter,
+  onPlaySong,
+  onOpenSync,
+  onAddLocalSong,
+}) => {
+  const [showAddModal, setShowAddModal] = useState(false);
+  const [newTitle, setNewTitle] = useState('');
+  const [newLyrics, setNewLyrics] = useState('');
+  const [selectedFile, setSelectedFile] = useState<File | null>(null);
+  const fileInputRef = useRef<HTMLInputElement>(null);
+
+  const handleCreateLocal = () => {
+    if (!selectedFile) return;
+    const isAudio = selectedFile.type.startsWith('audio/');
+    const url = URL.createObjectURL(selectedFile);
+    const title = newTitle.trim() || selectedFile.name.replace(/\.[^.]+$/, '');
+    const id = `local-${Date.now()}`;
+    const song: SongData = {
+      id,
+      title,
+      subtitle: isAudio ? 'File nhạc từ máy' : 'Video từ máy',
+      videoUrl: url,
+      duration: 60,
+      defaultCursor: 'steam',
+      lines: parsePlainLyricsToLines(newLyrics, 60),
+      isLocal: true,
+      isAudioOnly: isAudio,
+    };
+    onAddLocalSong(song);
+    setShowAddModal(false);
+    setNewTitle('');
+    setNewLyrics('');
+    setSelectedFile(null);
+    onOpenSync(song);
+  };
+
+  return (
+    <div className="library-screen">
+      <header className="kuri-topbar">
+        <div className="library-brand">
+          <KuriMusicLogo size={36} />
+          <div>
+            <div className="library-brand-name">KuriMusic</div>
+            <div className="library-brand-sub">{songs.length} bài hát HD • Bấm là hát ngay</div>
+          </div>
+        </div>
+        <button
+          type="button"
+          className={`btn-icon-pill ${warmFilter ? 'active' : ''}`}
+          onClick={onToggleWarmFilter}
+          title="Bộ lọc dịu mắt"
+          aria-label="Bộ lọc dịu mắt"
+        >
+          <Moon size={17} />
+        </button>
+      </header>
+
+      <div className="library-scroll">
+        <div className="songs-grid">
+          {songs.map((song) => {
+            const customSynced = hasLyricsOverride(song.id);
+            return (
+              <article
+                key={song.id}
+                className="song-card is-tappable"
+                role="button"
+                tabIndex={0}
+                onClick={() => onPlaySong(song)}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    onPlaySong(song);
+                  }
+                }}
+              >
+                <div className="song-poster-wrap">
+                  {song.posterUrl ? (
+                    <img src={song.posterUrl} alt={song.title} className="song-poster" loading="lazy" />
+                  ) : (
+                    <div className="song-poster-fallback">
+                      <Music size={48} />
+                    </div>
+                  )}
+                  <div className="song-poster-play-pill" aria-hidden="true">
+                    <Play size={18} fill="currentColor" style={{ marginLeft: 2 }} />
+                  </div>
+                  <div className="song-synced-badge">
+                    <span>HD</span>
+                    <span>•</span>
+                    <span>{customSynced ? 'Đã căn tay' : 'Khớp lời'}</span>
+                  </div>
+                  <div className="song-duration-badge">{formatTime(song.duration)}</div>
+                </div>
+
+                <div className="song-body compact">
+                  <div className="song-meta-col">
+                    <h2 className="song-title">{song.title}</h2>
+                    <p className="song-subtitle">{song.subtitle}</p>
+                  </div>
+                  <button
+                    type="button"
+                    className="btn-card-sync"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      onOpenSync(song);
+                    }}
+                    title="Căn nhịp từng chữ"
+                    aria-label={`Căn nhịp ${song.title}`}
+                  >
+                    <SlidersHorizontal size={16} />
+                  </button>
+                </div>
+              </article>
+            );
+          })}
+        </div>
+
+        <button type="button" className="add-song-card" onClick={() => setShowAddModal(true)}>
+          <Plus size={22} color="#0284c7" />
+          <div className="add-song-title">Thêm bài hát từ máy</div>
+          <div className="add-song-hint">Chọn file MP4 hoặc MP3 để thêm vào danh sách</div>
+        </button>
+      </div>
+
+      {showAddModal && (
+        <div className="modal-backdrop" onClick={() => setShowAddModal(false)}>
+          <div className="modal-sheet" onClick={(e) => e.stopPropagation()}>
+            <h3 className="modal-title">Thêm bài hát mới</h3>
+
+            <div>
+              <label className="field-label">Chọn file video/nhạc (MP4 / MP3)</label>
+              <input
+                ref={fileInputRef}
+                type="file"
+                accept="video/mp4,video/webm,audio/*"
+                style={{ display: 'none' }}
+                onChange={(e) => {
+                  const f = e.target.files?.[0] || null;
+                  setSelectedFile(f);
+                  if (f && !newTitle) {
+                    setNewTitle(f.name.replace(/\.[^.]+$/, ''));
+                  }
+                }}
+              />
+              <button
+                type="button"
+                className="btn-secondary-card"
+                style={{ width: '100%' }}
+                onClick={() => fileInputRef.current?.click()}
+              >
+                <Upload size={16} />
+                <span>{selectedFile ? selectedFile.name : 'Chọn file từ máy...'}</span>
+              </button>
+            </div>
+
+            <div>
+              <label className="field-label">Tên bài hát</label>
+              <input
+                className="field-input"
+                value={newTitle}
+                onChange={(e) => setNewTitle(e.target.value)}
+                placeholder="Ví dụ: What Brave Engines Do"
+              />
+            </div>
+
+            <div>
+              <label className="field-label">Lời bài hát (mỗi dòng 1 câu ngắn)</label>
+              <textarea
+                className="field-textarea"
+                value={newLyrics}
+                onChange={(e) => setNewLyrics(e.target.value)}
+                placeholder={'Racing backwards down the track\nLoop-de-loops, no looking back'}
+              />
+            </div>
+
+            <div className="song-actions">
+              <button
+                type="button"
+                className="btn-secondary-card"
+                onClick={() => setShowAddModal(false)}
+              >
+                Đóng
+              </button>
+              <button
+                type="button"
+                className="btn-primary-play"
+                disabled={!selectedFile}
+                style={{ opacity: selectedFile ? 1 : 0.45 }}
+                onClick={handleCreateLocal}
+              >
+                Tạo & Căn nhịp
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+};

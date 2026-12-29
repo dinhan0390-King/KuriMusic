@@ -1,0 +1,96 @@
+name: Build Android APK
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-apk-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Compute version
+        id: meta
+        run: |
+          BUILD_NUMBER=$(git rev-list --count HEAD)
+          VERSION="1.0.${BUILD_NUMBER}"
+          echo "build_number=$BUILD_NUMBER" >> "$GITHUB_OUTPUT"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "Building KuriMusic APK v$VERSION"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Ensure Android SDK API 37 is available
+        run: |
+          if [ -n "${ANDROID_HOME:-}" ] && [ -x "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" ]; then
+            yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null 2>&1 || true
+            "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37" || true
+          fi
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Install npm dependencies
+        run: npm ci
+
+      - name: Build web app
+        run: npm run build
+
+      - name: Sync Capacitor Android
+        run: npx cap sync android
+
+      - name: Build APK (debug)
+        working-directory: android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon
+
+      - name: Prepare APK file
+        run: |
+          APK_SRC="android/app/build/outputs/apk/debug/app-debug.apk"
+          test -f "$APK_SRC"
+          cp "$APK_SRC" KuriMusic.apk
+          ls -lh KuriMusic.apk
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: KuriMusic-APK-${{ steps.meta.outputs.version }}
+          path: KuriMusic.apk
+          if-no-files-found: error
+
+      - name: Publish APK to GitHub Release (latest)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VERSION="${{ steps.meta.outputs.version }}"
+          NOTES="Tải trực tiếp file **KuriMusic.apk** bên dưới để cài trên điện thoại Android (đã tích hợp sẵn 6 bài hát HD >= 720p & phụ đề khói tàu nảy theo nhịp). Commit: ${GITHUB_SHA::7}."
+          if gh release view latest >/dev/null 2>&1; then
+            gh release upload latest KuriMusic.apk --clobber
+            gh release edit latest \
+              --title "KuriMusic v${VERSION} (Latest APK)" \
+              --notes "$NOTES"
+          else
+            gh release create latest KuriMusic.apk \
+              --title "KuriMusic v${VERSION} (Latest APK)" \
+              --notes "$NOTES" \
+              --latest
+          fi

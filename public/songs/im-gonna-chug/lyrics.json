@@ -1,0 +1,972 @@
+{
+  "id": "im-gonna-chug",
+  "title": "I'm Gonna Chug",
+  "subtitle": "Thomas & Diesel • All Engines Go",
+  "videoUrl": "songs/im-gonna-chug/video.mp4",
+  "posterUrl": "songs/im-gonna-chug/poster.jpg",
+  "duration": 147.38,
+  "defaultCursor": "steam",
+  "lines": [
+    {
+      "id": "line-1",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 7.6,
+      "end": 11.678,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 7.6,
+          "end": 8.45
+        },
+        {
+          "text": "gonna",
+          "start": 8.52,
+          "end": 8.708
+        },
+        {
+          "text": "chug,",
+          "start": 8.72,
+          "end": 9.57
+        },
+        {
+          "text": "I'm",
+          "start": 9.94,
+          "end": 10.448
+        },
+        {
+          "text": "gonna",
+          "start": 10.48,
+          "end": 10.687
+        },
+        {
+          "text": "choo",
+          "start": 10.7,
+          "end": 11.678
+        }
+      ]
+    },
+    {
+      "id": "line-2",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 11.74,
+      "end": 14.646,
+      "words": [
+        {
+          "text": "I've",
+          "start": 11.74,
+          "end": 12.454
+        },
+        {
+          "text": "got",
+          "start": 12.5,
+          "end": 12.688
+        },
+        {
+          "text": "a",
+          "start": 12.7,
+          "end": 12.869
+        },
+        {
+          "text": "delivery",
+          "start": 12.88,
+          "end": 13.425
+        },
+        {
+          "text": "to",
+          "start": 13.46,
+          "end": 13.78
+        },
+        {
+          "text": "do",
+          "start": 13.8,
+          "end": 14.646
+        }
+      ]
+    },
+    {
+      "id": "line-3",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 14.7,
+      "end": 19.006,
+      "words": [
+        {
+          "text": "Up",
+          "start": 14.7,
+          "end": 15.283
+        },
+        {
+          "text": "hills,",
+          "start": 15.32,
+          "end": 16.053
+        },
+        {
+          "text": "down",
+          "start": 16.1,
+          "end": 16.269
+        },
+        {
+          "text": "hills,",
+          "start": 16.28,
+          "end": 16.976
+        },
+        {
+          "text": "around",
+          "start": 17.02,
+          "end": 17.321
+        },
+        {
+          "text": "each",
+          "start": 17.34,
+          "end": 17.81
+        },
+        {
+          "text": "bend",
+          "start": 17.84,
+          "end": 19.006
+        }
+      ]
+    },
+    {
+      "id": "line-4",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 19.08,
+      "end": 22.99,
+      "words": [
+        {
+          "text": "Taking",
+          "start": 19.08,
+          "end": 19.381
+        },
+        {
+          "text": "this",
+          "start": 19.4,
+          "end": 20.039
+        },
+        {
+          "text": "cargo",
+          "start": 20.08,
+          "end": 20.719
+        },
+        {
+          "text": "to",
+          "start": 20.76,
+          "end": 21.362
+        },
+        {
+          "text": "the",
+          "start": 21.4,
+          "end": 21.72
+        },
+        {
+          "text": "end!",
+          "start": 21.74,
+          "end": 22.99
+        }
+      ]
+    },
+    {
+      "id": "line-5",
+      "speaker": "Diesel",
+      "speakerColor": "#94a3b8",
+      "start": 25.96,
+      "end": 29.99,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 25.96,
+          "end": 26.524
+        },
+        {
+          "text": "gonna",
+          "start": 26.56,
+          "end": 26.729
+        },
+        {
+          "text": "chug,",
+          "start": 26.74,
+          "end": 27.59
+        },
+        {
+          "text": "I'm",
+          "start": 28.08,
+          "end": 28.531
+        },
+        {
+          "text": "gonna",
+          "start": 28.56,
+          "end": 28.729
+        },
+        {
+          "text": "choo",
+          "start": 28.74,
+          "end": 29.99
+        }
+      ]
+    },
+    {
+      "id": "line-6",
+      "speaker": "Diesel",
+      "speakerColor": "#94a3b8",
+      "start": 30.44,
+      "end": 32.608,
+      "words": [
+        {
+          "text": "There's",
+          "start": 30.44,
+          "end": 31.004
+        },
+        {
+          "text": "got",
+          "start": 31.04,
+          "end": 31.18
+        },
+        {
+          "text": "to",
+          "start": 31.18,
+          "end": 31.424
+        },
+        {
+          "text": "be",
+          "start": 31.44,
+          "end": 31.703
+        },
+        {
+          "text": "a",
+          "start": 31.72,
+          "end": 31.927
+        },
+        {
+          "text": "way",
+          "start": 31.94,
+          "end": 32.203
+        },
+        {
+          "text": "for",
+          "start": 32.22,
+          "end": 32.408
+        },
+        {
+          "text": "me",
+          "start": 32.42,
+          "end": 32.608
+        }
+      ]
+    },
+    {
+      "id": "line-7",
+      "speaker": "Diesel",
+      "speakerColor": "#94a3b8",
+      "start": 32.62,
+      "end": 35.19,
+      "words": [
+        {
+          "text": "to",
+          "start": 32.62,
+          "end": 32.902
+        },
+        {
+          "text": "get",
+          "start": 32.92,
+          "end": 33.202
+        },
+        {
+          "text": "in",
+          "start": 33.22,
+          "end": 33.483
+        },
+        {
+          "text": "front",
+          "start": 33.5,
+          "end": 33.688
+        },
+        {
+          "text": "of",
+          "start": 33.7,
+          "end": 33.926
+        },
+        {
+          "text": "you!",
+          "start": 33.94,
+          "end": 35.19
+        }
+      ]
+    },
+    {
+      "id": "line-8",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 41.9,
+      "end": 45.89,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 41.9,
+          "end": 42.464
+        },
+        {
+          "text": "gonna",
+          "start": 42.5,
+          "end": 42.726
+        },
+        {
+          "text": "chug,",
+          "start": 42.74,
+          "end": 43.59
+        },
+        {
+          "text": "I'm",
+          "start": 44.24,
+          "end": 44.447
+        },
+        {
+          "text": "gonna",
+          "start": 44.46,
+          "end": 44.629
+        },
+        {
+          "text": "choo",
+          "start": 44.64,
+          "end": 45.89
+        }
+      ]
+    },
+    {
+      "id": "line-9",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 46.44,
+      "end": 48.95,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 46.44,
+          "end": 47.004
+        },
+        {
+          "text": "almost",
+          "start": 47.04,
+          "end": 47.247
+        },
+        {
+          "text": "up",
+          "start": 47.26,
+          "end": 47.467
+        },
+        {
+          "text": "to",
+          "start": 47.48,
+          "end": 47.687
+        },
+        {
+          "text": "you",
+          "start": 47.7,
+          "end": 48.95
+        }
+      ]
+    },
+    {
+      "id": "line-10",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 49.14,
+      "end": 52.463,
+      "words": [
+        {
+          "text": "Up",
+          "start": 49.14,
+          "end": 49.28
+        },
+        {
+          "text": "hills,",
+          "start": 49.28,
+          "end": 50.032
+        },
+        {
+          "text": "down",
+          "start": 50.08,
+          "end": 50.268
+        },
+        {
+          "text": "hills,",
+          "start": 50.28,
+          "end": 50.976
+        },
+        {
+          "text": "around",
+          "start": 51.02,
+          "end": 51.264
+        },
+        {
+          "text": "each",
+          "start": 51.28,
+          "end": 51.844
+        },
+        {
+          "text": "bend",
+          "start": 51.88,
+          "end": 52.463
+        }
+      ]
+    },
+    {
+      "id": "line-11",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 52.5,
+      "end": 56.95,
+      "words": [
+        {
+          "text": "Taking",
+          "start": 52.5,
+          "end": 53.35
+        },
+        {
+          "text": "this",
+          "start": 53.62,
+          "end": 54.165
+        },
+        {
+          "text": "cargo",
+          "start": 54.2,
+          "end": 54.745
+        },
+        {
+          "text": "to",
+          "start": 54.78,
+          "end": 55.363
+        },
+        {
+          "text": "the",
+          "start": 55.4,
+          "end": 55.682
+        },
+        {
+          "text": "end!",
+          "start": 55.7,
+          "end": 56.95
+        }
+      ]
+    },
+    {
+      "id": "line-12",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 71.62,
+      "end": 75.95,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 71.62,
+          "end": 72.447
+        },
+        {
+          "text": "gonna",
+          "start": 72.5,
+          "end": 72.707
+        },
+        {
+          "text": "chug,",
+          "start": 72.72,
+          "end": 73.57
+        },
+        {
+          "text": "I'm",
+          "start": 74.2,
+          "end": 74.444
+        },
+        {
+          "text": "gonna",
+          "start": 74.46,
+          "end": 74.686
+        },
+        {
+          "text": "choo",
+          "start": 74.7,
+          "end": 75.95
+        }
+      ]
+    },
+    {
+      "id": "line-13",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 76.22,
+      "end": 78.36,
+      "words": [
+        {
+          "text": "I've",
+          "start": 76.22,
+          "end": 76.483
+        },
+        {
+          "text": "got",
+          "start": 76.5,
+          "end": 76.65
+        },
+        {
+          "text": "a",
+          "start": 76.66,
+          "end": 76.848
+        },
+        {
+          "text": "delivery",
+          "start": 76.86,
+          "end": 77.405
+        },
+        {
+          "text": "to",
+          "start": 77.44,
+          "end": 77.778
+        },
+        {
+          "text": "do",
+          "start": 77.8,
+          "end": 78.36
+        }
+      ]
+    },
+    {
+      "id": "line-14",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 78.396,
+      "end": 82.268,
+      "words": [
+        {
+          "text": "Up",
+          "start": 78.396,
+          "end": 78.956
+        },
+        {
+          "text": "hills,",
+          "start": 78.992,
+          "end": 79.552
+        },
+        {
+          "text": "down",
+          "start": 79.588,
+          "end": 80.148
+        },
+        {
+          "text": "hills,",
+          "start": 80.184,
+          "end": 80.744
+        },
+        {
+          "text": "around",
+          "start": 80.78,
+          "end": 81.306
+        },
+        {
+          "text": "each",
+          "start": 81.34,
+          "end": 81.735
+        },
+        {
+          "text": "bend",
+          "start": 81.76,
+          "end": 82.268
+        }
+      ]
+    },
+    {
+      "id": "line-15",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 82.3,
+      "end": 86.99,
+      "words": [
+        {
+          "text": "Taking",
+          "start": 82.3,
+          "end": 83.15
+        },
+        {
+          "text": "this",
+          "start": 83.34,
+          "end": 83.989
+        },
+        {
+          "text": "cargo",
+          "start": 84.03,
+          "end": 84.679
+        },
+        {
+          "text": "to",
+          "start": 84.72,
+          "end": 85.284
+        },
+        {
+          "text": "the",
+          "start": 85.32,
+          "end": 85.715
+        },
+        {
+          "text": "end!",
+          "start": 85.74,
+          "end": 86.99
+        }
+      ]
+    },
+    {
+      "id": "line-16",
+      "speaker": "Diesel",
+      "speakerColor": "#94a3b8",
+      "start": 89.76,
+      "end": 93.89,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 89.76,
+          "end": 90.399
+        },
+        {
+          "text": "gonna",
+          "start": 90.44,
+          "end": 90.778
+        },
+        {
+          "text": "chug,",
+          "start": 90.8,
+          "end": 91.138
+        },
+        {
+          "text": "I'm",
+          "start": 91.16,
+          "end": 92.01
+        },
+        {
+          "text": "gonna",
+          "start": 92.44,
+          "end": 92.628
+        },
+        {
+          "text": "choo",
+          "start": 92.64,
+          "end": 93.89
+        }
+      ]
+    },
+    {
+      "id": "line-17",
+      "speaker": "Diesel",
+      "speakerColor": "#94a3b8",
+      "start": 94.24,
+      "end": 96.526,
+      "words": [
+        {
+          "text": "There's",
+          "start": 94.24,
+          "end": 94.879
+        },
+        {
+          "text": "got",
+          "start": 94.92,
+          "end": 95.06
+        },
+        {
+          "text": "to",
+          "start": 95.06,
+          "end": 95.304
+        },
+        {
+          "text": "be",
+          "start": 95.32,
+          "end": 95.583
+        },
+        {
+          "text": "a",
+          "start": 95.6,
+          "end": 95.807
+        },
+        {
+          "text": "way",
+          "start": 95.82,
+          "end": 96.102
+        },
+        {
+          "text": "for",
+          "start": 96.12,
+          "end": 96.289
+        },
+        {
+          "text": "me",
+          "start": 96.3,
+          "end": 96.526
+        }
+      ]
+    },
+    {
+      "id": "line-18",
+      "speaker": "Diesel",
+      "speakerColor": "#94a3b8",
+      "start": 96.54,
+      "end": 99.07,
+      "words": [
+        {
+          "text": "to",
+          "start": 96.54,
+          "end": 96.766
+        },
+        {
+          "text": "get",
+          "start": 96.78,
+          "end": 97.1
+        },
+        {
+          "text": "in",
+          "start": 97.12,
+          "end": 97.364
+        },
+        {
+          "text": "front",
+          "start": 97.38,
+          "end": 97.587
+        },
+        {
+          "text": "of",
+          "start": 97.6,
+          "end": 97.807
+        },
+        {
+          "text": "you!",
+          "start": 97.82,
+          "end": 99.07
+        }
+      ]
+    },
+    {
+      "id": "line-19",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 111.04,
+      "end": 116.181,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 111.04,
+          "end": 111.89
+        },
+        {
+          "text": "gonna",
+          "start": 112.0,
+          "end": 112.338
+        },
+        {
+          "text": "chug,",
+          "start": 112.36,
+          "end": 113.21
+        },
+        {
+          "text": "I'm",
+          "start": 114.18,
+          "end": 114.706
+        },
+        {
+          "text": "gonna",
+          "start": 114.74,
+          "end": 114.928
+        },
+        {
+          "text": "choo",
+          "start": 114.94,
+          "end": 116.181
+        }
+      ]
+    },
+    {
+      "id": "line-20",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 116.26,
+      "end": 119.89,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 116.26,
+          "end": 116.843
+        },
+        {
+          "text": "gonna",
+          "start": 116.88,
+          "end": 117.087
+        },
+        {
+          "text": "catch",
+          "start": 117.1,
+          "end": 117.532
+        },
+        {
+          "text": "up",
+          "start": 117.56,
+          "end": 118.162
+        },
+        {
+          "text": "to",
+          "start": 118.2,
+          "end": 118.614
+        },
+        {
+          "text": "you!",
+          "start": 118.64,
+          "end": 119.89
+        }
+      ]
+    },
+    {
+      "id": "line-21",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 128.56,
+      "end": 132.182,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 128.56,
+          "end": 129.41
+        },
+        {
+          "text": "gonna",
+          "start": 129.52,
+          "end": 129.764
+        },
+        {
+          "text": "chug,",
+          "start": 129.78,
+          "end": 130.63
+        },
+        {
+          "text": "I'm",
+          "start": 131.2,
+          "end": 131.388
+        },
+        {
+          "text": "gonna",
+          "start": 131.4,
+          "end": 131.779
+        },
+        {
+          "text": "choo",
+          "start": 131.803,
+          "end": 132.182
+        }
+      ]
+    },
+    {
+      "id": "line-22",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 132.207,
+      "end": 134.54,
+      "words": [
+        {
+          "text": "I've",
+          "start": 132.207,
+          "end": 132.586
+        },
+        {
+          "text": "got",
+          "start": 132.61,
+          "end": 132.989
+        },
+        {
+          "text": "a",
+          "start": 133.013,
+          "end": 133.392
+        },
+        {
+          "text": "promise",
+          "start": 133.417,
+          "end": 133.796
+        },
+        {
+          "text": "coming",
+          "start": 133.82,
+          "end": 134.196
+        },
+        {
+          "text": "through!",
+          "start": 134.22,
+          "end": 134.54
+        }
+      ]
+    },
+    {
+      "id": "line-23",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 134.56,
+      "end": 137.904,
+      "words": [
+        {
+          "text": "We're",
+          "start": 134.56,
+          "end": 134.767
+        },
+        {
+          "text": "gonna",
+          "start": 134.78,
+          "end": 134.968
+        },
+        {
+          "text": "chug,",
+          "start": 134.98,
+          "end": 135.83
+        },
+        {
+          "text": "we're",
+          "start": 136.42,
+          "end": 136.56
+        },
+        {
+          "text": "gonna",
+          "start": 136.56,
+          "end": 136.71
+        },
+        {
+          "text": "choo",
+          "start": 136.72,
+          "end": 137.904
+        }
+      ]
+    },
+    {
+      "id": "line-24",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 137.98,
+      "end": 140.14,
+      "words": [
+        {
+          "text": "We're",
+          "start": 137.98,
+          "end": 138.13
+        },
+        {
+          "text": "gonna",
+          "start": 138.14,
+          "end": 138.384
+        },
+        {
+          "text": "help",
+          "start": 138.4,
+          "end": 138.795
+        },
+        {
+          "text": "push",
+          "start": 138.82,
+          "end": 139.177
+        },
+        {
+          "text": "you!",
+          "start": 139.2,
+          "end": 140.14
+        }
+      ]
+    }
+  ]
+}

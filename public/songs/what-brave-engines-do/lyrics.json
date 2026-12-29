@@ -1,0 +1,654 @@
+{
+  "id": "what-brave-engines-do",
+  "title": "What Brave Engines Do",
+  "subtitle": "Thomas & Yong Bao • All Engines Go",
+  "videoUrl": "songs/what-brave-engines-do/video.mp4",
+  "posterUrl": "songs/what-brave-engines-do/poster.jpg",
+  "duration": 114.27,
+  "defaultCursor": "steam",
+  "lines": [
+    {
+      "id": "line-1",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 13.1,
+      "end": 16.06,
+      "words": [
+        {
+          "text": "Racing",
+          "start": 13.1,
+          "end": 13.457
+        },
+        {
+          "text": "backwards",
+          "start": 13.48,
+          "end": 13.894
+        },
+        {
+          "text": "down",
+          "start": 13.92,
+          "end": 14.634
+        },
+        {
+          "text": "the",
+          "start": 14.68,
+          "end": 14.943
+        },
+        {
+          "text": "track",
+          "start": 14.96,
+          "end": 16.06
+        }
+      ]
+    },
+    {
+      "id": "line-2",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 16.13,
+      "end": 18.94,
+      "words": [
+        {
+          "text": "Loop-de-loops,",
+          "start": 16.13,
+          "end": 16.98
+        },
+        {
+          "text": "no",
+          "start": 17.3,
+          "end": 17.44
+        },
+        {
+          "text": "looking",
+          "start": 17.44,
+          "end": 17.966
+        },
+        {
+          "text": "back",
+          "start": 18.0,
+          "end": 18.94
+        }
+      ]
+    },
+    {
+      "id": "line-3",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 19.0,
+      "end": 21.68,
+      "words": [
+        {
+          "text": "Show",
+          "start": 19.0,
+          "end": 19.545
+        },
+        {
+          "text": "no",
+          "start": 19.58,
+          "end": 19.9
+        },
+        {
+          "text": "fear,",
+          "start": 19.92,
+          "end": 20.183
+        },
+        {
+          "text": "and",
+          "start": 20.2,
+          "end": 20.632
+        },
+        {
+          "text": "push",
+          "start": 20.66,
+          "end": 20.998
+        },
+        {
+          "text": "on",
+          "start": 21.02,
+          "end": 21.34
+        },
+        {
+          "text": "through",
+          "start": 21.36,
+          "end": 21.68
+        }
+      ]
+    },
+    {
+      "id": "line-4",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 21.7,
+      "end": 25.95,
+      "words": [
+        {
+          "text": "That",
+          "start": 21.7,
+          "end": 22.55
+        },
+        {
+          "text": "is",
+          "start": 22.62,
+          "end": 22.996
+        },
+        {
+          "text": "what",
+          "start": 23.02,
+          "end": 23.321
+        },
+        {
+          "text": "brave",
+          "start": 23.34,
+          "end": 23.772
+        },
+        {
+          "text": "engines",
+          "start": 23.8,
+          "end": 24.646
+        },
+        {
+          "text": "do!",
+          "start": 24.7,
+          "end": 25.95
+        }
+      ]
+    },
+    {
+      "id": "line-5",
+      "speaker": "Yong Bao",
+      "speakerColor": "#f87171",
+      "start": 28.42,
+      "end": 31.525,
+      "words": [
+        {
+          "text": "Being",
+          "start": 28.42,
+          "end": 29.134
+        },
+        {
+          "text": "brave",
+          "start": 29.18,
+          "end": 29.612
+        },
+        {
+          "text": "isn't",
+          "start": 29.64,
+          "end": 30.317
+        },
+        {
+          "text": "being",
+          "start": 30.36,
+          "end": 30.642
+        },
+        {
+          "text": "fast",
+          "start": 30.66,
+          "end": 31.525
+        }
+      ]
+    },
+    {
+      "id": "line-6",
+      "speaker": "Yong Bao",
+      "speakerColor": "#f87171",
+      "start": 31.58,
+      "end": 34.59,
+      "words": [
+        {
+          "text": "Or",
+          "start": 31.58,
+          "end": 31.787
+        },
+        {
+          "text": "the",
+          "start": 31.8,
+          "end": 31.95
+        },
+        {
+          "text": "big",
+          "start": 31.96,
+          "end": 32.261
+        },
+        {
+          "text": "jumps",
+          "start": 32.28,
+          "end": 32.543
+        },
+        {
+          "text": "that",
+          "start": 32.56,
+          "end": 32.992
+        },
+        {
+          "text": "you",
+          "start": 33.02,
+          "end": 33.321
+        },
+        {
+          "text": "made",
+          "start": 33.34,
+          "end": 34.59
+        }
+      ]
+    },
+    {
+      "id": "line-7",
+      "speaker": "Yong Bao",
+      "speakerColor": "#f87171",
+      "start": 34.8,
+      "end": 37.993,
+      "words": [
+        {
+          "text": "It's",
+          "start": 34.8,
+          "end": 35.232
+        },
+        {
+          "text": "all",
+          "start": 35.26,
+          "end": 35.561
+        },
+        {
+          "text": "about",
+          "start": 35.58,
+          "end": 35.994
+        },
+        {
+          "text": "the",
+          "start": 36.02,
+          "end": 36.584
+        },
+        {
+          "text": "good",
+          "start": 36.62,
+          "end": 36.996
+        },
+        {
+          "text": "you",
+          "start": 37.02,
+          "end": 37.246
+        },
+        {
+          "text": "do",
+          "start": 37.26,
+          "end": 37.993
+        }
+      ]
+    },
+    {
+      "id": "line-8",
+      "speaker": "Yong Bao",
+      "speakerColor": "#f87171",
+      "start": 38.04,
+      "end": 40.97,
+      "words": [
+        {
+          "text": "And",
+          "start": 38.04,
+          "end": 38.36
+        },
+        {
+          "text": "how",
+          "start": 38.38,
+          "end": 38.643
+        },
+        {
+          "text": "much",
+          "start": 38.66,
+          "end": 39.017
+        },
+        {
+          "text": "heart",
+          "start": 39.04,
+          "end": 39.341
+        },
+        {
+          "text": "you",
+          "start": 39.36,
+          "end": 39.698
+        },
+        {
+          "text": "gave",
+          "start": 39.72,
+          "end": 40.97
+        }
+      ]
+    },
+    {
+      "id": "line-9",
+      "speaker": "Yong Bao",
+      "speakerColor": "#f87171",
+      "start": 41.52,
+      "end": 44.609,
+      "words": [
+        {
+          "text": "And",
+          "start": 41.52,
+          "end": 41.66
+        },
+        {
+          "text": "fearless",
+          "start": 41.66,
+          "end": 41.886
+        },
+        {
+          "text": "doesn't",
+          "start": 41.9,
+          "end": 42.75
+        },
+        {
+          "text": "mean",
+          "start": 43.08,
+          "end": 43.569
+        },
+        {
+          "text": "a",
+          "start": 43.6,
+          "end": 44.089
+        },
+        {
+          "text": "thing",
+          "start": 44.12,
+          "end": 44.609
+        }
+      ]
+    },
+    {
+      "id": "line-10",
+      "speaker": "Yong Bao",
+      "speakerColor": "#f87171",
+      "start": 44.64,
+      "end": 48.17,
+      "words": [
+        {
+          "text": "You",
+          "start": 44.64,
+          "end": 44.78
+        },
+        {
+          "text": "gotta",
+          "start": 44.78,
+          "end": 45.006
+        },
+        {
+          "text": "be",
+          "start": 45.02,
+          "end": 45.358
+        },
+        {
+          "text": "scared,",
+          "start": 45.38,
+          "end": 45.756
+        },
+        {
+          "text": "to",
+          "start": 45.78,
+          "end": 46.513
+        },
+        {
+          "text": "be",
+          "start": 46.56,
+          "end": 46.898
+        },
+        {
+          "text": "brave!",
+          "start": 46.92,
+          "end": 48.17
+        }
+      ]
+    },
+    {
+      "id": "line-11",
+      "speaker": "Thomas & Yong Bao",
+      "speakerColor": "#60a5fa",
+      "start": 48.3,
+      "end": 51.246,
+      "words": [
+        {
+          "text": "Helping",
+          "start": 48.3,
+          "end": 48.808
+        },
+        {
+          "text": "others",
+          "start": 48.84,
+          "end": 49.103
+        },
+        {
+          "text": "and",
+          "start": 49.12,
+          "end": 49.44
+        },
+        {
+          "text": "acting",
+          "start": 49.46,
+          "end": 50.043
+        },
+        {
+          "text": "true",
+          "start": 50.08,
+          "end": 51.246
+        }
+      ]
+    },
+    {
+      "id": "line-12",
+      "speaker": "Thomas & Yong Bao",
+      "speakerColor": "#60a5fa",
+      "start": 51.32,
+      "end": 54.31,
+      "words": [
+        {
+          "text": "That",
+          "start": 51.32,
+          "end": 51.696
+        },
+        {
+          "text": "is",
+          "start": 51.72,
+          "end": 51.964
+        },
+        {
+          "text": "what",
+          "start": 51.98,
+          "end": 52.262
+        },
+        {
+          "text": "brave",
+          "start": 52.28,
+          "end": 52.618
+        },
+        {
+          "text": "engines",
+          "start": 52.64,
+          "end": 53.035
+        },
+        {
+          "text": "do!",
+          "start": 53.06,
+          "end": 54.31
+        }
+      ]
+    },
+    {
+      "id": "line-13",
+      "speaker": "Thomas & Yong Bao",
+      "speakerColor": "#60a5fa",
+      "start": 74.1,
+      "end": 76.556,
+      "words": [
+        {
+          "text": "Being",
+          "start": 74.1,
+          "end": 74.626
+        },
+        {
+          "text": "scared,",
+          "start": 74.66,
+          "end": 75.112
+        },
+        {
+          "text": "but",
+          "start": 75.141,
+          "end": 75.593
+        },
+        {
+          "text": "pushing",
+          "start": 75.622,
+          "end": 76.074
+        },
+        {
+          "text": "through",
+          "start": 76.103,
+          "end": 76.556
+        }
+      ]
+    },
+    {
+      "id": "line-14",
+      "speaker": "Thomas & Yong Bao",
+      "speakerColor": "#60a5fa",
+      "start": 76.584,
+      "end": 78.961,
+      "words": [
+        {
+          "text": "Helping",
+          "start": 76.584,
+          "end": 77.037
+        },
+        {
+          "text": "others",
+          "start": 77.066,
+          "end": 77.518
+        },
+        {
+          "text": "and",
+          "start": 77.547,
+          "end": 77.999
+        },
+        {
+          "text": "acting",
+          "start": 78.028,
+          "end": 78.48
+        },
+        {
+          "text": "true",
+          "start": 78.509,
+          "end": 78.961
+        }
+      ]
+    },
+    {
+      "id": "line-15",
+      "speaker": "Thomas & Yong Bao",
+      "speakerColor": "#60a5fa",
+      "start": 78.99,
+      "end": 81.848,
+      "words": [
+        {
+          "text": "That",
+          "start": 78.99,
+          "end": 79.442
+        },
+        {
+          "text": "is",
+          "start": 79.471,
+          "end": 79.923
+        },
+        {
+          "text": "what",
+          "start": 79.952,
+          "end": 80.404
+        },
+        {
+          "text": "brave",
+          "start": 80.433,
+          "end": 80.886
+        },
+        {
+          "text": "engines",
+          "start": 80.914,
+          "end": 81.367
+        },
+        {
+          "text": "do!",
+          "start": 81.396,
+          "end": 81.848
+        }
+      ]
+    },
+    {
+      "id": "line-16",
+      "speaker": "Thomas & Yong Bao",
+      "speakerColor": "#60a5fa",
+      "start": 81.877,
+      "end": 83.74,
+      "words": [
+        {
+          "text": "Being",
+          "start": 81.877,
+          "end": 82.329
+        },
+        {
+          "text": "scared,",
+          "start": 82.358,
+          "end": 82.81
+        },
+        {
+          "text": "but",
+          "start": 82.839,
+          "end": 83.291
+        },
+        {
+          "text": "pushing",
+          "start": 83.32,
+          "end": 83.583
+        },
+        {
+          "text": "through",
+          "start": 83.6,
+          "end": 83.74
+        }
+      ]
+    },
+    {
+      "id": "line-17",
+      "speaker": "Thomas & Yong Bao",
+      "speakerColor": "#60a5fa",
+      "start": 83.74,
+      "end": 87.56,
+      "words": [
+        {
+          "text": "That",
+          "start": 83.74,
+          "end": 84.59
+        },
+        {
+          "text": "is",
+          "start": 85.26,
+          "end": 85.523
+        },
+        {
+          "text": "what",
+          "start": 85.54,
+          "end": 85.803
+        },
+        {
+          "text": "brave",
+          "start": 85.82,
+          "end": 86.215
+        },
+        {
+          "text": "engines",
+          "start": 86.24,
+          "end": 86.597
+        },
+        {
+          "text": "do!",
+          "start": 86.62,
+          "end": 87.56
+        }
+      ]
+    }
+  ]
+}

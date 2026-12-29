@@ -1,0 +1,1293 @@
+{
+  "id": "good-as-new",
+  "title": "Good as New",
+  "subtitle": "Thomas & Friends: All Engines Go",
+  "videoUrl": "songs/good-as-new/video.mp4",
+  "posterUrl": "songs/good-as-new/poster.jpg",
+  "duration": 114.61,
+  "defaultCursor": "steam",
+  "lines": [
+    {
+      "id": "line-1",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 7.3,
+      "end": 8.7,
+      "words": [
+        {
+          "text": "Aw",
+          "start": 7.3,
+          "end": 7.78
+        },
+        {
+          "text": "yeah!",
+          "start": 7.8,
+          "end": 8.7
+        }
+      ]
+    },
+    {
+      "id": "line-2",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 8.8,
+      "end": 10.872,
+      "words": [
+        {
+          "text": "Let's",
+          "start": 8.8,
+          "end": 9.069
+        },
+        {
+          "text": "put",
+          "start": 9.08,
+          "end": 9.31
+        },
+        {
+          "text": "this",
+          "start": 9.32,
+          "end": 9.549
+        },
+        {
+          "text": "thingy",
+          "start": 9.559,
+          "end": 10.059
+        },
+        {
+          "text": "here,",
+          "start": 10.08,
+          "end": 10.872
+        }
+      ]
+    },
+    {
+      "id": "line-3",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 10.96,
+      "end": 13.152,
+      "words": [
+        {
+          "text": "and",
+          "start": 10.96,
+          "end": 11.152
+        },
+        {
+          "text": "try",
+          "start": 11.16,
+          "end": 11.505
+        },
+        {
+          "text": "that",
+          "start": 11.519,
+          "end": 11.673
+        },
+        {
+          "text": "jobber",
+          "start": 11.679,
+          "end": 12.333
+        },
+        {
+          "text": "there.",
+          "start": 12.36,
+          "end": 13.152
+        }
+      ]
+    },
+    {
+      "id": "line-4",
+      "speaker": "Sandy",
+      "speakerColor": "#facc15",
+      "start": 13.24,
+      "end": 15.459,
+      "words": [
+        {
+          "text": "Don't",
+          "start": 13.24,
+          "end": 13.508
+        },
+        {
+          "text": "worry",
+          "start": 13.519,
+          "end": 14.058
+        },
+        {
+          "text": "if",
+          "start": 14.08,
+          "end": 14.272
+        },
+        {
+          "text": "it",
+          "start": 14.28,
+          "end": 14.548
+        },
+        {
+          "text": "breaks—",
+          "start": 14.559,
+          "end": 15.459
+        }
+      ]
+    },
+    {
+      "id": "line-5",
+      "speaker": "Carly & Sandy",
+      "speakerColor": "#fb923c",
+      "start": 15.559,
+      "end": 17.48,
+      "words": [
+        {
+          "text": "I",
+          "start": 15.559,
+          "end": 15.713
+        },
+        {
+          "text": "think",
+          "start": 15.719,
+          "end": 15.989
+        },
+        {
+          "text": "we've",
+          "start": 16.0,
+          "end": 16.307
+        },
+        {
+          "text": "got",
+          "start": 16.32,
+          "end": 16.46
+        },
+        {
+          "text": "a",
+          "start": 16.46,
+          "end": 16.748
+        },
+        {
+          "text": "spare!",
+          "start": 16.76,
+          "end": 17.48
+        }
+      ]
+    },
+    {
+      "id": "line-6",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 17.56,
+      "end": 19.25,
+      "words": [
+        {
+          "text": "If",
+          "start": 17.56,
+          "end": 17.752
+        },
+        {
+          "text": "you",
+          "start": 17.76,
+          "end": 18.71
+        },
+        {
+          "text": "care:",
+          "start": 18.8,
+          "end": 19.25
+        }
+      ]
+    },
+    {
+      "id": "line-7",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 19.3,
+      "end": 22.099,
+      "words": [
+        {
+          "text": "Rethink",
+          "start": 19.3,
+          "end": 19.78
+        },
+        {
+          "text": "and",
+          "start": 19.8,
+          "end": 20.75
+        },
+        {
+          "text": "repair!",
+          "start": 21.199,
+          "end": 22.099
+        }
+      ]
+    },
+    {
+      "id": "line-8",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 22.199,
+      "end": 24.355,
+      "words": [
+        {
+          "text": "We'll",
+          "start": 22.199,
+          "end": 22.506
+        },
+        {
+          "text": "soon",
+          "start": 22.519,
+          "end": 23.172
+        },
+        {
+          "text": "get",
+          "start": 23.199,
+          "end": 23.391
+        },
+        {
+          "text": "it",
+          "start": 23.399,
+          "end": 23.591
+        },
+        {
+          "text": "there!",
+          "start": 23.599,
+          "end": 24.355
+        }
+      ]
+    },
+    {
+      "id": "line-9",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 24.439,
+      "end": 26.564,
+      "words": [
+        {
+          "text": "We're",
+          "start": 24.439,
+          "end": 24.862
+        },
+        {
+          "text": "almost",
+          "start": 24.88,
+          "end": 25.83
+        },
+        {
+          "text": "there!",
+          "start": 25.88,
+          "end": 26.564
+        }
+      ]
+    },
+    {
+      "id": "line-10",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 26.64,
+      "end": 28.868,
+      "words": [
+        {
+          "text": "Just",
+          "start": 26.64,
+          "end": 26.947
+        },
+        {
+          "text": "show",
+          "start": 26.96,
+          "end": 27.573
+        },
+        {
+          "text": "you",
+          "start": 27.599,
+          "end": 28.021
+        },
+        {
+          "text": "care:",
+          "start": 28.039,
+          "end": 28.868
+        }
+      ]
+    },
+    {
+      "id": "line-11",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 28.96,
+      "end": 32.478,
+      "words": [
+        {
+          "text": "Rethink",
+          "start": 28.96,
+          "end": 29.91
+        },
+        {
+          "text": "and",
+          "start": 30.173,
+          "end": 31.123
+        },
+        {
+          "text": "repair!",
+          "start": 31.386,
+          "end": 32.478
+        }
+      ]
+    },
+    {
+      "id": "line-12",
+      "speaker": "Carly & Sandy",
+      "speakerColor": "#fb923c",
+      "start": 32.599,
+      "end": 34.663,
+      "words": [
+        {
+          "text": "Patch",
+          "start": 32.599,
+          "end": 32.984
+        },
+        {
+          "text": "that",
+          "start": 33.0,
+          "end": 33.192
+        },
+        {
+          "text": "up,",
+          "start": 33.2,
+          "end": 33.622
+        },
+        {
+          "text": "spin",
+          "start": 33.64,
+          "end": 33.869
+        },
+        {
+          "text": "and",
+          "start": 33.879,
+          "end": 34.149
+        },
+        {
+          "text": "shine!",
+          "start": 34.16,
+          "end": 34.663
+        }
+      ]
+    },
+    {
+      "id": "line-13",
+      "speaker": "Carly & Sandy",
+      "speakerColor": "#fb923c",
+      "start": 34.719,
+      "end": 36.876,
+      "words": [
+        {
+          "text": "Glue",
+          "start": 34.719,
+          "end": 35.104
+        },
+        {
+          "text": "that",
+          "start": 35.12,
+          "end": 35.35
+        },
+        {
+          "text": "hub,",
+          "start": 35.36,
+          "end": 35.898
+        },
+        {
+          "text": "it",
+          "start": 35.92,
+          "end": 36.073
+        },
+        {
+          "text": "looks",
+          "start": 36.079,
+          "end": 36.464
+        },
+        {
+          "text": "fine!",
+          "start": 36.48,
+          "end": 36.876
+        }
+      ]
+    },
+    {
+      "id": "line-14",
+      "speaker": "Thomas & Percy",
+      "speakerColor": "#4ade80",
+      "start": 36.92,
+      "end": 38.983,
+      "words": [
+        {
+          "text": "He's",
+          "start": 36.92,
+          "end": 37.226
+        },
+        {
+          "text": "almost",
+          "start": 37.239,
+          "end": 37.521
+        },
+        {
+          "text": "good",
+          "start": 37.533,
+          "end": 37.815
+        },
+        {
+          "text": "as",
+          "start": 37.826,
+          "end": 38.108
+        },
+        {
+          "text": "new,",
+          "start": 38.12,
+          "end": 38.983
+        }
+      ]
+    },
+    {
+      "id": "line-15",
+      "speaker": "Thomas & Percy",
+      "speakerColor": "#4ade80",
+      "start": 39.079,
+      "end": 41.044,
+      "words": [
+        {
+          "text": "and",
+          "start": 39.079,
+          "end": 39.386
+        },
+        {
+          "text": "ready",
+          "start": 39.399,
+          "end": 39.822
+        },
+        {
+          "text": "for",
+          "start": 39.84,
+          "end": 40.069
+        },
+        {
+          "text": "the",
+          "start": 40.079,
+          "end": 40.349
+        },
+        {
+          "text": "line!",
+          "start": 40.36,
+          "end": 41.044
+        }
+      ]
+    },
+    {
+      "id": "line-16",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 41.12,
+      "end": 42.801,
+      "words": [
+        {
+          "text": "If",
+          "start": 41.12,
+          "end": 41.312
+        },
+        {
+          "text": "you",
+          "start": 41.32,
+          "end": 42.27
+        },
+        {
+          "text": "care:",
+          "start": 42.36,
+          "end": 42.801
+        }
+      ]
+    },
+    {
+      "id": "line-17",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 42.85,
+      "end": 46.1,
+      "words": [
+        {
+          "text": "Rethink",
+          "start": 42.85,
+          "end": 43.34
+        },
+        {
+          "text": "and",
+          "start": 43.36,
+          "end": 44.31
+        },
+        {
+          "text": "repair!",
+          "start": 44.75,
+          "end": 46.1
+        }
+      ]
+    },
+    {
+      "id": "line-18",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 58.16,
+      "end": 60.271,
+      "words": [
+        {
+          "text": "Let's",
+          "start": 58.16,
+          "end": 58.429
+        },
+        {
+          "text": "put",
+          "start": 58.44,
+          "end": 58.708
+        },
+        {
+          "text": "this",
+          "start": 58.719,
+          "end": 58.95
+        },
+        {
+          "text": "thingy",
+          "start": 58.96,
+          "end": 59.459
+        },
+        {
+          "text": "here,",
+          "start": 59.48,
+          "end": 60.271
+        }
+      ]
+    },
+    {
+      "id": "line-19",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 60.359,
+      "end": 62.592,
+      "words": [
+        {
+          "text": "and",
+          "start": 60.359,
+          "end": 60.551
+        },
+        {
+          "text": "try",
+          "start": 60.559,
+          "end": 60.906
+        },
+        {
+          "text": "that",
+          "start": 60.92,
+          "end": 61.112
+        },
+        {
+          "text": "jobber",
+          "start": 61.12,
+          "end": 61.773
+        },
+        {
+          "text": "there.",
+          "start": 61.8,
+          "end": 62.592
+        }
+      ]
+    },
+    {
+      "id": "line-20",
+      "speaker": "Sandy",
+      "speakerColor": "#facc15",
+      "start": 62.68,
+      "end": 64.94,
+      "words": [
+        {
+          "text": "Don't",
+          "start": 62.68,
+          "end": 62.987
+        },
+        {
+          "text": "worry",
+          "start": 63.0,
+          "end": 63.498
+        },
+        {
+          "text": "if",
+          "start": 63.519,
+          "end": 63.711
+        },
+        {
+          "text": "it",
+          "start": 63.719,
+          "end": 64.027
+        },
+        {
+          "text": "breaks—",
+          "start": 64.04,
+          "end": 64.94
+        }
+      ]
+    },
+    {
+      "id": "line-21",
+      "speaker": "Carly & Sandy",
+      "speakerColor": "#fb923c",
+      "start": 65.04,
+      "end": 66.956,
+      "words": [
+        {
+          "text": "I",
+          "start": 65.04,
+          "end": 65.193
+        },
+        {
+          "text": "think",
+          "start": 65.199,
+          "end": 65.468
+        },
+        {
+          "text": "we've",
+          "start": 65.479,
+          "end": 65.786
+        },
+        {
+          "text": "got",
+          "start": 65.799,
+          "end": 65.939
+        },
+        {
+          "text": "a",
+          "start": 65.939,
+          "end": 66.19
+        },
+        {
+          "text": "spare!",
+          "start": 66.2,
+          "end": 66.956
+        }
+      ]
+    },
+    {
+      "id": "line-22",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 67.04,
+      "end": 68.69,
+      "words": [
+        {
+          "text": "If",
+          "start": 67.04,
+          "end": 67.232
+        },
+        {
+          "text": "you",
+          "start": 67.24,
+          "end": 68.19
+        },
+        {
+          "text": "care:",
+          "start": 68.24,
+          "end": 68.69
+        }
+      ]
+    },
+    {
+      "id": "line-23",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 68.74,
+      "end": 71.54,
+      "words": [
+        {
+          "text": "Rethink",
+          "start": 68.74,
+          "end": 69.22
+        },
+        {
+          "text": "and",
+          "start": 69.24,
+          "end": 70.19
+        },
+        {
+          "text": "repair!",
+          "start": 70.64,
+          "end": 71.54
+        }
+      ]
+    },
+    {
+      "id": "line-24",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 71.64,
+      "end": 73.796,
+      "words": [
+        {
+          "text": "We'll",
+          "start": 71.64,
+          "end": 71.947
+        },
+        {
+          "text": "soon",
+          "start": 71.96,
+          "end": 72.613
+        },
+        {
+          "text": "get",
+          "start": 72.64,
+          "end": 72.832
+        },
+        {
+          "text": "it",
+          "start": 72.84,
+          "end": 73.032
+        },
+        {
+          "text": "there!",
+          "start": 73.04,
+          "end": 73.796
+        }
+      ]
+    },
+    {
+      "id": "line-25",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 73.88,
+      "end": 76.112,
+      "words": [
+        {
+          "text": "We're",
+          "start": 73.88,
+          "end": 74.302
+        },
+        {
+          "text": "almost",
+          "start": 74.32,
+          "end": 75.27
+        },
+        {
+          "text": "there!",
+          "start": 75.32,
+          "end": 76.112
+        }
+      ]
+    },
+    {
+      "id": "line-26",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 76.2,
+      "end": 78.236,
+      "words": [
+        {
+          "text": "Just",
+          "start": 76.2,
+          "end": 76.429
+        },
+        {
+          "text": "show",
+          "start": 76.439,
+          "end": 77.016
+        },
+        {
+          "text": "you",
+          "start": 77.04,
+          "end": 77.461
+        },
+        {
+          "text": "care:",
+          "start": 77.479,
+          "end": 78.236
+        }
+      ]
+    },
+    {
+      "id": "line-27",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 78.32,
+      "end": 81.877,
+      "words": [
+        {
+          "text": "Rethink",
+          "start": 78.32,
+          "end": 79.27
+        },
+        {
+          "text": "and",
+          "start": 79.547,
+          "end": 80.497
+        },
+        {
+          "text": "repair!",
+          "start": 80.773,
+          "end": 81.877
+        }
+      ]
+    },
+    {
+      "id": "line-28",
+      "speaker": "Carly & Sandy",
+      "speakerColor": "#fb923c",
+      "start": 82.0,
+      "end": 84.14,
+      "words": [
+        {
+          "text": "Patch",
+          "start": 82.0,
+          "end": 82.365
+        },
+        {
+          "text": "that",
+          "start": 82.38,
+          "end": 82.668
+        },
+        {
+          "text": "up,",
+          "start": 82.68,
+          "end": 83.063
+        },
+        {
+          "text": "spin",
+          "start": 83.079,
+          "end": 83.349
+        },
+        {
+          "text": "and",
+          "start": 83.36,
+          "end": 83.59
+        },
+        {
+          "text": "shine!",
+          "start": 83.6,
+          "end": 84.14
+        }
+      ]
+    },
+    {
+      "id": "line-29",
+      "speaker": "Carly & Sandy",
+      "speakerColor": "#fb923c",
+      "start": 84.2,
+      "end": 86.356,
+      "words": [
+        {
+          "text": "Glue",
+          "start": 84.2,
+          "end": 84.584
+        },
+        {
+          "text": "that",
+          "start": 84.6,
+          "end": 84.83
+        },
+        {
+          "text": "hub,",
+          "start": 84.84,
+          "end": 85.339
+        },
+        {
+          "text": "it",
+          "start": 85.36,
+          "end": 85.552
+        },
+        {
+          "text": "looks",
+          "start": 85.56,
+          "end": 85.944
+        },
+        {
+          "text": "fine!",
+          "start": 85.96,
+          "end": 86.356
+        }
+      ]
+    },
+    {
+      "id": "line-30",
+      "speaker": "Thomas & Percy",
+      "speakerColor": "#4ade80",
+      "start": 86.4,
+      "end": 88.46,
+      "words": [
+        {
+          "text": "He's",
+          "start": 86.4,
+          "end": 86.707
+        },
+        {
+          "text": "almost",
+          "start": 86.72,
+          "end": 87.103
+        },
+        {
+          "text": "good",
+          "start": 87.119,
+          "end": 87.274
+        },
+        {
+          "text": "as",
+          "start": 87.28,
+          "end": 87.549
+        },
+        {
+          "text": "new,",
+          "start": 87.56,
+          "end": 88.46
+        }
+      ]
+    },
+    {
+      "id": "line-31",
+      "speaker": "Thomas & Percy",
+      "speakerColor": "#4ade80",
+      "start": 88.56,
+      "end": 90.476,
+      "words": [
+        {
+          "text": "and",
+          "start": 88.56,
+          "end": 88.867
+        },
+        {
+          "text": "ready",
+          "start": 88.88,
+          "end": 89.264
+        },
+        {
+          "text": "for",
+          "start": 89.28,
+          "end": 89.51
+        },
+        {
+          "text": "the",
+          "start": 89.52,
+          "end": 89.712
+        },
+        {
+          "text": "line!",
+          "start": 89.72,
+          "end": 90.476
+        }
+      ]
+    },
+    {
+      "id": "line-32",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 90.56,
+      "end": 92.389,
+      "words": [
+        {
+          "text": "If",
+          "start": 90.56,
+          "end": 90.789
+        },
+        {
+          "text": "you",
+          "start": 90.799,
+          "end": 91.749
+        },
+        {
+          "text": "care:",
+          "start": 91.84,
+          "end": 92.389
+        }
+      ]
+    },
+    {
+      "id": "line-33",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 92.45,
+      "end": 95.203,
+      "words": [
+        {
+          "text": "Rethink",
+          "start": 92.45,
+          "end": 93.026
+        },
+        {
+          "text": "and",
+          "start": 93.05,
+          "end": 94.0
+        },
+        {
+          "text": "repair!",
+          "start": 94.15,
+          "end": 95.203
+        }
+      ]
+    },
+    {
+      "id": "line-34",
+      "speaker": "Thomas & Percy",
+      "speakerColor": "#4ade80",
+      "start": 95.32,
+      "end": 96.94,
+      "words": [
+        {
+          "text": "I",
+          "start": 95.32,
+          "end": 95.55
+        },
+        {
+          "text": "think",
+          "start": 95.56,
+          "end": 95.751
+        },
+        {
+          "text": "he's",
+          "start": 95.759,
+          "end": 96.105
+        },
+        {
+          "text": "good",
+          "start": 96.119,
+          "end": 96.312
+        },
+        {
+          "text": "as",
+          "start": 96.32,
+          "end": 96.627
+        },
+        {
+          "text": "new!",
+          "start": 96.64,
+          "end": 96.94
+        }
+      ]
+    },
+    {
+      "id": "line-35",
+      "speaker": "Carly & Sandy",
+      "speakerColor": "#fb923c",
+      "start": 96.973,
+      "end": 97.607,
+      "words": [
+        {
+          "text": "Don't",
+          "start": 96.973,
+          "end": 97.293
+        },
+        {
+          "text": "you?",
+          "start": 97.307,
+          "end": 97.607
+        }
+      ]
+    },
+    {
+      "id": "line-36",
+      "speaker": "Carly & Sandy",
+      "speakerColor": "#fb923c",
+      "start": 97.64,
+      "end": 99.28,
+      "words": [
+        {
+          "text": "I",
+          "start": 97.64,
+          "end": 97.793
+        },
+        {
+          "text": "think",
+          "start": 97.799,
+          "end": 98.106
+        },
+        {
+          "text": "he's",
+          "start": 98.119,
+          "end": 98.388
+        },
+        {
+          "text": "almost",
+          "start": 98.399,
+          "end": 98.899
+        },
+        {
+          "text": "there!",
+          "start": 98.92,
+          "end": 99.28
+        }
+      ]
+    },
+    {
+      "id": "line-37",
+      "speaker": "Thomas & Percy",
+      "speakerColor": "#4ade80",
+      "start": 99.32,
+      "end": 99.883,
+      "words": [
+        {
+          "text": "He's",
+          "start": 99.32,
+          "end": 99.541
+        },
+        {
+          "text": "there!",
+          "start": 99.55,
+          "end": 99.883
+        }
+      ]
+    },
+    {
+      "id": "line-38",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 99.92,
+      "end": 101.459,
+      "words": [
+        {
+          "text": "I",
+          "start": 99.92,
+          "end": 100.073
+        },
+        {
+          "text": "think",
+          "start": 100.079,
+          "end": 100.272
+        },
+        {
+          "text": "he's",
+          "start": 100.28,
+          "end": 100.587
+        },
+        {
+          "text": "good",
+          "start": 100.6,
+          "end": 100.791
+        },
+        {
+          "text": "as",
+          "start": 100.799,
+          "end": 101.145
+        },
+        {
+          "text": "new!",
+          "start": 101.159,
+          "end": 101.459
+        }
+      ]
+    },
+    {
+      "id": "line-39",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 101.492,
+      "end": 102.126,
+      "words": [
+        {
+          "text": "Don't",
+          "start": 101.492,
+          "end": 101.812
+        },
+        {
+          "text": "you?",
+          "start": 101.826,
+          "end": 102.126
+        }
+      ]
+    },
+    {
+      "id": "line-40",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 102.159,
+      "end": 104.392,
+      "words": [
+        {
+          "text": "I",
+          "start": 102.159,
+          "end": 102.314
+        },
+        {
+          "text": "think",
+          "start": 102.32,
+          "end": 102.55
+        },
+        {
+          "text": "he's",
+          "start": 102.56,
+          "end": 102.906
+        },
+        {
+          "text": "good",
+          "start": 102.92,
+          "end": 103.725
+        },
+        {
+          "text": "as",
+          "start": 103.759,
+          "end": 104.079
+        },
+        {
+          "text": "new!",
+          "start": 104.092,
+          "end": 104.392
+        }
+      ]
+    },
+    {
+      "id": "line-41",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 104.426,
+      "end": 106.31,
+      "words": [
+        {
+          "text": "He's",
+          "start": 104.426,
+          "end": 104.746
+        },
+        {
+          "text": "good",
+          "start": 104.759,
+          "end": 105.336
+        },
+        {
+          "text": "as",
+          "start": 105.36,
+          "end": 105.84
+        },
+        {
+          "text": "new!",
+          "start": 105.86,
+          "end": 106.31
+        }
+      ]
+    },
+    {
+      "id": "line-42",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 106.36,
+      "end": 111.2,
+      "words": [
+        {
+          "text": "Rethink",
+          "start": 106.36,
+          "end": 107.07
+        },
+        {
+          "text": "and",
+          "start": 107.1,
+          "end": 108.05
+        },
+        {
+          "text": "repair!",
+          "start": 109.85,
+          "end": 111.2
+        }
+      ]
+    },
+    {
+      "id": "line-43",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 113.52,
+      "end": 114.501,
+      "words": [
+        {
+          "text": "Wooo!",
+          "start": 113.52,
+          "end": 114.501
+        }
+      ]
+    }
+  ]
+}

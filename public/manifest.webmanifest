@@ -1,0 +1,18 @@
+{
+  "name": "KuriMusic — Hát theo khói tàu",
+  "short_name": "KuriMusic",
+  "description": "Ứng dụng hát theo nhạc thiếu nhi với phụ đề từng chữ và cục khói tàu hỏa nảy theo nhịp.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ede8df",
+  "theme_color": "#444038",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
