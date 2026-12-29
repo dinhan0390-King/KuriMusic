@@ -1,0 +1,1469 @@
+{
+  "id": "good-sports",
+  "title": "Good Sports",
+  "subtitle": "Thomas & Friends: All Engines Go",
+  "videoUrl": "songs/good-sports/video.mp4",
+  "posterUrl": "songs/good-sports/poster.jpg",
+  "duration": 114.43,
+  "defaultCursor": "steam",
+  "lines": [
+    {
+      "id": "line-1",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 0.05,
+      "end": 3.3,
+      "words": [
+        {
+          "text": "Poor",
+          "start": 0.05,
+          "end": 0.5
+        },
+        {
+          "text": "sports",
+          "start": 0.5,
+          "end": 0.82
+        },
+        {
+          "text": "today",
+          "start": 0.82,
+          "end": 1.62
+        },
+        {
+          "text": "should",
+          "start": 1.62,
+          "end": 2.5
+        },
+        {
+          "text": "have",
+          "start": 2.5,
+          "end": 2.68
+        },
+        {
+          "text": "been",
+          "start": 2.68,
+          "end": 2.9
+        },
+        {
+          "text": "fun,",
+          "start": 2.9,
+          "end": 3.3
+        }
+      ]
+    },
+    {
+      "id": "line-2",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 3.76,
+      "end": 5.8,
+      "words": [
+        {
+          "text": "but",
+          "start": 3.76,
+          "end": 4.36
+        },
+        {
+          "text": "it",
+          "start": 4.36,
+          "end": 4.5
+        },
+        {
+          "text": "wasn't",
+          "start": 4.5,
+          "end": 4.98
+        },
+        {
+          "text": "fun",
+          "start": 4.98,
+          "end": 5.16
+        },
+        {
+          "text": "for",
+          "start": 5.16,
+          "end": 5.36
+        },
+        {
+          "text": "anyone.",
+          "start": 5.36,
+          "end": 5.8
+        }
+      ]
+    },
+    {
+      "id": "line-3",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 7.02,
+      "end": 10.8,
+      "words": [
+        {
+          "text": "We",
+          "start": 7.02,
+          "end": 7.62
+        },
+        {
+          "text": "could",
+          "start": 7.62,
+          "end": 7.92
+        },
+        {
+          "text": "play",
+          "start": 7.92,
+          "end": 8.3
+        },
+        {
+          "text": "happily",
+          "start": 8.3,
+          "end": 9.26
+        },
+        {
+          "text": "because",
+          "start": 9.26,
+          "end": 10.4
+        },
+        {
+          "text": "you",
+          "start": 10.4,
+          "end": 10.66
+        },
+        {
+          "text": "are",
+          "start": 10.66,
+          "end": 10.8
+        }
+      ]
+    },
+    {
+      "id": "line-4",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 10.8,
+      "end": 13.42,
+      "words": [
+        {
+          "text": "most",
+          "start": 10.8,
+          "end": 11.02
+        },
+        {
+          "text": "definitely",
+          "start": 11.02,
+          "end": 11.74
+        },
+        {
+          "text": "poor",
+          "start": 11.74,
+          "end": 12.82
+        },
+        {
+          "text": "sports.",
+          "start": 12.82,
+          "end": 13.42
+        }
+      ]
+    },
+    {
+      "id": "line-5",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 13.96,
+      "end": 15.52,
+      "words": [
+        {
+          "text": "Do",
+          "start": 13.96,
+          "end": 14.08
+        },
+        {
+          "text": "you",
+          "start": 14.02,
+          "end": 14.26
+        },
+        {
+          "text": "accept",
+          "start": 14.26,
+          "end": 14.56
+        },
+        {
+          "text": "a",
+          "start": 14.56,
+          "end": 14.78
+        },
+        {
+          "text": "way",
+          "start": 14.78,
+          "end": 15.0
+        },
+        {
+          "text": "you",
+          "start": 15.0,
+          "end": 15.28
+        },
+        {
+          "text": "lose?",
+          "start": 15.28,
+          "end": 15.52
+        }
+      ]
+    },
+    {
+      "id": "line-6",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 15.98,
+      "end": 17.82,
+      "words": [
+        {
+          "text": "No,",
+          "start": 15.98,
+          "end": 16.1
+        },
+        {
+          "text": "you",
+          "start": 16.22,
+          "end": 16.34
+        },
+        {
+          "text": "gotta",
+          "start": 16.3,
+          "end": 16.56
+        },
+        {
+          "text": "have",
+          "start": 16.56,
+          "end": 16.82
+        },
+        {
+          "text": "some",
+          "start": 16.82,
+          "end": 17.0
+        },
+        {
+          "text": "big",
+          "start": 17.0,
+          "end": 17.32
+        },
+        {
+          "text": "excuse.",
+          "start": 17.32,
+          "end": 17.82
+        }
+      ]
+    },
+    {
+      "id": "line-7",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 18.6,
+      "end": 19.16,
+      "words": [
+        {
+          "text": "Poor",
+          "start": 18.6,
+          "end": 18.72
+        },
+        {
+          "text": "sports.",
+          "start": 18.72,
+          "end": 19.16
+        }
+      ]
+    },
+    {
+      "id": "line-8",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 19.72,
+      "end": 21.28,
+      "words": [
+        {
+          "text": "It's",
+          "start": 19.72,
+          "end": 19.86
+        },
+        {
+          "text": "just",
+          "start": 19.86,
+          "end": 19.98
+        },
+        {
+          "text": "not",
+          "start": 19.96,
+          "end": 20.2
+        },
+        {
+          "text": "fun",
+          "start": 20.2,
+          "end": 20.46
+        },
+        {
+          "text": "for",
+          "start": 20.46,
+          "end": 20.72
+        },
+        {
+          "text": "me",
+          "start": 20.72,
+          "end": 20.96
+        },
+        {
+          "text": "or",
+          "start": 20.96,
+          "end": 21.28
+        }
+      ]
+    },
+    {
+      "id": "line-9",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 21.28,
+      "end": 21.64,
+      "words": [
+        {
+          "text": "you.",
+          "start": 21.28,
+          "end": 21.64
+        }
+      ]
+    },
+    {
+      "id": "line-10",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 22.02,
+      "end": 24.74,
+      "words": [
+        {
+          "text": "I",
+          "start": 22.02,
+          "end": 22.14
+        },
+        {
+          "text": "can't",
+          "start": 22.08,
+          "end": 22.58
+        },
+        {
+          "text": "believe",
+          "start": 22.58,
+          "end": 22.82
+        },
+        {
+          "text": "I'm",
+          "start": 22.82,
+          "end": 23.6
+        },
+        {
+          "text": "talking",
+          "start": 23.6,
+          "end": 24.04
+        },
+        {
+          "text": "to",
+          "start": 24.04,
+          "end": 24.5
+        },
+        {
+          "text": "your",
+          "start": 24.5,
+          "end": 24.74
+        }
+      ]
+    },
+    {
+      "id": "line-11",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 24.74,
+      "end": 25.26,
+      "words": [
+        {
+          "text": "poor",
+          "start": 24.74,
+          "end": 24.98
+        },
+        {
+          "text": "sports.",
+          "start": 24.98,
+          "end": 25.26
+        }
+      ]
+    },
+    {
+      "id": "line-12",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 25.26,
+      "end": 28.08,
+      "words": [
+        {
+          "text": "Pours,",
+          "start": 25.26,
+          "end": 25.5
+        },
+        {
+          "text": "pours,",
+          "start": 25.9,
+          "end": 28.08
+        }
+      ]
+    },
+    {
+      "id": "line-13",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 29.14,
+      "end": 29.4,
+      "words": [
+        {
+          "text": "pours.",
+          "start": 29.14,
+          "end": 29.4
+        }
+      ]
+    },
+    {
+      "id": "line-14",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 29.7,
+      "end": 30.64,
+      "words": [
+        {
+          "text": "You're",
+          "start": 29.7,
+          "end": 30.3
+        },
+        {
+          "text": "right.",
+          "start": 30.3,
+          "end": 30.64
+        }
+      ]
+    },
+    {
+      "id": "line-15",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 31.14,
+      "end": 33.6,
+      "words": [
+        {
+          "text": "We",
+          "start": 31.14,
+          "end": 31.28
+        },
+        {
+          "text": "all",
+          "start": 31.28,
+          "end": 31.7
+        },
+        {
+          "text": "asked",
+          "start": 31.7,
+          "end": 32.22
+        },
+        {
+          "text": "you",
+          "start": 32.22,
+          "end": 32.72
+        },
+        {
+          "text": "to",
+          "start": 32.72,
+          "end": 33.08
+        },
+        {
+          "text": "judge,",
+          "start": 33.08,
+          "end": 33.6
+        }
+      ]
+    },
+    {
+      "id": "line-16",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 34.08,
+      "end": 36.02,
+      "words": [
+        {
+          "text": "but",
+          "start": 34.08,
+          "end": 34.28
+        },
+        {
+          "text": "then",
+          "start": 34.28,
+          "end": 34.68
+        },
+        {
+          "text": "we",
+          "start": 34.68,
+          "end": 34.98
+        },
+        {
+          "text": "got",
+          "start": 34.98,
+          "end": 35.3
+        },
+        {
+          "text": "a",
+          "start": 35.3,
+          "end": 35.48
+        },
+        {
+          "text": "great",
+          "start": 35.48,
+          "end": 35.74
+        },
+        {
+          "text": "big",
+          "start": 35.74,
+          "end": 36.02
+        }
+      ]
+    },
+    {
+      "id": "line-17",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 36.02,
+      "end": 36.52,
+      "words": [
+        {
+          "text": "rush.",
+          "start": 36.02,
+          "end": 36.52
+        }
+      ]
+    },
+    {
+      "id": "line-18",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 37.04,
+      "end": 39.32,
+      "words": [
+        {
+          "text": "But",
+          "start": 37.04,
+          "end": 37.18
+        },
+        {
+          "text": "we",
+          "start": 37.18,
+          "end": 37.48
+        },
+        {
+          "text": "know",
+          "start": 37.48,
+          "end": 37.8
+        },
+        {
+          "text": "that",
+          "start": 37.8,
+          "end": 38.24
+        },
+        {
+          "text": "wasn't",
+          "start": 38.24,
+          "end": 38.92
+        },
+        {
+          "text": "right.",
+          "start": 38.92,
+          "end": 39.32
+        }
+      ]
+    },
+    {
+      "id": "line-19",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 40.04,
+      "end": 40.86,
+      "words": [
+        {
+          "text": "We're",
+          "start": 40.04,
+          "end": 40.24
+        },
+        {
+          "text": "all",
+          "start": 40.24,
+          "end": 40.5
+        },
+        {
+          "text": "friends.",
+          "start": 40.5,
+          "end": 40.86
+        }
+      ]
+    },
+    {
+      "id": "line-20",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 41.18,
+      "end": 45.34,
+      "words": [
+        {
+          "text": "We",
+          "start": 41.18,
+          "end": 41.3
+        },
+        {
+          "text": "shouldn't",
+          "start": 41.24,
+          "end": 41.86
+        },
+        {
+          "text": "fight",
+          "start": 41.86,
+          "end": 42.2
+        },
+        {
+          "text": "because",
+          "start": 42.2,
+          "end": 42.72
+        },
+        {
+          "text": "we're...",
+          "start": 42.72,
+          "end": 45.34
+        }
+      ]
+    },
+    {
+      "id": "line-21",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 45.34,
+      "end": 45.86,
+      "words": [
+        {
+          "text": "Good",
+          "start": 45.34,
+          "end": 45.64
+        },
+        {
+          "text": "sports!",
+          "start": 45.64,
+          "end": 45.86
+        }
+      ]
+    },
+    {
+      "id": "line-22",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 46.5,
+      "end": 47.92,
+      "words": [
+        {
+          "text": "We",
+          "start": 46.5,
+          "end": 46.62
+        },
+        {
+          "text": "don't",
+          "start": 46.56,
+          "end": 46.94
+        },
+        {
+          "text": "need",
+          "start": 46.94,
+          "end": 47.08
+        },
+        {
+          "text": "to",
+          "start": 47.08,
+          "end": 47.24
+        },
+        {
+          "text": "have",
+          "start": 47.24,
+          "end": 47.5
+        },
+        {
+          "text": "it",
+          "start": 47.5,
+          "end": 47.64
+        },
+        {
+          "text": "our",
+          "start": 47.64,
+          "end": 47.92
+        }
+      ]
+    },
+    {
+      "id": "line-23",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 47.92,
+      "end": 48.36,
+      "words": [
+        {
+          "text": "way.",
+          "start": 47.92,
+          "end": 48.36
+        }
+      ]
+    },
+    {
+      "id": "line-24",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 48.7,
+      "end": 50.46,
+      "words": [
+        {
+          "text": "We'll",
+          "start": 48.7,
+          "end": 48.88
+        },
+        {
+          "text": "play",
+          "start": 48.88,
+          "end": 49.1
+        },
+        {
+          "text": "any",
+          "start": 49.1,
+          "end": 49.34
+        },
+        {
+          "text": "game",
+          "start": 49.34,
+          "end": 49.7
+        },
+        {
+          "text": "that",
+          "start": 49.7,
+          "end": 49.96
+        },
+        {
+          "text": "you",
+          "start": 49.96,
+          "end": 50.14
+        },
+        {
+          "text": "wanna",
+          "start": 50.14,
+          "end": 50.46
+        }
+      ]
+    },
+    {
+      "id": "line-25",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 50.46,
+      "end": 50.96,
+      "words": [
+        {
+          "text": "play.",
+          "start": 50.46,
+          "end": 50.96
+        }
+      ]
+    },
+    {
+      "id": "line-26",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 51.42,
+      "end": 51.74,
+      "words": [
+        {
+          "text": "Good",
+          "start": 51.42,
+          "end": 51.54
+        },
+        {
+          "text": "sports!",
+          "start": 51.48,
+          "end": 51.74
+        }
+      ]
+    },
+    {
+      "id": "line-27",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 52.22,
+      "end": 52.86,
+      "words": [
+        {
+          "text": "If",
+          "start": 52.22,
+          "end": 52.34
+        },
+        {
+          "text": "we",
+          "start": 52.28,
+          "end": 52.42
+        },
+        {
+          "text": "don't",
+          "start": 52.42,
+          "end": 52.68
+        },
+        {
+          "text": "win,",
+          "start": 52.68,
+          "end": 52.86
+        }
+      ]
+    },
+    {
+      "id": "line-28",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 53.08,
+      "end": 53.92,
+      "words": [
+        {
+          "text": "we",
+          "start": 53.08,
+          "end": 53.2
+        },
+        {
+          "text": "won't",
+          "start": 53.14,
+          "end": 53.42
+        },
+        {
+          "text": "sing",
+          "start": 53.42,
+          "end": 53.54
+        },
+        {
+          "text": "a",
+          "start": 53.52,
+          "end": 53.72
+        },
+        {
+          "text": "blues.",
+          "start": 53.72,
+          "end": 53.92
+        }
+      ]
+    },
+    {
+      "id": "line-29",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 53.92,
+      "end": 56.56,
+      "words": [
+        {
+          "text": "We'll",
+          "start": 53.92,
+          "end": 54.96
+        },
+        {
+          "text": "have",
+          "start": 54.96,
+          "end": 55.2
+        },
+        {
+          "text": "fun",
+          "start": 55.2,
+          "end": 55.72
+        },
+        {
+          "text": "if",
+          "start": 55.72,
+          "end": 55.98
+        },
+        {
+          "text": "we",
+          "start": 55.98,
+          "end": 56.1
+        },
+        {
+          "text": "win",
+          "start": 56.08,
+          "end": 56.38
+        },
+        {
+          "text": "or",
+          "start": 56.38,
+          "end": 56.56
+        }
+      ]
+    },
+    {
+      "id": "line-30",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 56.56,
+      "end": 57.74,
+      "words": [
+        {
+          "text": "lose",
+          "start": 56.56,
+          "end": 57.0
+        },
+        {
+          "text": "our",
+          "start": 57.0,
+          "end": 57.18
+        },
+        {
+          "text": "good",
+          "start": 57.18,
+          "end": 57.32
+        },
+        {
+          "text": "sports",
+          "start": 57.32,
+          "end": 57.74
+        }
+      ]
+    },
+    {
+      "id": "line-31",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 59.7,
+      "end": 60.76,
+      "words": [
+        {
+          "text": "We're",
+          "start": 59.7,
+          "end": 60.44
+        },
+        {
+          "text": "good,",
+          "start": 60.44,
+          "end": 60.76
+        }
+      ]
+    },
+    {
+      "id": "line-32",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 63.1,
+      "end": 70.86,
+      "words": [
+        {
+          "text": "good",
+          "start": 63.1,
+          "end": 67.86
+        },
+        {
+          "text": "sports",
+          "start": 67.86,
+          "end": 70.86
+        }
+      ]
+    },
+    {
+      "id": "line-33",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 80.64,
+      "end": 83.7,
+      "words": [
+        {
+          "text": "We",
+          "start": 80.64,
+          "end": 81.38
+        },
+        {
+          "text": "all",
+          "start": 81.38,
+          "end": 81.78
+        },
+        {
+          "text": "asked",
+          "start": 81.78,
+          "end": 82.32
+        },
+        {
+          "text": "you",
+          "start": 82.32,
+          "end": 82.82
+        },
+        {
+          "text": "to",
+          "start": 82.82,
+          "end": 83.14
+        },
+        {
+          "text": "judge,",
+          "start": 83.14,
+          "end": 83.7
+        }
+      ]
+    },
+    {
+      "id": "line-34",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 84.02,
+      "end": 86.08,
+      "words": [
+        {
+          "text": "but",
+          "start": 84.02,
+          "end": 84.34
+        },
+        {
+          "text": "then",
+          "start": 84.34,
+          "end": 84.72
+        },
+        {
+          "text": "we",
+          "start": 84.72,
+          "end": 85.02
+        },
+        {
+          "text": "got",
+          "start": 85.02,
+          "end": 85.36
+        },
+        {
+          "text": "a",
+          "start": 85.36,
+          "end": 85.54
+        },
+        {
+          "text": "great",
+          "start": 85.54,
+          "end": 85.78
+        },
+        {
+          "text": "big",
+          "start": 85.78,
+          "end": 86.08
+        }
+      ]
+    },
+    {
+      "id": "line-35",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 86.08,
+      "end": 89.4,
+      "words": [
+        {
+          "text": "rush,",
+          "start": 86.08,
+          "end": 86.56
+        },
+        {
+          "text": "but",
+          "start": 86.56,
+          "end": 87.28
+        },
+        {
+          "text": "we",
+          "start": 87.28,
+          "end": 87.54
+        },
+        {
+          "text": "know",
+          "start": 87.54,
+          "end": 87.86
+        },
+        {
+          "text": "that",
+          "start": 87.86,
+          "end": 88.32
+        },
+        {
+          "text": "wasn't",
+          "start": 88.32,
+          "end": 89.0
+        },
+        {
+          "text": "right.",
+          "start": 89.0,
+          "end": 89.4
+        }
+      ]
+    },
+    {
+      "id": "line-36",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 89.8,
+      "end": 90.92,
+      "words": [
+        {
+          "text": "We're",
+          "start": 89.8,
+          "end": 90.3
+        },
+        {
+          "text": "all",
+          "start": 90.3,
+          "end": 90.56
+        },
+        {
+          "text": "friends,",
+          "start": 90.56,
+          "end": 90.92
+        }
+      ]
+    },
+    {
+      "id": "line-37",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 91.24,
+      "end": 92.28,
+      "words": [
+        {
+          "text": "we",
+          "start": 91.24,
+          "end": 91.36
+        },
+        {
+          "text": "shouldn't",
+          "start": 91.3,
+          "end": 91.9
+        },
+        {
+          "text": "fight,",
+          "start": 91.9,
+          "end": 92.28
+        }
+      ]
+    },
+    {
+      "id": "line-38",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 92.6,
+      "end": 96.0,
+      "words": [
+        {
+          "text": "cause",
+          "start": 92.6,
+          "end": 92.8
+        },
+        {
+          "text": "we're",
+          "start": 92.8,
+          "end": 95.2
+        },
+        {
+          "text": "good",
+          "start": 95.2,
+          "end": 95.6
+        },
+        {
+          "text": "sports,",
+          "start": 95.6,
+          "end": 96.0
+        }
+      ]
+    },
+    {
+      "id": "line-39",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 96.52,
+      "end": 97.96,
+      "words": [
+        {
+          "text": "we",
+          "start": 96.52,
+          "end": 96.64
+        },
+        {
+          "text": "don't",
+          "start": 96.58,
+          "end": 97.0
+        },
+        {
+          "text": "need",
+          "start": 97.0,
+          "end": 97.14
+        },
+        {
+          "text": "to",
+          "start": 97.14,
+          "end": 97.3
+        },
+        {
+          "text": "have",
+          "start": 97.3,
+          "end": 97.56
+        },
+        {
+          "text": "it",
+          "start": 97.56,
+          "end": 97.7
+        },
+        {
+          "text": "our",
+          "start": 97.7,
+          "end": 97.96
+        }
+      ]
+    },
+    {
+      "id": "line-40",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 97.96,
+      "end": 98.38,
+      "words": [
+        {
+          "text": "way.",
+          "start": 97.96,
+          "end": 98.38
+        }
+      ]
+    },
+    {
+      "id": "line-41",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 98.38,
+      "end": 100.48,
+      "words": [
+        {
+          "text": "We'll",
+          "start": 98.38,
+          "end": 98.94
+        },
+        {
+          "text": "play",
+          "start": 98.94,
+          "end": 99.14
+        },
+        {
+          "text": "any",
+          "start": 99.14,
+          "end": 99.4
+        },
+        {
+          "text": "game",
+          "start": 99.4,
+          "end": 99.76
+        },
+        {
+          "text": "that",
+          "start": 99.76,
+          "end": 100.02
+        },
+        {
+          "text": "you",
+          "start": 100.02,
+          "end": 100.2
+        },
+        {
+          "text": "wanna",
+          "start": 100.2,
+          "end": 100.48
+        }
+      ]
+    },
+    {
+      "id": "line-42",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 100.48,
+      "end": 102.94,
+      "words": [
+        {
+          "text": "play",
+          "start": 100.48,
+          "end": 101.06
+        },
+        {
+          "text": "Good",
+          "start": 101.06,
+          "end": 101.54
+        },
+        {
+          "text": "sports",
+          "start": 101.54,
+          "end": 101.7
+        },
+        {
+          "text": "if",
+          "start": 101.7,
+          "end": 102.3
+        },
+        {
+          "text": "we",
+          "start": 102.3,
+          "end": 102.48
+        },
+        {
+          "text": "don't",
+          "start": 102.48,
+          "end": 102.72
+        },
+        {
+          "text": "win",
+          "start": 102.72,
+          "end": 102.94
+        }
+      ]
+    },
+    {
+      "id": "line-43",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 102.94,
+      "end": 105.32,
+      "words": [
+        {
+          "text": "We",
+          "start": 102.94,
+          "end": 103.18
+        },
+        {
+          "text": "won't",
+          "start": 103.18,
+          "end": 103.5
+        },
+        {
+          "text": "sing",
+          "start": 103.5,
+          "end": 103.62
+        },
+        {
+          "text": "the",
+          "start": 103.58,
+          "end": 103.76
+        },
+        {
+          "text": "blues",
+          "start": 103.76,
+          "end": 104.06
+        },
+        {
+          "text": "We'll",
+          "start": 104.06,
+          "end": 105.02
+        },
+        {
+          "text": "have",
+          "start": 105.02,
+          "end": 105.32
+        }
+      ]
+    },
+    {
+      "id": "line-44",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 105.32,
+      "end": 107.22,
+      "words": [
+        {
+          "text": "fun",
+          "start": 105.32,
+          "end": 105.68
+        },
+        {
+          "text": "if",
+          "start": 105.68,
+          "end": 106.0
+        },
+        {
+          "text": "we",
+          "start": 106.0,
+          "end": 106.14
+        },
+        {
+          "text": "win",
+          "start": 106.14,
+          "end": 106.38
+        },
+        {
+          "text": "Or",
+          "start": 106.38,
+          "end": 106.62
+        },
+        {
+          "text": "lose",
+          "start": 106.62,
+          "end": 107.02
+        },
+        {
+          "text": "the",
+          "start": 107.02,
+          "end": 107.22
+        }
+      ]
+    },
+    {
+      "id": "line-45",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 107.22,
+      "end": 107.88,
+      "words": [
+        {
+          "text": "good",
+          "start": 107.22,
+          "end": 107.48
+        },
+        {
+          "text": "sports",
+          "start": 107.48,
+          "end": 107.88
+        }
+      ]
+    },
+    {
+      "id": "line-46",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 110.0,
+      "end": 110.76,
+      "words": [
+        {
+          "text": "We're",
+          "start": 110.0,
+          "end": 110.52
+        },
+        {
+          "text": "good",
+          "start": 110.52,
+          "end": 110.76
+        }
+      ]
+    },
+    {
+      "id": "line-47",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#facc15",
+      "start": 112.62,
+      "end": 113.88,
+      "words": [
+        {
+          "text": "We're",
+          "start": 112.62,
+          "end": 113.14
+        },
+        {
+          "text": "good",
+          "start": 113.14,
+          "end": 113.28
+        },
+        {
+          "text": "sports",
+          "start": 113.28,
+          "end": 113.88
+        }
+      ]
+    }
+  ]
+}

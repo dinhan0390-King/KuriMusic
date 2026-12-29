@@ -1,0 +1,1425 @@
+{
+  "id": "training-song",
+  "title": "Training Song",
+  "subtitle": "Thomas & Friends: All Engines Go",
+  "videoUrl": "songs/training-song/video.mp4",
+  "posterUrl": "songs/training-song/poster.jpg",
+  "duration": 115.29,
+  "defaultCursor": "steam",
+  "lines": [
+    {
+      "id": "line-1",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 0.05,
+      "end": 2.02,
+      "words": [
+        {
+          "text": "You",
+          "start": 0.05,
+          "end": 0.3
+        },
+        {
+          "text": "will",
+          "start": 0.3,
+          "end": 0.88
+        },
+        {
+          "text": "learn",
+          "start": 0.88,
+          "end": 1.2
+        },
+        {
+          "text": "to",
+          "start": 1.2,
+          "end": 1.52
+        },
+        {
+          "text": "be",
+          "start": 1.52,
+          "end": 1.72
+        },
+        {
+          "text": "still.",
+          "start": 1.72,
+          "end": 2.02
+        }
+      ]
+    },
+    {
+      "id": "line-2",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 3.56,
+      "end": 5.7,
+      "words": [
+        {
+          "text": "You",
+          "start": 3.56,
+          "end": 4.24
+        },
+        {
+          "text": "will",
+          "start": 4.24,
+          "end": 4.46
+        },
+        {
+          "text": "learn",
+          "start": 4.46,
+          "end": 4.76
+        },
+        {
+          "text": "to",
+          "start": 4.76,
+          "end": 5.02
+        },
+        {
+          "text": "go",
+          "start": 5.02,
+          "end": 5.28
+        },
+        {
+          "text": "fast.",
+          "start": 5.28,
+          "end": 5.7
+        }
+      ]
+    },
+    {
+      "id": "line-3",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 7.0,
+      "end": 9.64,
+      "words": [
+        {
+          "text": "You",
+          "start": 7.0,
+          "end": 7.5
+        },
+        {
+          "text": "will",
+          "start": 7.5,
+          "end": 8.16
+        },
+        {
+          "text": "learn",
+          "start": 8.16,
+          "end": 8.46
+        },
+        {
+          "text": "to",
+          "start": 8.46,
+          "end": 8.78
+        },
+        {
+          "text": "be",
+          "start": 8.78,
+          "end": 9.02
+        },
+        {
+          "text": "busy.",
+          "start": 9.02,
+          "end": 9.64
+        }
+      ]
+    },
+    {
+      "id": "line-4",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 10.84,
+      "end": 12.9,
+      "words": [
+        {
+          "text": "You",
+          "start": 10.84,
+          "end": 11.52
+        },
+        {
+          "text": "will",
+          "start": 11.52,
+          "end": 11.72
+        },
+        {
+          "text": "learn",
+          "start": 11.72,
+          "end": 12.06
+        },
+        {
+          "text": "to",
+          "start": 12.06,
+          "end": 12.28
+        },
+        {
+          "text": "relax.",
+          "start": 12.28,
+          "end": 12.9
+        }
+      ]
+    },
+    {
+      "id": "line-5",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 14.22,
+      "end": 15.88,
+      "words": [
+        {
+          "text": "If",
+          "start": 14.22,
+          "end": 14.9
+        },
+        {
+          "text": "I",
+          "start": 14.9,
+          "end": 15.02
+        },
+        {
+          "text": "can't",
+          "start": 15.0,
+          "end": 15.44
+        },
+        {
+          "text": "even",
+          "start": 15.44,
+          "end": 15.56
+        },
+        {
+          "text": "see,",
+          "start": 15.5,
+          "end": 15.88
+        }
+      ]
+    },
+    {
+      "id": "line-6",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 16.32,
+      "end": 17.26,
+      "words": [
+        {
+          "text": "how",
+          "start": 16.32,
+          "end": 16.52
+        },
+        {
+          "text": "can",
+          "start": 16.52,
+          "end": 16.76
+        },
+        {
+          "text": "I",
+          "start": 16.76,
+          "end": 16.92
+        },
+        {
+          "text": "race?",
+          "start": 16.92,
+          "end": 17.26
+        }
+      ]
+    },
+    {
+      "id": "line-7",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 17.98,
+      "end": 20.3,
+      "words": [
+        {
+          "text": "By",
+          "start": 17.98,
+          "end": 18.1
+        },
+        {
+          "text": "trusting",
+          "start": 18.1,
+          "end": 18.38
+        },
+        {
+          "text": "your",
+          "start": 18.38,
+          "end": 18.78
+        },
+        {
+          "text": "partner",
+          "start": 18.78,
+          "end": 19.18
+        },
+        {
+          "text": "to",
+          "start": 19.18,
+          "end": 19.86
+        },
+        {
+          "text": "set",
+          "start": 19.86,
+          "end": 20.08
+        },
+        {
+          "text": "the",
+          "start": 20.08,
+          "end": 20.3
+        }
+      ]
+    },
+    {
+      "id": "line-8",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 20.3,
+      "end": 20.82,
+      "words": [
+        {
+          "text": "right",
+          "start": 20.3,
+          "end": 20.5
+        },
+        {
+          "text": "pace.",
+          "start": 20.5,
+          "end": 20.82
+        }
+      ]
+    },
+    {
+      "id": "line-9",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 21.74,
+      "end": 23.94,
+      "words": [
+        {
+          "text": "You",
+          "start": 21.74,
+          "end": 22.16
+        },
+        {
+          "text": "will",
+          "start": 22.16,
+          "end": 22.7
+        },
+        {
+          "text": "learn",
+          "start": 22.7,
+          "end": 22.98
+        },
+        {
+          "text": "to",
+          "start": 22.98,
+          "end": 23.34
+        },
+        {
+          "text": "be",
+          "start": 23.34,
+          "end": 23.6
+        },
+        {
+          "text": "one.",
+          "start": 23.6,
+          "end": 23.94
+        }
+      ]
+    },
+    {
+      "id": "line-10",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 25.52,
+      "end": 27.54,
+      "words": [
+        {
+          "text": "Like",
+          "start": 25.52,
+          "end": 26.1
+        },
+        {
+          "text": "a",
+          "start": 26.1,
+          "end": 26.3
+        },
+        {
+          "text": "boat",
+          "start": 26.3,
+          "end": 26.52
+        },
+        {
+          "text": "with",
+          "start": 26.52,
+          "end": 26.92
+        },
+        {
+          "text": "two",
+          "start": 26.92,
+          "end": 27.16
+        },
+        {
+          "text": "sails.",
+          "start": 27.16,
+          "end": 27.54
+        }
+      ]
+    },
+    {
+      "id": "line-11",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 28.76,
+      "end": 31.62,
+      "words": [
+        {
+          "text": "Like",
+          "start": 28.76,
+          "end": 29.48
+        },
+        {
+          "text": "a",
+          "start": 29.48,
+          "end": 29.94
+        },
+        {
+          "text": "bird",
+          "start": 29.94,
+          "end": 30.36
+        },
+        {
+          "text": "with",
+          "start": 30.36,
+          "end": 30.82
+        },
+        {
+          "text": "two",
+          "start": 30.82,
+          "end": 31.06
+        },
+        {
+          "text": "wings,",
+          "start": 31.06,
+          "end": 31.62
+        }
+      ]
+    },
+    {
+      "id": "line-12",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 32.1,
+      "end": 35.02,
+      "words": [
+        {
+          "text": "as",
+          "start": 32.1,
+          "end": 33.34
+        },
+        {
+          "text": "you",
+          "start": 33.34,
+          "end": 33.52
+        },
+        {
+          "text": "fly",
+          "start": 33.52,
+          "end": 33.78
+        },
+        {
+          "text": "down",
+          "start": 33.78,
+          "end": 34.2
+        },
+        {
+          "text": "the",
+          "start": 34.2,
+          "end": 34.44
+        },
+        {
+          "text": "rails.",
+          "start": 34.44,
+          "end": 35.02
+        }
+      ]
+    },
+    {
+      "id": "line-13",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 38.06,
+      "end": 40.6,
+      "words": [
+        {
+          "text": "When",
+          "start": 38.06,
+          "end": 38.78
+        },
+        {
+          "text": "you",
+          "start": 38.78,
+          "end": 39.06
+        },
+        {
+          "text": "work",
+          "start": 39.06,
+          "end": 39.24
+        },
+        {
+          "text": "as",
+          "start": 39.24,
+          "end": 39.52
+        },
+        {
+          "text": "a",
+          "start": 39.52,
+          "end": 39.64
+        },
+        {
+          "text": "team",
+          "start": 39.64,
+          "end": 40.22
+        },
+        {
+          "text": "and",
+          "start": 40.22,
+          "end": 40.6
+        }
+      ]
+    },
+    {
+      "id": "line-14",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 40.6,
+      "end": 41.72,
+      "words": [
+        {
+          "text": "you",
+          "start": 40.6,
+          "end": 40.78
+        },
+        {
+          "text": "give",
+          "start": 40.78,
+          "end": 41.02
+        },
+        {
+          "text": "it",
+          "start": 41.02,
+          "end": 41.24
+        },
+        {
+          "text": "your",
+          "start": 41.24,
+          "end": 41.4
+        },
+        {
+          "text": "best,",
+          "start": 41.4,
+          "end": 41.72
+        }
+      ]
+    },
+    {
+      "id": "line-15",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 42.34,
+      "end": 44.38,
+      "words": [
+        {
+          "text": "you'll",
+          "start": 42.34,
+          "end": 42.62
+        },
+        {
+          "text": "feel",
+          "start": 42.62,
+          "end": 42.86
+        },
+        {
+          "text": "like",
+          "start": 42.86,
+          "end": 43.14
+        },
+        {
+          "text": "a",
+          "start": 43.14,
+          "end": 43.28
+        },
+        {
+          "text": "winner",
+          "start": 43.28,
+          "end": 43.64
+        },
+        {
+          "text": "who",
+          "start": 43.64,
+          "end": 44.18
+        },
+        {
+          "text": "can",
+          "start": 44.18,
+          "end": 44.38
+        }
+      ]
+    },
+    {
+      "id": "line-16",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 44.38,
+      "end": 45.38,
+      "words": [
+        {
+          "text": "pass",
+          "start": 44.38,
+          "end": 44.66
+        },
+        {
+          "text": "any",
+          "start": 44.66,
+          "end": 45.04
+        },
+        {
+          "text": "test.",
+          "start": 45.04,
+          "end": 45.38
+        }
+      ]
+    },
+    {
+      "id": "line-17",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 46.4,
+      "end": 47.12,
+      "words": [
+        {
+          "text": "Whoa!",
+          "start": 46.4,
+          "end": 47.12
+        }
+      ]
+    },
+    {
+      "id": "line-18",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 47.8,
+      "end": 49.6,
+      "words": [
+        {
+          "text": "All",
+          "start": 47.8,
+          "end": 48.1
+        },
+        {
+          "text": "of",
+          "start": 48.1,
+          "end": 48.22
+        },
+        {
+          "text": "the",
+          "start": 48.22,
+          "end": 48.34
+        },
+        {
+          "text": "swing",
+          "start": 48.32,
+          "end": 48.64
+        },
+        {
+          "text": "is",
+          "start": 48.64,
+          "end": 49.02
+        },
+        {
+          "text": "making",
+          "start": 49.02,
+          "end": 49.3
+        },
+        {
+          "text": "me",
+          "start": 49.3,
+          "end": 49.6
+        }
+      ]
+    },
+    {
+      "id": "line-19",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 49.6,
+      "end": 50.28,
+      "words": [
+        {
+          "text": "queasy.",
+          "start": 49.6,
+          "end": 50.28
+        }
+      ]
+    },
+    {
+      "id": "line-20",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 50.84,
+      "end": 53.48,
+      "words": [
+        {
+          "text": "Keeping",
+          "start": 50.84,
+          "end": 51.02
+        },
+        {
+          "text": "your",
+          "start": 51.02,
+          "end": 51.38
+        },
+        {
+          "text": "balance",
+          "start": 51.38,
+          "end": 51.82
+        },
+        {
+          "text": "is",
+          "start": 51.82,
+          "end": 52.26
+        },
+        {
+          "text": "not",
+          "start": 52.26,
+          "end": 52.52
+        },
+        {
+          "text": "always",
+          "start": 52.52,
+          "end": 53.08
+        },
+        {
+          "text": "easy.",
+          "start": 53.08,
+          "end": 53.48
+        }
+      ]
+    },
+    {
+      "id": "line-21",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 54.54,
+      "end": 55.38,
+      "words": [
+        {
+          "text": "Look",
+          "start": 54.54,
+          "end": 55.04
+        },
+        {
+          "text": "at",
+          "start": 55.04,
+          "end": 55.16
+        },
+        {
+          "text": "that!",
+          "start": 55.14,
+          "end": 55.38
+        }
+      ]
+    },
+    {
+      "id": "line-22",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 60.06,
+      "end": 62.68,
+      "words": [
+        {
+          "text": "You",
+          "start": 60.06,
+          "end": 60.72
+        },
+        {
+          "text": "just",
+          "start": 60.72,
+          "end": 60.96
+        },
+        {
+          "text": "got",
+          "start": 60.96,
+          "end": 61.18
+        },
+        {
+          "text": "distracted",
+          "start": 61.18,
+          "end": 61.48
+        },
+        {
+          "text": "by",
+          "start": 61.48,
+          "end": 62.34
+        },
+        {
+          "text": "a",
+          "start": 62.34,
+          "end": 62.46
+        },
+        {
+          "text": "little",
+          "start": 62.46,
+          "end": 62.68
+        }
+      ]
+    },
+    {
+      "id": "line-23",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 62.68,
+      "end": 63.56,
+      "words": [
+        {
+          "text": "black",
+          "start": 62.68,
+          "end": 62.98
+        },
+        {
+          "text": "skunk.",
+          "start": 62.98,
+          "end": 63.56
+        }
+      ]
+    },
+    {
+      "id": "line-24",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 65.06,
+      "end": 67.64,
+      "words": [
+        {
+          "text": "You",
+          "start": 65.06,
+          "end": 65.72
+        },
+        {
+          "text": "will",
+          "start": 65.72,
+          "end": 66.32
+        },
+        {
+          "text": "find",
+          "start": 66.32,
+          "end": 66.72
+        },
+        {
+          "text": "that",
+          "start": 66.72,
+          "end": 67.0
+        },
+        {
+          "text": "you're",
+          "start": 67.0,
+          "end": 67.24
+        },
+        {
+          "text": "brave.",
+          "start": 67.24,
+          "end": 67.64
+        }
+      ]
+    },
+    {
+      "id": "line-25",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 69.06,
+      "end": 71.26,
+      "words": [
+        {
+          "text": "You",
+          "start": 69.06,
+          "end": 69.72
+        },
+        {
+          "text": "will",
+          "start": 69.72,
+          "end": 69.92
+        },
+        {
+          "text": "find",
+          "start": 69.92,
+          "end": 70.26
+        },
+        {
+          "text": "that",
+          "start": 70.26,
+          "end": 70.5
+        },
+        {
+          "text": "you're",
+          "start": 70.5,
+          "end": 70.8
+        },
+        {
+          "text": "strong.",
+          "start": 70.8,
+          "end": 71.26
+        }
+      ]
+    },
+    {
+      "id": "line-26",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 72.3,
+      "end": 74.88,
+      "words": [
+        {
+          "text": "You",
+          "start": 72.3,
+          "end": 72.96
+        },
+        {
+          "text": "will",
+          "start": 72.96,
+          "end": 73.28
+        },
+        {
+          "text": "find",
+          "start": 73.28,
+          "end": 73.98
+        },
+        {
+          "text": "that",
+          "start": 73.98,
+          "end": 74.26
+        },
+        {
+          "text": "you're",
+          "start": 74.26,
+          "end": 74.48
+        },
+        {
+          "text": "great.",
+          "start": 74.48,
+          "end": 74.88
+        }
+      ]
+    },
+    {
+      "id": "line-27",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 76.34,
+      "end": 78.38,
+      "words": [
+        {
+          "text": "And",
+          "start": 76.34,
+          "end": 77.0
+        },
+        {
+          "text": "you've",
+          "start": 77.0,
+          "end": 77.24
+        },
+        {
+          "text": "been",
+          "start": 77.24,
+          "end": 77.48
+        },
+        {
+          "text": "all",
+          "start": 77.48,
+          "end": 77.88
+        },
+        {
+          "text": "along.",
+          "start": 77.88,
+          "end": 78.38
+        }
+      ]
+    },
+    {
+      "id": "line-28",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 79.12,
+      "end": 80.3,
+      "words": [
+        {
+          "text": "It",
+          "start": 79.12,
+          "end": 79.44
+        },
+        {
+          "text": "was",
+          "start": 79.44,
+          "end": 79.58
+        },
+        {
+          "text": "so",
+          "start": 79.58,
+          "end": 79.96
+        },
+        {
+          "text": "rough,",
+          "start": 79.96,
+          "end": 80.3
+        }
+      ]
+    },
+    {
+      "id": "line-29",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 80.54,
+      "end": 82.92,
+      "words": [
+        {
+          "text": "I",
+          "start": 80.54,
+          "end": 80.7
+        },
+        {
+          "text": "wobbled",
+          "start": 80.7,
+          "end": 81.26
+        },
+        {
+          "text": "and",
+          "start": 81.26,
+          "end": 81.68
+        },
+        {
+          "text": "lost",
+          "start": 81.68,
+          "end": 81.98
+        },
+        {
+          "text": "my",
+          "start": 81.98,
+          "end": 82.26
+        },
+        {
+          "text": "whole",
+          "start": 82.26,
+          "end": 82.42
+        },
+        {
+          "text": "stack.",
+          "start": 82.42,
+          "end": 82.92
+        }
+      ]
+    },
+    {
+      "id": "line-30",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 83.5,
+      "end": 84.62,
+      "words": [
+        {
+          "text": "But",
+          "start": 83.5,
+          "end": 83.62
+        },
+        {
+          "text": "you",
+          "start": 83.6,
+          "end": 83.84
+        },
+        {
+          "text": "had",
+          "start": 83.84,
+          "end": 84.1
+        },
+        {
+          "text": "a",
+          "start": 84.1,
+          "end": 84.22
+        },
+        {
+          "text": "partner.",
+          "start": 84.2,
+          "end": 84.62
+        }
+      ]
+    },
+    {
+      "id": "line-31",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 84.62,
+      "end": 86.38,
+      "words": [
+        {
+          "text": "and",
+          "start": 84.62,
+          "end": 85.4
+        },
+        {
+          "text": "he",
+          "start": 85.4,
+          "end": 85.62
+        },
+        {
+          "text": "had",
+          "start": 85.62,
+          "end": 85.9
+        },
+        {
+          "text": "your",
+          "start": 85.9,
+          "end": 86.12
+        },
+        {
+          "text": "back.",
+          "start": 86.12,
+          "end": 86.38
+        }
+      ]
+    },
+    {
+      "id": "line-32",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 87.28,
+      "end": 89.7,
+      "words": [
+        {
+          "text": "When",
+          "start": 87.28,
+          "end": 87.86
+        },
+        {
+          "text": "you",
+          "start": 87.86,
+          "end": 88.14
+        },
+        {
+          "text": "work",
+          "start": 88.14,
+          "end": 88.38
+        },
+        {
+          "text": "as",
+          "start": 88.38,
+          "end": 88.66
+        },
+        {
+          "text": "a",
+          "start": 88.66,
+          "end": 88.78
+        },
+        {
+          "text": "team",
+          "start": 88.78,
+          "end": 89.12
+        },
+        {
+          "text": "and",
+          "start": 89.12,
+          "end": 89.7
+        }
+      ]
+    },
+    {
+      "id": "line-33",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 89.7,
+      "end": 90.86,
+      "words": [
+        {
+          "text": "you",
+          "start": 89.7,
+          "end": 89.9
+        },
+        {
+          "text": "give",
+          "start": 89.9,
+          "end": 90.14
+        },
+        {
+          "text": "it",
+          "start": 90.14,
+          "end": 90.38
+        },
+        {
+          "text": "your",
+          "start": 90.38,
+          "end": 90.54
+        },
+        {
+          "text": "best,",
+          "start": 90.54,
+          "end": 90.86
+        }
+      ]
+    },
+    {
+      "id": "line-34",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 91.6,
+      "end": 93.52,
+      "words": [
+        {
+          "text": "you",
+          "start": 91.6,
+          "end": 91.72
+        },
+        {
+          "text": "feel",
+          "start": 91.68,
+          "end": 91.92
+        },
+        {
+          "text": "like",
+          "start": 91.92,
+          "end": 92.26
+        },
+        {
+          "text": "a",
+          "start": 92.26,
+          "end": 92.4
+        },
+        {
+          "text": "winner",
+          "start": 92.4,
+          "end": 92.7
+        },
+        {
+          "text": "who",
+          "start": 92.7,
+          "end": 93.32
+        },
+        {
+          "text": "can",
+          "start": 93.32,
+          "end": 93.52
+        }
+      ]
+    },
+    {
+      "id": "line-35",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 93.52,
+      "end": 94.6,
+      "words": [
+        {
+          "text": "pass",
+          "start": 93.52,
+          "end": 93.8
+        },
+        {
+          "text": "any",
+          "start": 93.8,
+          "end": 94.12
+        },
+        {
+          "text": "test.",
+          "start": 94.12,
+          "end": 94.6
+        }
+      ]
+    },
+    {
+      "id": "line-36",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 95.7,
+      "end": 97.38,
+      "words": [
+        {
+          "text": "Try",
+          "start": 95.7,
+          "end": 96.18
+        },
+        {
+          "text": "using",
+          "start": 96.18,
+          "end": 96.62
+        },
+        {
+          "text": "light",
+          "start": 96.62,
+          "end": 96.98
+        },
+        {
+          "text": "toes.",
+          "start": 96.98,
+          "end": 97.38
+        }
+      ]
+    },
+    {
+      "id": "line-37",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 98.22,
+      "end": 100.32,
+      "words": [
+        {
+          "text": "You",
+          "start": 98.22,
+          "end": 98.48
+        },
+        {
+          "text": "will",
+          "start": 98.48,
+          "end": 99.02
+        },
+        {
+          "text": "find",
+          "start": 99.02,
+          "end": 99.4
+        },
+        {
+          "text": "that",
+          "start": 99.4,
+          "end": 99.74
+        },
+        {
+          "text": "you're",
+          "start": 99.74,
+          "end": 100.0
+        },
+        {
+          "text": "brave.",
+          "start": 100.0,
+          "end": 100.32
+        }
+      ]
+    },
+    {
+      "id": "line-38",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 101.78,
+      "end": 103.98,
+      "words": [
+        {
+          "text": "You",
+          "start": 101.78,
+          "end": 102.46
+        },
+        {
+          "text": "will",
+          "start": 102.46,
+          "end": 102.66
+        },
+        {
+          "text": "find",
+          "start": 102.66,
+          "end": 103.0
+        },
+        {
+          "text": "that",
+          "start": 103.0,
+          "end": 103.24
+        },
+        {
+          "text": "you're",
+          "start": 103.24,
+          "end": 103.52
+        },
+        {
+          "text": "strong",
+          "start": 103.52,
+          "end": 103.98
+        }
+      ]
+    },
+    {
+      "id": "line-39",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 104.94,
+      "end": 107.54,
+      "words": [
+        {
+          "text": "when",
+          "start": 104.94,
+          "end": 105.62
+        },
+        {
+          "text": "you",
+          "start": 105.62,
+          "end": 106.28
+        },
+        {
+          "text": "work",
+          "start": 106.28,
+          "end": 106.6
+        },
+        {
+          "text": "as",
+          "start": 106.6,
+          "end": 107.04
+        },
+        {
+          "text": "a",
+          "start": 107.04,
+          "end": 107.2
+        },
+        {
+          "text": "team.",
+          "start": 107.2,
+          "end": 107.54
+        }
+      ]
+    },
+    {
+      "id": "line-40",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 109.02,
+      "end": 111.06,
+      "words": [
+        {
+          "text": "You",
+          "start": 109.02,
+          "end": 109.7
+        },
+        {
+          "text": "will",
+          "start": 109.7,
+          "end": 109.9
+        },
+        {
+          "text": "find",
+          "start": 109.9,
+          "end": 110.26
+        },
+        {
+          "text": "you",
+          "start": 110.26,
+          "end": 110.52
+        },
+        {
+          "text": "belong.",
+          "start": 110.52,
+          "end": 111.06
+        }
+      ]
+    },
+    {
+      "id": "line-41",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#38bdf8",
+      "start": 114.62,
+      "end": 114.74,
+      "words": [
+        {
+          "text": "You",
+          "start": 114.62,
+          "end": 114.74
+        }
+      ]
+    }
+  ]
+}

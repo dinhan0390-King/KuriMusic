@@ -1,0 +1,1194 @@
+{
+  "id": "instead",
+  "title": "Instead",
+  "subtitle": "Thomas & Friends: All Engines Go",
+  "videoUrl": "songs/instead/video.mp4",
+  "posterUrl": "songs/instead/poster.jpg",
+  "duration": 120.19,
+  "defaultCursor": "steam",
+  "lines": [
+    {
+      "id": "line-1",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 6.36,
+      "end": 8.4,
+      "words": [
+        {
+          "text": "Sometimes",
+          "start": 6.36,
+          "end": 7.12
+        },
+        {
+          "text": "you",
+          "start": 7.12,
+          "end": 7.52
+        },
+        {
+          "text": "want",
+          "start": 7.52,
+          "end": 7.9
+        },
+        {
+          "text": "something,",
+          "start": 7.9,
+          "end": 8.4
+        }
+      ]
+    },
+    {
+      "id": "line-2",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 8.42,
+      "end": 9.62,
+      "words": [
+        {
+          "text": "you",
+          "start": 8.42,
+          "end": 8.66
+        },
+        {
+          "text": "really",
+          "start": 8.66,
+          "end": 8.84
+        },
+        {
+          "text": "want",
+          "start": 8.84,
+          "end": 9.16
+        },
+        {
+          "text": "something,",
+          "start": 9.16,
+          "end": 9.62
+        }
+      ]
+    },
+    {
+      "id": "line-3",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 9.62,
+      "end": 11.7,
+      "words": [
+        {
+          "text": "at",
+          "start": 9.62,
+          "end": 10.14
+        },
+        {
+          "text": "least",
+          "start": 10.14,
+          "end": 10.36
+        },
+        {
+          "text": "you",
+          "start": 10.36,
+          "end": 10.62
+        },
+        {
+          "text": "think",
+          "start": 10.62,
+          "end": 10.92
+        },
+        {
+          "text": "you",
+          "start": 10.92,
+          "end": 11.4
+        },
+        {
+          "text": "do.",
+          "start": 11.4,
+          "end": 11.7
+        }
+      ]
+    },
+    {
+      "id": "line-4",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 12.32,
+      "end": 13.9,
+      "words": [
+        {
+          "text": "But",
+          "start": 12.32,
+          "end": 12.44
+        },
+        {
+          "text": "then",
+          "start": 12.42,
+          "end": 12.56
+        },
+        {
+          "text": "you",
+          "start": 12.56,
+          "end": 12.72
+        },
+        {
+          "text": "learned",
+          "start": 12.72,
+          "end": 12.98
+        },
+        {
+          "text": "the",
+          "start": 12.98,
+          "end": 13.24
+        },
+        {
+          "text": "thing",
+          "start": 13.24,
+          "end": 13.62
+        },
+        {
+          "text": "you",
+          "start": 13.62,
+          "end": 13.9
+        }
+      ]
+    },
+    {
+      "id": "line-5",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 13.9,
+      "end": 16.44,
+      "words": [
+        {
+          "text": "thought",
+          "start": 13.9,
+          "end": 14.18
+        },
+        {
+          "text": "you",
+          "start": 14.18,
+          "end": 14.46
+        },
+        {
+          "text": "needed",
+          "start": 14.46,
+          "end": 14.8
+        },
+        {
+          "text": "is",
+          "start": 14.8,
+          "end": 15.2
+        },
+        {
+          "text": "less",
+          "start": 15.2,
+          "end": 15.48
+        },
+        {
+          "text": "important",
+          "start": 15.48,
+          "end": 15.94
+        },
+        {
+          "text": "to",
+          "start": 15.94,
+          "end": 16.44
+        }
+      ]
+    },
+    {
+      "id": "line-6",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 16.44,
+      "end": 22.42,
+      "words": [
+        {
+          "text": "you",
+          "start": 16.44,
+          "end": 16.88
+        },
+        {
+          "text": "as",
+          "start": 16.88,
+          "end": 17.66
+        },
+        {
+          "text": "this",
+          "start": 17.66,
+          "end": 18.04
+        },
+        {
+          "text": "instant",
+          "start": 18.04,
+          "end": 18.92
+        },
+        {
+          "text": "instead",
+          "start": 18.92,
+          "end": 20.72
+        },
+        {
+          "text": "of",
+          "start": 20.72,
+          "end": 22.18
+        },
+        {
+          "text": "seeking",
+          "start": 22.18,
+          "end": 22.42
+        }
+      ]
+    },
+    {
+      "id": "line-7",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 22.42,
+      "end": 24.14,
+      "words": [
+        {
+          "text": "one",
+          "start": 22.42,
+          "end": 23.1
+        },
+        {
+          "text": "thing",
+          "start": 23.1,
+          "end": 23.38
+        },
+        {
+          "text": "I",
+          "start": 23.38,
+          "end": 23.76
+        },
+        {
+          "text": "want.",
+          "start": 23.76,
+          "end": 24.14
+        }
+      ]
+    },
+    {
+      "id": "line-8",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 24.14,
+      "end": 28.16,
+      "words": [
+        {
+          "text": "I",
+          "start": 24.14,
+          "end": 25.04
+        },
+        {
+          "text": "can",
+          "start": 25.04,
+          "end": 25.28
+        },
+        {
+          "text": "see",
+          "start": 25.28,
+          "end": 25.6
+        },
+        {
+          "text": "things",
+          "start": 25.6,
+          "end": 26.14
+        },
+        {
+          "text": "from",
+          "start": 26.14,
+          "end": 26.58
+        },
+        {
+          "text": "another",
+          "start": 26.58,
+          "end": 27.6
+        },
+        {
+          "text": "point",
+          "start": 27.6,
+          "end": 28.16
+        }
+      ]
+    },
+    {
+      "id": "line-9",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 28.16,
+      "end": 30.6,
+      "words": [
+        {
+          "text": "of",
+          "start": 28.16,
+          "end": 28.68
+        },
+        {
+          "text": "view",
+          "start": 28.68,
+          "end": 29.28
+        },
+        {
+          "text": "Instead,",
+          "start": 29.28,
+          "end": 30.6
+        }
+      ]
+    },
+    {
+      "id": "line-10",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 31.2,
+      "end": 36.58,
+      "words": [
+        {
+          "text": "I",
+          "start": 31.2,
+          "end": 32.66
+        },
+        {
+          "text": "got",
+          "start": 32.66,
+          "end": 32.9
+        },
+        {
+          "text": "something",
+          "start": 32.9,
+          "end": 33.46
+        },
+        {
+          "text": "even",
+          "start": 33.46,
+          "end": 33.96
+        },
+        {
+          "text": "better",
+          "start": 33.96,
+          "end": 34.82
+        },
+        {
+          "text": "Better",
+          "start": 34.82,
+          "end": 35.84
+        },
+        {
+          "text": "than",
+          "start": 35.84,
+          "end": 36.58
+        }
+      ]
+    },
+    {
+      "id": "line-11",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 36.58,
+      "end": 39.36,
+      "words": [
+        {
+          "text": "there's",
+          "start": 36.58,
+          "end": 36.84
+        },
+        {
+          "text": "something",
+          "start": 36.84,
+          "end": 37.3
+        },
+        {
+          "text": "that",
+          "start": 37.3,
+          "end": 37.74
+        },
+        {
+          "text": "I",
+          "start": 37.74,
+          "end": 38.0
+        },
+        {
+          "text": "thought",
+          "start": 38.0,
+          "end": 38.28
+        },
+        {
+          "text": "I",
+          "start": 38.28,
+          "end": 38.78
+        },
+        {
+          "text": "knew",
+          "start": 38.78,
+          "end": 39.36
+        }
+      ]
+    },
+    {
+      "id": "line-12",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 49.06,
+      "end": 52.08,
+      "words": [
+        {
+          "text": "We",
+          "start": 49.06,
+          "end": 50.06
+        },
+        {
+          "text": "all",
+          "start": 50.06,
+          "end": 50.42
+        },
+        {
+          "text": "have",
+          "start": 50.42,
+          "end": 50.74
+        },
+        {
+          "text": "hopes",
+          "start": 50.74,
+          "end": 51.04
+        },
+        {
+          "text": "and",
+          "start": 51.04,
+          "end": 51.38
+        },
+        {
+          "text": "dreams",
+          "start": 51.38,
+          "end": 51.6
+        },
+        {
+          "text": "Any",
+          "start": 51.6,
+          "end": 52.08
+        }
+      ]
+    },
+    {
+      "id": "line-13",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 52.08,
+      "end": 53.86,
+      "words": [
+        {
+          "text": "tools",
+          "start": 52.08,
+          "end": 52.32
+        },
+        {
+          "text": "we",
+          "start": 52.32,
+          "end": 52.58
+        },
+        {
+          "text": "set",
+          "start": 52.58,
+          "end": 52.9
+        },
+        {
+          "text": "that",
+          "start": 52.9,
+          "end": 53.16
+        },
+        {
+          "text": "we",
+          "start": 53.16,
+          "end": 53.32
+        },
+        {
+          "text": "want",
+          "start": 53.32,
+          "end": 53.58
+        },
+        {
+          "text": "just",
+          "start": 53.58,
+          "end": 53.86
+        }
+      ]
+    },
+    {
+      "id": "line-14",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 53.86,
+      "end": 56.36,
+      "words": [
+        {
+          "text": "for",
+          "start": 53.86,
+          "end": 54.2
+        },
+        {
+          "text": "ourselves",
+          "start": 54.2,
+          "end": 55.1
+        },
+        {
+          "text": "But",
+          "start": 55.1,
+          "end": 55.6
+        },
+        {
+          "text": "when",
+          "start": 55.6,
+          "end": 55.76
+        },
+        {
+          "text": "we",
+          "start": 55.76,
+          "end": 55.88
+        },
+        {
+          "text": "get",
+          "start": 55.86,
+          "end": 56.06
+        },
+        {
+          "text": "in",
+          "start": 56.06,
+          "end": 56.36
+        }
+      ]
+    },
+    {
+      "id": "line-15",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 56.36,
+      "end": 58.64,
+      "words": [
+        {
+          "text": "set",
+          "start": 56.36,
+          "end": 56.66
+        },
+        {
+          "text": "sometimes",
+          "start": 56.66,
+          "end": 57.2
+        },
+        {
+          "text": "turns",
+          "start": 57.2,
+          "end": 57.6
+        },
+        {
+          "text": "out",
+          "start": 57.6,
+          "end": 57.84
+        },
+        {
+          "text": "to",
+          "start": 57.84,
+          "end": 58.06
+        },
+        {
+          "text": "be",
+          "start": 58.06,
+          "end": 58.26
+        },
+        {
+          "text": "better",
+          "start": 58.26,
+          "end": 58.64
+        }
+      ]
+    },
+    {
+      "id": "line-16",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 58.64,
+      "end": 63.38,
+      "words": [
+        {
+          "text": "for",
+          "start": 58.64,
+          "end": 58.96
+        },
+        {
+          "text": "everyone",
+          "start": 58.96,
+          "end": 59.42
+        },
+        {
+          "text": "else",
+          "start": 59.42,
+          "end": 60.16
+        },
+        {
+          "text": "Instead",
+          "start": 60.16,
+          "end": 60.92
+        },
+        {
+          "text": "of",
+          "start": 60.92,
+          "end": 62.82
+        },
+        {
+          "text": "seeing",
+          "start": 62.82,
+          "end": 63.1
+        },
+        {
+          "text": "the",
+          "start": 63.1,
+          "end": 63.38
+        }
+      ]
+    },
+    {
+      "id": "line-17",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 63.38,
+      "end": 66.24,
+      "words": [
+        {
+          "text": "one",
+          "start": 63.38,
+          "end": 63.78
+        },
+        {
+          "text": "thing",
+          "start": 63.78,
+          "end": 64.04
+        },
+        {
+          "text": "I",
+          "start": 64.04,
+          "end": 64.46
+        },
+        {
+          "text": "want",
+          "start": 64.46,
+          "end": 64.88
+        },
+        {
+          "text": "I",
+          "start": 64.88,
+          "end": 65.66
+        },
+        {
+          "text": "can",
+          "start": 65.66,
+          "end": 65.9
+        },
+        {
+          "text": "see",
+          "start": 65.9,
+          "end": 66.24
+        }
+      ]
+    },
+    {
+      "id": "line-18",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 66.24,
+      "end": 70.08,
+      "words": [
+        {
+          "text": "things",
+          "start": 66.24,
+          "end": 66.78
+        },
+        {
+          "text": "from",
+          "start": 66.78,
+          "end": 67.24
+        },
+        {
+          "text": "another",
+          "start": 67.24,
+          "end": 68.26
+        },
+        {
+          "text": "point",
+          "start": 68.26,
+          "end": 68.84
+        },
+        {
+          "text": "of",
+          "start": 68.84,
+          "end": 69.48
+        },
+        {
+          "text": "view",
+          "start": 69.48,
+          "end": 70.08
+        }
+      ]
+    },
+    {
+      "id": "line-19",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 70.6,
+      "end": 76.4,
+      "words": [
+        {
+          "text": "Instead",
+          "start": 70.6,
+          "end": 71.24
+        },
+        {
+          "text": "I",
+          "start": 71.24,
+          "end": 73.26
+        },
+        {
+          "text": "got",
+          "start": 73.26,
+          "end": 73.52
+        },
+        {
+          "text": "something",
+          "start": 73.52,
+          "end": 74.06
+        },
+        {
+          "text": "even",
+          "start": 74.06,
+          "end": 74.56
+        },
+        {
+          "text": "better",
+          "start": 74.56,
+          "end": 75.5
+        },
+        {
+          "text": "Better",
+          "start": 75.5,
+          "end": 76.4
+        }
+      ]
+    },
+    {
+      "id": "line-20",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 76.4,
+      "end": 79.44,
+      "words": [
+        {
+          "text": "than",
+          "start": 76.4,
+          "end": 77.22
+        },
+        {
+          "text": "the",
+          "start": 77.22,
+          "end": 77.4
+        },
+        {
+          "text": "something",
+          "start": 77.4,
+          "end": 77.8
+        },
+        {
+          "text": "that",
+          "start": 77.8,
+          "end": 78.44
+        },
+        {
+          "text": "I",
+          "start": 78.44,
+          "end": 78.66
+        },
+        {
+          "text": "thought",
+          "start": 78.66,
+          "end": 78.92
+        },
+        {
+          "text": "I",
+          "start": 78.92,
+          "end": 79.44
+        }
+      ]
+    },
+    {
+      "id": "line-21",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 79.44,
+      "end": 79.98,
+      "words": [
+        {
+          "text": "knew",
+          "start": 79.44,
+          "end": 79.98
+        }
+      ]
+    },
+    {
+      "id": "line-22",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 90.08,
+      "end": 92.62,
+      "words": [
+        {
+          "text": "We",
+          "start": 90.08,
+          "end": 90.72
+        },
+        {
+          "text": "all",
+          "start": 90.72,
+          "end": 91.1
+        },
+        {
+          "text": "have",
+          "start": 91.1,
+          "end": 91.36
+        },
+        {
+          "text": "hopes",
+          "start": 91.36,
+          "end": 91.68
+        },
+        {
+          "text": "and",
+          "start": 91.68,
+          "end": 92.02
+        },
+        {
+          "text": "dreams",
+          "start": 92.02,
+          "end": 92.28
+        },
+        {
+          "text": "that",
+          "start": 92.28,
+          "end": 92.62
+        }
+      ]
+    },
+    {
+      "id": "line-23",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 92.62,
+      "end": 94.26,
+      "words": [
+        {
+          "text": "he",
+          "start": 92.62,
+          "end": 92.74
+        },
+        {
+          "text": "pulls",
+          "start": 92.74,
+          "end": 92.96
+        },
+        {
+          "text": "he's",
+          "start": 92.96,
+          "end": 93.36
+        },
+        {
+          "text": "set",
+          "start": 93.36,
+          "end": 93.56
+        },
+        {
+          "text": "that",
+          "start": 93.56,
+          "end": 93.82
+        },
+        {
+          "text": "we",
+          "start": 93.82,
+          "end": 93.98
+        },
+        {
+          "text": "want",
+          "start": 93.98,
+          "end": 94.26
+        }
+      ]
+    },
+    {
+      "id": "line-24",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 94.26,
+      "end": 95.84,
+      "words": [
+        {
+          "text": "just",
+          "start": 94.26,
+          "end": 94.52
+        },
+        {
+          "text": "for",
+          "start": 94.52,
+          "end": 94.84
+        },
+        {
+          "text": "ourselves.",
+          "start": 94.84,
+          "end": 95.84
+        }
+      ]
+    },
+    {
+      "id": "line-25",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 96.16,
+      "end": 97.24,
+      "words": [
+        {
+          "text": "But",
+          "start": 96.16,
+          "end": 96.3
+        },
+        {
+          "text": "when",
+          "start": 96.3,
+          "end": 96.44
+        },
+        {
+          "text": "we",
+          "start": 96.44,
+          "end": 96.56
+        },
+        {
+          "text": "get",
+          "start": 96.54,
+          "end": 96.76
+        },
+        {
+          "text": "instead,",
+          "start": 96.76,
+          "end": 97.24
+        }
+      ]
+    },
+    {
+      "id": "line-26",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 97.8,
+      "end": 99.66,
+      "words": [
+        {
+          "text": "sometimes",
+          "start": 97.8,
+          "end": 97.98
+        },
+        {
+          "text": "turns",
+          "start": 97.98,
+          "end": 98.3
+        },
+        {
+          "text": "out",
+          "start": 98.3,
+          "end": 98.52
+        },
+        {
+          "text": "to",
+          "start": 98.52,
+          "end": 98.76
+        },
+        {
+          "text": "be",
+          "start": 98.76,
+          "end": 98.96
+        },
+        {
+          "text": "better",
+          "start": 98.96,
+          "end": 99.32
+        },
+        {
+          "text": "for",
+          "start": 99.32,
+          "end": 99.66
+        }
+      ]
+    },
+    {
+      "id": "line-27",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 99.66,
+      "end": 100.74,
+      "words": [
+        {
+          "text": "everyone",
+          "start": 99.66,
+          "end": 100.22
+        },
+        {
+          "text": "else.",
+          "start": 100.22,
+          "end": 100.74
+        }
+      ]
+    },
+    {
+      "id": "line-28",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 101.38,
+      "end": 105.26,
+      "words": [
+        {
+          "text": "Instead,",
+          "start": 101.38,
+          "end": 101.76
+        },
+        {
+          "text": "you",
+          "start": 101.76,
+          "end": 103.72
+        },
+        {
+          "text": "can",
+          "start": 103.72,
+          "end": 103.96
+        },
+        {
+          "text": "try",
+          "start": 103.96,
+          "end": 104.32
+        },
+        {
+          "text": "to",
+          "start": 104.32,
+          "end": 104.6
+        },
+        {
+          "text": "change",
+          "start": 104.6,
+          "end": 104.98
+        },
+        {
+          "text": "your",
+          "start": 104.98,
+          "end": 105.26
+        }
+      ]
+    },
+    {
+      "id": "line-29",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 105.26,
+      "end": 105.62,
+      "words": [
+        {
+          "text": "thinking.",
+          "start": 105.26,
+          "end": 105.62
+        }
+      ]
+    },
+    {
+      "id": "line-30",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 105.62,
+      "end": 107.88,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 105.62,
+          "end": 105.74
+        },
+        {
+          "text": "thinking",
+          "start": 105.7,
+          "end": 106.0
+        },
+        {
+          "text": "you",
+          "start": 106.0,
+          "end": 106.28
+        },
+        {
+          "text": "might",
+          "start": 106.28,
+          "end": 106.58
+        },
+        {
+          "text": "see",
+          "start": 106.58,
+          "end": 106.88
+        },
+        {
+          "text": "that",
+          "start": 106.88,
+          "end": 107.3
+        },
+        {
+          "text": "speed",
+          "start": 107.3,
+          "end": 107.88
+        }
+      ]
+    },
+    {
+      "id": "line-31",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 107.88,
+      "end": 111.84,
+      "words": [
+        {
+          "text": "isn't",
+          "start": 107.88,
+          "end": 108.82
+        },
+        {
+          "text": "all",
+          "start": 108.82,
+          "end": 109.18
+        },
+        {
+          "text": "that",
+          "start": 109.18,
+          "end": 109.76
+        },
+        {
+          "text": "you",
+          "start": 109.76,
+          "end": 110.08
+        },
+        {
+          "text": "need",
+          "start": 110.08,
+          "end": 110.8
+        },
+        {
+          "text": "instead",
+          "start": 110.8,
+          "end": 111.84
+        }
+      ]
+    },
+    {
+      "id": "line-32",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#4ade80",
+      "start": 116.2,
+      "end": 116.98,
+      "words": [
+        {
+          "text": "Instead",
+          "start": 116.2,
+          "end": 116.98
+        }
+      ]
+    }
+  ]
+}

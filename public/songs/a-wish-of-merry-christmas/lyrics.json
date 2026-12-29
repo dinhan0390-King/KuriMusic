@@ -1,0 +1,1462 @@
+{
+  "id": "a-wish-of-merry-christmas",
+  "title": "A Wish of Merry Christmas",
+  "subtitle": "Thomas & Friends: All Engines Go",
+  "videoUrl": "songs/a-wish-of-merry-christmas/video.mp4",
+  "posterUrl": "songs/a-wish-of-merry-christmas/poster.jpg",
+  "duration": 119.0,
+  "defaultCursor": "steam",
+  "lines": [
+    {
+      "id": "line-1",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 7.0,
+      "end": 9.58,
+      "words": [
+        {
+          "text": "Christmas",
+          "start": 7.0,
+          "end": 7.64
+        },
+        {
+          "text": "is",
+          "start": 7.64,
+          "end": 7.98
+        },
+        {
+          "text": "the",
+          "start": 7.98,
+          "end": 8.2
+        },
+        {
+          "text": "time",
+          "start": 8.2,
+          "end": 8.6
+        },
+        {
+          "text": "to",
+          "start": 8.6,
+          "end": 8.88
+        },
+        {
+          "text": "take",
+          "start": 8.88,
+          "end": 9.26
+        },
+        {
+          "text": "a",
+          "start": 9.26,
+          "end": 9.58
+        }
+      ]
+    },
+    {
+      "id": "line-2",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 9.58,
+      "end": 11.28,
+      "words": [
+        {
+          "text": "break",
+          "start": 9.58,
+          "end": 9.8
+        },
+        {
+          "text": "and",
+          "start": 9.8,
+          "end": 10.0
+        },
+        {
+          "text": "shine",
+          "start": 10.0,
+          "end": 10.22
+        },
+        {
+          "text": "your",
+          "start": 10.22,
+          "end": 10.48
+        },
+        {
+          "text": "light",
+          "start": 10.48,
+          "end": 10.74
+        },
+        {
+          "text": "with",
+          "start": 10.74,
+          "end": 10.94
+        },
+        {
+          "text": "holly",
+          "start": 10.94,
+          "end": 11.28
+        }
+      ]
+    },
+    {
+      "id": "line-3",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 11.28,
+      "end": 14.0,
+      "words": [
+        {
+          "text": "reads",
+          "start": 11.28,
+          "end": 11.58
+        },
+        {
+          "text": "and",
+          "start": 11.58,
+          "end": 11.84
+        },
+        {
+          "text": "Christmas",
+          "start": 11.84,
+          "end": 12.12
+        },
+        {
+          "text": "trees",
+          "start": 12.12,
+          "end": 12.5
+        },
+        {
+          "text": "and",
+          "start": 12.5,
+          "end": 12.76
+        },
+        {
+          "text": "candles",
+          "start": 12.76,
+          "end": 13.4
+        },
+        {
+          "text": "burning",
+          "start": 13.4,
+          "end": 14.0
+        }
+      ]
+    },
+    {
+      "id": "line-4",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 14.0,
+      "end": 14.94,
+      "words": [
+        {
+          "text": "bright",
+          "start": 14.0,
+          "end": 14.94
+        }
+      ]
+    },
+    {
+      "id": "line-5",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 15.66,
+      "end": 17.62,
+      "words": [
+        {
+          "text": "Gather",
+          "start": 15.66,
+          "end": 15.98
+        },
+        {
+          "text": "round,",
+          "start": 15.98,
+          "end": 16.52
+        },
+        {
+          "text": "gather",
+          "start": 16.76,
+          "end": 16.94
+        },
+        {
+          "text": "round,",
+          "start": 16.94,
+          "end": 17.62
+        }
+      ]
+    },
+    {
+      "id": "line-6",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 17.84,
+      "end": 19.9,
+      "words": [
+        {
+          "text": "joy",
+          "start": 17.84,
+          "end": 18.18
+        },
+        {
+          "text": "into",
+          "start": 18.18,
+          "end": 18.66
+        },
+        {
+          "text": "my",
+          "start": 18.66,
+          "end": 19.04
+        },
+        {
+          "text": "friends",
+          "start": 19.04,
+          "end": 19.34
+        },
+        {
+          "text": "are",
+          "start": 19.34,
+          "end": 19.54
+        },
+        {
+          "text": "found",
+          "start": 19.54,
+          "end": 19.9
+        }
+      ]
+    },
+    {
+      "id": "line-7",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 20.68,
+      "end": 23.78,
+      "words": [
+        {
+          "text": "With",
+          "start": 20.68,
+          "end": 21.32
+        },
+        {
+          "text": "a",
+          "start": 21.32,
+          "end": 21.52
+        },
+        {
+          "text": "wish",
+          "start": 21.52,
+          "end": 21.86
+        },
+        {
+          "text": "of",
+          "start": 21.86,
+          "end": 22.24
+        },
+        {
+          "text": "merry",
+          "start": 22.24,
+          "end": 22.48
+        },
+        {
+          "text": "Christmas",
+          "start": 22.48,
+          "end": 23.28
+        },
+        {
+          "text": "come",
+          "start": 23.28,
+          "end": 23.78
+        }
+      ]
+    },
+    {
+      "id": "line-8",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 23.78,
+      "end": 25.36,
+      "words": [
+        {
+          "text": "and",
+          "start": 23.78,
+          "end": 24.02
+        },
+        {
+          "text": "sing",
+          "start": 24.02,
+          "end": 24.24
+        },
+        {
+          "text": "this",
+          "start": 24.24,
+          "end": 24.5
+        },
+        {
+          "text": "happy",
+          "start": 24.5,
+          "end": 24.82
+        },
+        {
+          "text": "sound",
+          "start": 24.82,
+          "end": 25.36
+        }
+      ]
+    },
+    {
+      "id": "line-9",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 26.22,
+      "end": 28.24,
+      "words": [
+        {
+          "text": "Hey,",
+          "start": 26.22,
+          "end": 26.82
+        },
+        {
+          "text": "Fa",
+          "start": 27.24,
+          "end": 27.38
+        },
+        {
+          "text": "la",
+          "start": 27.38,
+          "end": 27.6
+        },
+        {
+          "text": "la",
+          "start": 27.6,
+          "end": 27.9
+        },
+        {
+          "text": "la",
+          "start": 27.9,
+          "end": 28.12
+        },
+        {
+          "text": "la.",
+          "start": 28.12,
+          "end": 28.24
+        }
+      ]
+    },
+    {
+      "id": "line-10",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 28.52,
+      "end": 28.76,
+      "words": [
+        {
+          "text": "Sing!",
+          "start": 28.52,
+          "end": 28.76
+        }
+      ]
+    },
+    {
+      "id": "line-11",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 29.86,
+      "end": 31.8,
+      "words": [
+        {
+          "text": "Hey,",
+          "start": 29.86,
+          "end": 30.46
+        },
+        {
+          "text": "Fa",
+          "start": 30.88,
+          "end": 31.0
+        },
+        {
+          "text": "la",
+          "start": 30.98,
+          "end": 31.2
+        },
+        {
+          "text": "la",
+          "start": 31.2,
+          "end": 31.32
+        },
+        {
+          "text": "la",
+          "start": 31.3,
+          "end": 31.5
+        },
+        {
+          "text": "la.",
+          "start": 31.5,
+          "end": 31.8
+        }
+      ]
+    },
+    {
+      "id": "line-12",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 32.54,
+      "end": 33.74,
+      "words": [
+        {
+          "text": "Decorate",
+          "start": 32.54,
+          "end": 33.14
+        },
+        {
+          "text": "the",
+          "start": 33.14,
+          "end": 33.48
+        },
+        {
+          "text": "tree,",
+          "start": 33.48,
+          "end": 33.74
+        }
+      ]
+    },
+    {
+      "id": "line-13",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 34.46,
+      "end": 35.68,
+      "words": [
+        {
+          "text": "hang",
+          "start": 34.46,
+          "end": 34.58
+        },
+        {
+          "text": "the",
+          "start": 34.52,
+          "end": 34.88
+        },
+        {
+          "text": "lights",
+          "start": 34.88,
+          "end": 35.14
+        },
+        {
+          "text": "with",
+          "start": 35.14,
+          "end": 35.3
+        },
+        {
+          "text": "care.",
+          "start": 35.3,
+          "end": 35.68
+        }
+      ]
+    },
+    {
+      "id": "line-14",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 35.88,
+      "end": 38.36,
+      "words": [
+        {
+          "text": "Put",
+          "start": 35.88,
+          "end": 36.0
+        },
+        {
+          "text": "the",
+          "start": 35.98,
+          "end": 36.18
+        },
+        {
+          "text": "brightest",
+          "start": 36.18,
+          "end": 36.62
+        },
+        {
+          "text": "light",
+          "start": 36.62,
+          "end": 37.2
+        },
+        {
+          "text": "on",
+          "start": 37.2,
+          "end": 37.84
+        },
+        {
+          "text": "this",
+          "start": 37.84,
+          "end": 38.0
+        },
+        {
+          "text": "Christmas",
+          "start": 38.0,
+          "end": 38.36
+        }
+      ]
+    },
+    {
+      "id": "line-15",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 38.36,
+      "end": 38.96,
+      "words": [
+        {
+          "text": "night.",
+          "start": 38.36,
+          "end": 38.96
+        }
+      ]
+    },
+    {
+      "id": "line-16",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 39.54,
+      "end": 41.7,
+      "words": [
+        {
+          "text": "He's",
+          "start": 39.54,
+          "end": 39.7
+        },
+        {
+          "text": "a",
+          "start": 39.7,
+          "end": 39.82
+        },
+        {
+          "text": "friendship",
+          "start": 39.8,
+          "end": 40.32
+        },
+        {
+          "text": "that",
+          "start": 40.32,
+          "end": 40.76
+        },
+        {
+          "text": "we'll",
+          "start": 40.76,
+          "end": 41.28
+        },
+        {
+          "text": "share.",
+          "start": 41.28,
+          "end": 41.7
+        }
+      ]
+    },
+    {
+      "id": "line-17",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 42.94,
+      "end": 44.54,
+      "words": [
+        {
+          "text": "Gather",
+          "start": 42.94,
+          "end": 43.18
+        },
+        {
+          "text": "round,",
+          "start": 43.18,
+          "end": 43.54
+        },
+        {
+          "text": "gather",
+          "start": 43.82,
+          "end": 43.94
+        },
+        {
+          "text": "round.",
+          "start": 43.94,
+          "end": 44.54
+        }
+      ]
+    },
+    {
+      "id": "line-18",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 45.0,
+      "end": 46.74,
+      "words": [
+        {
+          "text": "Joy",
+          "start": 45.0,
+          "end": 45.24
+        },
+        {
+          "text": "is",
+          "start": 45.24,
+          "end": 45.74
+        },
+        {
+          "text": "for",
+          "start": 45.74,
+          "end": 45.9
+        },
+        {
+          "text": "my",
+          "start": 45.9,
+          "end": 46.1
+        },
+        {
+          "text": "friends",
+          "start": 46.1,
+          "end": 46.36
+        },
+        {
+          "text": "around.",
+          "start": 46.36,
+          "end": 46.74
+        }
+      ]
+    },
+    {
+      "id": "line-19",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 48.02,
+      "end": 50.28,
+      "words": [
+        {
+          "text": "We",
+          "start": 48.02,
+          "end": 48.32
+        },
+        {
+          "text": "were",
+          "start": 48.32,
+          "end": 48.46
+        },
+        {
+          "text": "the",
+          "start": 48.46,
+          "end": 48.6
+        },
+        {
+          "text": "wish",
+          "start": 48.6,
+          "end": 48.84
+        },
+        {
+          "text": "of",
+          "start": 48.84,
+          "end": 49.24
+        },
+        {
+          "text": "Merry",
+          "start": 49.24,
+          "end": 49.5
+        },
+        {
+          "text": "Christmas.",
+          "start": 49.5,
+          "end": 50.28
+        }
+      ]
+    },
+    {
+      "id": "line-20",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 50.76,
+      "end": 52.32,
+      "words": [
+        {
+          "text": "Come",
+          "start": 50.76,
+          "end": 50.88
+        },
+        {
+          "text": "and",
+          "start": 50.82,
+          "end": 51.06
+        },
+        {
+          "text": "sing",
+          "start": 51.06,
+          "end": 51.28
+        },
+        {
+          "text": "this",
+          "start": 51.28,
+          "end": 51.5
+        },
+        {
+          "text": "happy",
+          "start": 51.5,
+          "end": 51.86
+        },
+        {
+          "text": "sound.",
+          "start": 51.86,
+          "end": 52.32
+        }
+      ]
+    },
+    {
+      "id": "line-21",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 53.36,
+      "end": 55.32,
+      "words": [
+        {
+          "text": "Hey,",
+          "start": 53.36,
+          "end": 53.88
+        },
+        {
+          "text": "bah",
+          "start": 54.32,
+          "end": 54.48
+        },
+        {
+          "text": "la",
+          "start": 54.48,
+          "end": 54.68
+        },
+        {
+          "text": "la",
+          "start": 54.68,
+          "end": 54.96
+        },
+        {
+          "text": "la",
+          "start": 54.96,
+          "end": 55.2
+        },
+        {
+          "text": "la.",
+          "start": 55.2,
+          "end": 55.32
+        }
+      ]
+    },
+    {
+      "id": "line-22",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 55.56,
+      "end": 57.4,
+      "words": [
+        {
+          "text": "See,",
+          "start": 55.56,
+          "end": 55.78
+        },
+        {
+          "text": "hey,",
+          "start": 56.2,
+          "end": 57.4
+        }
+      ]
+    },
+    {
+      "id": "line-23",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 57.92,
+      "end": 58.86,
+      "words": [
+        {
+          "text": "bah",
+          "start": 57.92,
+          "end": 58.08
+        },
+        {
+          "text": "la",
+          "start": 58.08,
+          "end": 58.24
+        },
+        {
+          "text": "la",
+          "start": 58.24,
+          "end": 58.42
+        },
+        {
+          "text": "la",
+          "start": 58.42,
+          "end": 58.62
+        },
+        {
+          "text": "la.",
+          "start": 58.62,
+          "end": 58.86
+        }
+      ]
+    },
+    {
+      "id": "line-24",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 69.62,
+      "end": 71.58,
+      "words": [
+        {
+          "text": "Gather",
+          "start": 69.62,
+          "end": 70.14
+        },
+        {
+          "text": "round,",
+          "start": 70.14,
+          "end": 70.62
+        },
+        {
+          "text": "gather",
+          "start": 70.84,
+          "end": 70.96
+        },
+        {
+          "text": "round.",
+          "start": 70.96,
+          "end": 71.58
+        }
+      ]
+    },
+    {
+      "id": "line-25",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 72.0,
+      "end": 74.06,
+      "words": [
+        {
+          "text": "Joy",
+          "start": 72.0,
+          "end": 72.32
+        },
+        {
+          "text": "is",
+          "start": 72.32,
+          "end": 72.78
+        },
+        {
+          "text": "where",
+          "start": 72.78,
+          "end": 72.94
+        },
+        {
+          "text": "my",
+          "start": 72.94,
+          "end": 73.18
+        },
+        {
+          "text": "friends",
+          "start": 73.18,
+          "end": 73.42
+        },
+        {
+          "text": "are",
+          "start": 73.42,
+          "end": 73.66
+        },
+        {
+          "text": "found.",
+          "start": 73.66,
+          "end": 74.06
+        }
+      ]
+    },
+    {
+      "id": "line-26",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 75.14,
+      "end": 75.92,
+      "words": [
+        {
+          "text": "With",
+          "start": 75.14,
+          "end": 75.4
+        },
+        {
+          "text": "a",
+          "start": 75.4,
+          "end": 75.66
+        },
+        {
+          "text": "wish,",
+          "start": 75.66,
+          "end": 75.92
+        }
+      ]
+    },
+    {
+      "id": "line-27",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 76.28,
+      "end": 77.28,
+      "words": [
+        {
+          "text": "she'll",
+          "start": 76.28,
+          "end": 76.4
+        },
+        {
+          "text": "marry",
+          "start": 76.36,
+          "end": 76.62
+        },
+        {
+          "text": "Christmas.",
+          "start": 76.62,
+          "end": 77.28
+        }
+      ]
+    },
+    {
+      "id": "line-28",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 77.86,
+      "end": 79.4,
+      "words": [
+        {
+          "text": "Come",
+          "start": 77.86,
+          "end": 77.98
+        },
+        {
+          "text": "and",
+          "start": 77.92,
+          "end": 78.12
+        },
+        {
+          "text": "sing",
+          "start": 78.12,
+          "end": 78.36
+        },
+        {
+          "text": "this",
+          "start": 78.36,
+          "end": 78.58
+        },
+        {
+          "text": "happy",
+          "start": 78.58,
+          "end": 78.94
+        },
+        {
+          "text": "town.",
+          "start": 78.94,
+          "end": 79.4
+        }
+      ]
+    },
+    {
+      "id": "line-29",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 80.5,
+      "end": 81.82,
+      "words": [
+        {
+          "text": "Hey,",
+          "start": 80.5,
+          "end": 80.94
+        },
+        {
+          "text": "bah,",
+          "start": 81.38,
+          "end": 81.56
+        },
+        {
+          "text": "la,",
+          "start": 81.7,
+          "end": 81.82
+        }
+      ]
+    },
+    {
+      "id": "line-30",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 82.06,
+      "end": 82.46,
+      "words": [
+        {
+          "text": "la,",
+          "start": 82.06,
+          "end": 82.18
+        },
+        {
+          "text": "la,",
+          "start": 82.12,
+          "end": 82.26
+        },
+        {
+          "text": "la,",
+          "start": 82.26,
+          "end": 82.46
+        }
+      ]
+    },
+    {
+      "id": "line-31",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 82.7,
+      "end": 82.84,
+      "words": [
+        {
+          "text": "sing!",
+          "start": 82.7,
+          "end": 82.84
+        }
+      ]
+    },
+    {
+      "id": "line-32",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 84.04,
+      "end": 84.48,
+      "words": [
+        {
+          "text": "Hey,",
+          "start": 84.04,
+          "end": 84.48
+        }
+      ]
+    },
+    {
+      "id": "line-33",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 85.02,
+      "end": 85.58,
+      "words": [
+        {
+          "text": "bah,",
+          "start": 85.02,
+          "end": 85.18
+        },
+        {
+          "text": "la,",
+          "start": 85.28,
+          "end": 85.4
+        },
+        {
+          "text": "la,",
+          "start": 85.38,
+          "end": 85.58
+        }
+      ]
+    },
+    {
+      "id": "line-34",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 85.68,
+      "end": 86.84,
+      "words": [
+        {
+          "text": "la,",
+          "start": 85.68,
+          "end": 85.9
+        },
+        {
+          "text": "la!",
+          "start": 85.9,
+          "end": 86.84
+        }
+      ]
+    },
+    {
+      "id": "line-35",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 89.58,
+      "end": 91.42,
+      "words": [
+        {
+          "text": "Gather",
+          "start": 89.58,
+          "end": 90.02
+        },
+        {
+          "text": "round,",
+          "start": 90.02,
+          "end": 90.42
+        },
+        {
+          "text": "gather",
+          "start": 90.7,
+          "end": 90.82
+        },
+        {
+          "text": "round,",
+          "start": 90.8,
+          "end": 91.42
+        }
+      ]
+    },
+    {
+      "id": "line-36",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 91.84,
+      "end": 93.98,
+      "words": [
+        {
+          "text": "Joy",
+          "start": 91.84,
+          "end": 92.1
+        },
+        {
+          "text": "is",
+          "start": 92.1,
+          "end": 92.64
+        },
+        {
+          "text": "where",
+          "start": 92.64,
+          "end": 92.78
+        },
+        {
+          "text": "my",
+          "start": 92.78,
+          "end": 92.98
+        },
+        {
+          "text": "friends",
+          "start": 92.98,
+          "end": 93.28
+        },
+        {
+          "text": "are",
+          "start": 93.28,
+          "end": 93.48
+        },
+        {
+          "text": "found.",
+          "start": 93.48,
+          "end": 93.98
+        }
+      ]
+    },
+    {
+      "id": "line-37",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 94.92,
+      "end": 97.18,
+      "words": [
+        {
+          "text": "With",
+          "start": 94.92,
+          "end": 95.28
+        },
+        {
+          "text": "a",
+          "start": 95.28,
+          "end": 95.52
+        },
+        {
+          "text": "wish",
+          "start": 95.52,
+          "end": 95.76
+        },
+        {
+          "text": "and",
+          "start": 95.76,
+          "end": 96.14
+        },
+        {
+          "text": "a",
+          "start": 96.14,
+          "end": 96.36
+        },
+        {
+          "text": "merry",
+          "start": 96.36,
+          "end": 96.54
+        },
+        {
+          "text": "Christmas,",
+          "start": 96.54,
+          "end": 97.18
+        }
+      ]
+    },
+    {
+      "id": "line-38",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 97.7,
+      "end": 99.12,
+      "words": [
+        {
+          "text": "Po",
+          "start": 97.7,
+          "end": 97.82
+        },
+        {
+          "text": "and",
+          "start": 97.76,
+          "end": 97.98
+        },
+        {
+          "text": "sing",
+          "start": 97.98,
+          "end": 98.18
+        },
+        {
+          "text": "these",
+          "start": 98.18,
+          "end": 98.42
+        },
+        {
+          "text": "happy",
+          "start": 98.42,
+          "end": 98.8
+        },
+        {
+          "text": "sounds.",
+          "start": 98.8,
+          "end": 99.12
+        }
+      ]
+    },
+    {
+      "id": "line-39",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 100.32,
+      "end": 100.76,
+      "words": [
+        {
+          "text": "Hey,",
+          "start": 100.32,
+          "end": 100.76
+        }
+      ]
+    },
+    {
+      "id": "line-40",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 101.24,
+      "end": 101.82,
+      "words": [
+        {
+          "text": "bah,",
+          "start": 101.24,
+          "end": 101.38
+        },
+        {
+          "text": "la,",
+          "start": 101.52,
+          "end": 101.64
+        },
+        {
+          "text": "la,",
+          "start": 101.7,
+          "end": 101.82
+        }
+      ]
+    },
+    {
+      "id": "line-41",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 101.92,
+      "end": 102.68,
+      "words": [
+        {
+          "text": "la,",
+          "start": 101.92,
+          "end": 102.04
+        },
+        {
+          "text": "la,",
+          "start": 102.14,
+          "end": 102.3
+        },
+        {
+          "text": "sing!",
+          "start": 102.56,
+          "end": 102.68
+        }
+      ]
+    },
+    {
+      "id": "line-42",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 103.9,
+      "end": 104.34,
+      "words": [
+        {
+          "text": "Hey,",
+          "start": 103.9,
+          "end": 104.34
+        }
+      ]
+    },
+    {
+      "id": "line-43",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 104.8,
+      "end": 105.4,
+      "words": [
+        {
+          "text": "bah,",
+          "start": 104.8,
+          "end": 104.98
+        },
+        {
+          "text": "la,",
+          "start": 105.14,
+          "end": 105.26
+        },
+        {
+          "text": "la,",
+          "start": 105.28,
+          "end": 105.4
+        }
+      ]
+    },
+    {
+      "id": "line-44",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 105.52,
+      "end": 105.96,
+      "words": [
+        {
+          "text": "la,",
+          "start": 105.52,
+          "end": 105.7
+        },
+        {
+          "text": "la!",
+          "start": 105.7,
+          "end": 105.96
+        }
+      ]
+    },
+    {
+      "id": "line-45",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 110.96,
+      "end": 111.56,
+      "words": [
+        {
+          "text": "Hey!",
+          "start": 110.96,
+          "end": 111.56
+        }
+      ]
+    },
+    {
+      "id": "line-46",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 112.04,
+      "end": 113.26,
+      "words": [
+        {
+          "text": "Fa",
+          "start": 112.04,
+          "end": 112.16
+        },
+        {
+          "text": "-la",
+          "start": 112.12,
+          "end": 112.38
+        },
+        {
+          "text": "-la",
+          "start": 112.38,
+          "end": 112.7
+        },
+        {
+          "text": "-la",
+          "start": 112.7,
+          "end": 113.0
+        },
+        {
+          "text": "-la",
+          "start": 113.0,
+          "end": 113.14
+        },
+        {
+          "text": "-la!",
+          "start": 113.14,
+          "end": 113.26
+        }
+      ]
+    },
+    {
+      "id": "line-47",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 113.3,
+      "end": 113.5,
+      "words": [
+        {
+          "text": "See!",
+          "start": 113.3,
+          "end": 113.5
+        }
+      ]
+    },
+    {
+      "id": "line-48",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 114.48,
+      "end": 115.08,
+      "words": [
+        {
+          "text": "Hey!",
+          "start": 114.48,
+          "end": 115.08
+        }
+      ]
+    },
+    {
+      "id": "line-49",
+      "speaker": "Thomas & Friends",
+      "speakerColor": "#fb923c",
+      "start": 115.66,
+      "end": 116.8,
+      "words": [
+        {
+          "text": "Fa",
+          "start": 115.66,
+          "end": 115.78
+        },
+        {
+          "text": "-la",
+          "start": 115.76,
+          "end": 115.98
+        },
+        {
+          "text": "-la",
+          "start": 115.98,
+          "end": 116.18
+        },
+        {
+          "text": "-la",
+          "start": 116.18,
+          "end": 116.5
+        },
+        {
+          "text": "-la!",
+          "start": 116.5,
+          "end": 116.8
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 import React, { useMemo, useRef, useState } from 'react';
-import { Moon, Music, Play, Plus, Search, SlidersHorizontal, Upload, X } from 'lucide-react';
+import { Moon, Music, Play, Plus, Search, Shuffle, SlidersHorizontal, Upload, X } from 'lucide-react';
 import type { SongData } from '../types/song';
 import { formatTime, hasLyricsOverride, parsePlainLyricsToLines } from '../data/songs';
 import { KuriMusicLogo } from './CursorIcon';
@@ -86,26 +86,41 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
 
       <div className="library-scroll">
         {songs.length > 6 && (
-          <div className="search-box">
-            <Search size={16} className="search-icon" aria-hidden="true" />
-            <input
-              type="text"
-              className="search-input"
-              placeholder="Tìm bài hát..."
-              value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
-              aria-label="Tìm bài hát"
-            />
-            {searchQuery && (
-              <button
-                type="button"
-                className="search-clear"
-                onClick={() => setSearchQuery('')}
-                aria-label="Xóa tìm kiếm"
-              >
-                <X size={15} />
-              </button>
-            )}
+          <div className="search-toolbar">
+            <div className="search-box">
+              <Search size={16} className="search-icon" aria-hidden="true" />
+              <input
+                type="text"
+                className="search-input"
+                placeholder="Tìm bài hát..."
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                aria-label="Tìm bài hát"
+              />
+              {searchQuery && (
+                <button
+                  type="button"
+                  className="search-clear"
+                  onClick={() => setSearchQuery('')}
+                  aria-label="Xóa tìm kiếm"
+                >
+                  <X size={15} />
+                </button>
+              )}
+            </div>
+            <button
+              type="button"
+              className="btn-shuffle"
+              onClick={() => {
+                const pool = filteredSongs.length > 0 ? filteredSongs : songs;
+                const pick = pool[Math.floor(Math.random() * pool.length)];
+                if (pick) onPlaySong(pick);
+              }}
+              title="Phát ngẫu nhiên 1 bài"
+            >
+              <Shuffle size={15} />
+              <span>Ngẫu nhiên</span>
+            </button>
           </div>
         )}
 
