@@ -86,6 +86,7 @@ export const PlayerScreen: React.FC<PlayerScreenProps> = ({
   const [chromeVisible, setChromeVisible] = useState<boolean>(true);
   const [isFullscreen, setIsFullscreen] = useState<boolean>(false);
   const [transitionToast, setTransitionToast] = useState<{ seq: number; title: string } | null>(null);
+  const [videoError, setVideoError] = useState<string | null>(null);
   const toastSeqRef = useRef<number>(0);
 
   playbackRateRef.current = playbackRate;
@@ -164,6 +165,7 @@ export const PlayerScreen: React.FC<PlayerScreenProps> = ({
     setDuration(song.duration || 0);
     setCursorMode(song.defaultCursor || 'steam');
     setChromeVisible(true);
+    setVideoError(null);
 
     if (isSongSwitch) {
       if (toastTimerRef.current !== null) {
@@ -398,13 +400,21 @@ export const PlayerScreen: React.FC<PlayerScreenProps> = ({
               const dur = e.currentTarget.duration;
               if (Number.isFinite(dur) && dur > 0) setDuration(dur);
             }}
-            onLoadedData={tryAutoPlay}
+            onLoadedData={() => {
+              setVideoError(null);
+              tryAutoPlay();
+            }}
             onCanPlay={tryAutoPlay}
             onPlay={() => {
+              setVideoError(null);
               wantAutoPlayRef.current = false;
               setIsPlaying(true);
             }}
             onPause={() => setIsPlaying(false)}
+            onError={() => {
+              setIsPlaying(false);
+              setVideoError('Không phát được video bài này. Vui lòng thử lại hoặc chuyển bài tiếp.');
+            }}
             onEnded={() => {
               setIsPlaying(false);
               if (playMode !== 'repeat-one' && totalSongs > 1) {
@@ -416,7 +426,7 @@ export const PlayerScreen: React.FC<PlayerScreenProps> = ({
           />
 
           <div className="video-tap-overlay" onClick={handleStageTap}>
-            {!isPlaying && (
+            {!isPlaying && !videoError && (
               <button
                 type="button"
                 className="video-big-play"
@@ -430,6 +440,45 @@ export const PlayerScreen: React.FC<PlayerScreenProps> = ({
               </button>
             )}
           </div>
+
+          {videoError && (
+            <div className="video-error-overlay" onClick={(e) => e.stopPropagation()} role="alert">
+              <div className="video-error-card">
+                <div className="video-error-title">Không phát được video</div>
+                <div className="video-error-desc">{videoError}</div>
+                <div className="video-error-actions">
+                  <button
+                    type="button"
+                    className="video-error-btn primary"
+                    onClick={() => {
+                      setVideoError(null);
+                      wantAutoPlayRef.current = true;
+                      const v = videoRef.current;
+                      if (v) {
+                        v.load();
+                        v.play().catch(() => {});
+                      }
+                    }}
+                  >
+                    Thử lại
+                  </button>
+                  {totalSongs > 1 && (
+                    <button
+                      type="button"
+                      className="video-error-btn"
+                      onClick={() => {
+                        setVideoError(null);
+                        wantAutoPlayRef.current = true;
+                        onNextSong();
+                      }}
+                    >
+                      Bài tiếp
+                    </button>
+                  )}
+                </div>
+              </div>
+            </div>
+          )}
 
           {!isLandscape && (
             <button
