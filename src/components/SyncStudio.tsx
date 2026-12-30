@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ChevronLeft, Download, Pause, Play, RotateCcw, Save } from 'lucide-react';
 import type { LyricLine, SongData } from '../types/song';
 import { exportLyricsJson, formatTime } from '../data/songs';
@@ -16,6 +16,13 @@ interface FlatWordRef {
   text: string;
 }
 
+function cloneLines(lines: LyricLine[]): LyricLine[] {
+  return lines.map((l) => ({
+    ...l,
+    words: l.words.map((w) => ({ ...w })),
+  }));
+}
+
 export const SyncStudio: React.FC<SyncStudioProps> = ({
   song,
   onSaveLines,
@@ -24,12 +31,40 @@ export const SyncStudio: React.FC<SyncStudioProps> = ({
 }) => {
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const chipRefs = useRef<(HTMLSpanElement | null)[]>([]);
-  const [draftLines, setDraftLines] = useState<LyricLine[]>(() =>
-    JSON.parse(JSON.stringify(song.lines)) as LyricLine[],
-  );
+  const noticeTimerRef = useRef<number | null>(null);
+  const tapNextWordRef = useRef<() => void>(() => {});
+
+  const [draftLines, setDraftLines] = useState<LyricLine[]>(() => cloneLines(song.lines));
   const [cursorIdx, setCursorIdx] = useState(0);
   const [isPlaying, setIsPlaying] = useState(false);
   const [savedNotice, setSavedNotice] = useState<string | null>(null);
+
+  const showNotice = useCallback((msg: string) => {
+    if (noticeTimerRef.current !== null) {
+      window.clearTimeout(noticeTimerRef.current);
+    }
+    setSavedNotice(msg);
+    noticeTimerRef.current = window.setTimeout(() => {
+      setSavedNotice(null);
+      noticeTimerRef.current = null;
+    }, 2000);
+  }, []);
+
+  useEffect(() => {
+    return () => {
+      if (noticeTimerRef.current !== null) {
+        window.clearTimeout(noticeTimerRef.current);
+      }
+    };
+  }, []);
+
+  // Reset draft if song changes while SyncStudio stays mounted
+  useEffect(() => {
+    setDraftLines(cloneLines(song.lines));
+    setCursorIdx(0);
+    setSavedNotice(null);
+    chipRefs.current = [];
+  }, [song.id, song.lines]);
 
   const flatWords = useMemo<FlatWordRef[]>(() => {
     const out: FlatWordRef[] = [];
@@ -41,40 +76,51 @@ export const SyncStudio: React.FC<SyncStudioProps> = ({
     return out;
   }, [draftLines]);
 
-  const tapNextWord = () => {
+  const tapNextWord = useCallback(() => {
     const v = videoRef.current;
     if (!v || cursorIdx >= flatWords.length) return;
     const now = Number(v.currentTime.toFixed(3));
     const target = flatWords[cursorIdx];
 
     setDraftLines((prev) => {
-      const next = JSON.parse(JSON.stringify(prev)) as LyricLine[];
-      const line = next[target.lineIdx];
-      line.words[target.wordIdx].start = now;
-      line.words[target.wordIdx].end = Number((now + 0.45).toFixed(3));
+      const next = prev.slice();
+      const currLineOrig = next[target.lineIdx];
+      const currWords = currLineOrig.words.map((w) => ({ ...w }));
+      currWords[target.wordIdx].start = now;
+      currWords[target.wordIdx].end = Number((now + 0.45).toFixed(3));
+      const updatedCurrLine: LyricLine = {
+        ...currLineOrig,
+        words: currWords,
+        start: currWords[0].start,
+        end: currWords[currWords.length - 1].end,
+      };
+      next[target.lineIdx] = updatedCurrLine;
 
-      // Adjust previous word's end cleanly
       if (cursorIdx > 0) {
         const prevRef = flatWords[cursorIdx - 1];
-        const prevWord = next[prevRef.lineIdx].words[prevRef.wordIdx];
-        if (now > prevWord.start + 0.08) {
+        const prevLine = next[prevRef.lineIdx];
+        const prevWords =
+          prevRef.lineIdx === target.lineIdx
+            ? updatedCurrLine.words
+            : prevLine.words.map((w) => ({ ...w }));
+        const prevWord = prevWords[prevRef.wordIdx];
+        if (now > prevWord.start + 0.05) {
           prevWord.end = Number(Math.min(prevWord.start + 1.2, now).toFixed(3));
         }
-      }
-
-      // Refresh line bounds
-      line.start = line.words[0].start;
-      line.end = line.words[line.words.length - 1].end;
-      if (cursorIdx > 0) {
-        const prevLine = next[flatWords[cursorIdx - 1].lineIdx];
-        prevLine.start = prevLine.words[0].start;
-        prevLine.end = prevLine.words[prevLine.words.length - 1].end;
+        next[prevRef.lineIdx] = {
+          ...prevLine,
+          words: prevWords,
+          start: prevWords[0].start,
+          end: prevWords[prevWords.length - 1].end,
+        };
       }
       return next;
     });
 
     setCursorIdx((i) => Math.min(flatWords.length, i + 1));
-  };
+  }, [cursorIdx, flatWords]);
+
+  tapNextWordRef.current = tapNextWord;
 
   useEffect(() => {
     const el = chipRefs.current[cursorIdx];
@@ -83,14 +129,24 @@ export const SyncStudio: React.FC<SyncStudioProps> = ({
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
+      if (e.repeat) return;
+      const t = e.target;
+      if (
+        t instanceof HTMLInputElement ||
+        t instanceof HTMLTextAreaElement ||
+        t instanceof HTMLButtonElement ||
+        t instanceof HTMLSelectElement
+      ) {
+        return;
+      }
       if (e.code === 'Space') {
         e.preventDefault();
-        tapNextWord();
+        tapNextWordRef.current();
       }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  });
+  }, []);
 
   const handleTogglePlay = () => {
     const v = videoRef.current;
@@ -101,8 +157,7 @@ export const SyncStudio: React.FC<SyncStudioProps> = ({
 
   const handleSave = () => {
     onSaveLines(draftLines);
-    setSavedNotice('Đã lưu nhịp mới!');
-    setTimeout(() => setSavedNotice(null), 1800);
+    showNotice('Đã lưu nhịp mới!');
   };
 
   const handleRestartSync = () => {
@@ -208,10 +263,14 @@ export const SyncStudio: React.FC<SyncStudioProps> = ({
             type="button"
             className="sync-action-btn"
             onClick={async () => {
-              const fresh = await onResetLines();
-              setDraftLines(JSON.parse(JSON.stringify(fresh)) as LyricLine[]);
-              setCursorIdx(0);
-              setSavedNotice('Đã khôi phục mặc định');
+              try {
+                const fresh = await onResetLines();
+                setDraftLines(cloneLines(fresh));
+                setCursorIdx(0);
+                showNotice('Đã khôi phục mặc định');
+              } catch {
+                showNotice('Không thể khôi phục mặc định');
+              }
             }}
           >
             <span>Mặc định</span>

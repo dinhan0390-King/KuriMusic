@@ -105,8 +105,52 @@ jobs:
             console.log('Asset verification PASSED: all ' + cat.length + ' catalog songs are complete.');
           "
 
+      - name: Write bundled OTA version metadata
+        run: |
+          VERSION="${{ steps.meta.outputs.version }}"
+          SHORT_SHA="${GITHUB_SHA::7}"
+          BUILD_TIME=$(date -u +"%Y-%m-%dT%H:%M:%SZ")
+          printf '{"version":"%s","commit":"%s","buildTime":"%s"}\n' "$VERSION" "$SHORT_SHA" "$BUILD_TIME" > public/ota-version.json
+          cat public/ota-version.json
+
       - name: Build web app
         run: npm run build
+
+      - name: Build lightweight OTA bundle (no MP4 videos)
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, zipfile
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          dist = Path("dist")
+          out_zip = Path("ota-bundle.zip")
+          count = 0
+          with zipfile.ZipFile(out_zip, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=6) as zf:
+              for p in sorted(dist.rglob("*")):
+                  if not p.is_file():
+                      continue
+                  if p.suffix.lower() == ".mp4":
+                      continue
+                  rel = p.relative_to(dist).as_posix()
+                  zf.write(p, arcname=rel)
+                  count += 1
+
+          with zipfile.ZipFile(out_zip) as zf:
+              names = set(zf.namelist())
+              assert "index.html" in names, "Missing index.html in ota-bundle.zip"
+              assert "songs/catalog.json" in names, "Missing songs/catalog.json in ota-bundle.zip"
+              assert not any(n.endswith(".mp4") for n in names), "Unexpected MP4 in ota-bundle.zip"
+
+          sha = hashlib.sha256(out_zip.read_bytes()).hexdigest()
+          meta = json.loads((dist / "ota-version.json").read_text("utf-8"))
+          meta["zipSha256"] = sha
+          meta["bundleSize"] = out_zip.stat().st_size
+          meta["fileCount"] = count
+          meta["buildTime"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+          Path("ota-version.json").write_text(json.dumps(meta, indent=2) + "\n", encoding="utf-8")
+          print(f"OTA bundle ready: {count} files, {out_zip.stat().st_size:,} bytes, sha256={sha}")
+          PY
 
       - name: Sync Capacitor Android
         run: npx cap sync android
@@ -151,17 +195,17 @@ jobs:
           path: KuriMusic.apk
           if-no-files-found: error
 
-      - name: Publish APK to GitHub Release (latest)
+      - name: Publish APK & OTA bundle to GitHub Release (latest)
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           VERSION="${{ steps.meta.outputs.version }}"
           SONG_COUNT=$(node -e "console.log(require('./public/songs/catalog.json').length)")
-          NOTES="Tải trực tiếp file **KuriMusic.apk** bên dưới để cài trên điện thoại Android (đã tích hợp sẵn ${SONG_COUNT} bài hát HD >= 720p, hỗ trợ tua HTTP Range chuẩn trên WebView & tự chuyển bài). Commit: ${GITHUB_SHA::7}."
+          NOTES="Tải trực tiếp file **KuriMusic.apk** bên dưới để cài trên điện thoại Android (đã tích hợp sẵn ${SONG_COUNT} bài hát HD >= 720p, hỗ trợ tua HTTP Range chuẩn trên WebView, tự chuyển bài, và **tự động cập nhật OTA** từ v2.3.0 trở đi — chỉ tải gói ~5 MB trong app, không cần tải lại APK 978 MB). Commit: ${GITHUB_SHA::7}."
           if gh release view latest >/dev/null 2>&1; then
             uploaded=false
             for attempt in 1 2 3; do
-              if gh release upload latest KuriMusic.apk --clobber; then
+              if gh release upload latest KuriMusic.apk ota-bundle.zip ota-version.json --clobber; then
                 uploaded=true
                 break
               fi
@@ -169,15 +213,15 @@ jobs:
               if [ "$attempt" -lt 3 ]; then sleep 5; fi
             done
             if [ "$uploaded" != "true" ]; then
-              echo "::error::Failed to upload KuriMusic.apk to release 'latest' after 3 attempts."
+              echo "::error::Failed to upload release assets to 'latest' after 3 attempts."
               exit 1
             fi
             gh release edit latest \
-              --title "KuriMusic v${VERSION} (${SONG_COUNT} HD Songs)" \
+              --title "KuriMusic v${VERSION} (${SONG_COUNT} HD Songs + Auto-Update OTA)" \
               --notes "$NOTES"
           else
-            gh release create latest KuriMusic.apk \
-              --title "KuriMusic v${VERSION} (${SONG_COUNT} HD Songs)" \
+            gh release create latest KuriMusic.apk ota-bundle.zip ota-version.json \
+              --title "KuriMusic v${VERSION} (${SONG_COUNT} HD Songs + Auto-Update OTA)" \
               --notes "$NOTES" \
               --latest
           fi

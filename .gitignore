@@ -19,5 +19,6 @@ android/app/src/main/assets/capacitor.config.json
 android/app/src/main/assets/capacitor.plugins.json
 public/songs/*/video_tmp.mp4
 public/songs/*/video.mp4
+public/ota-version.json
 __pycache__/
 *.pyc

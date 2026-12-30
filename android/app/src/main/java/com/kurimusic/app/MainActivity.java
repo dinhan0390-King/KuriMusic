@@ -17,6 +17,8 @@ import com.getcapacitor.Bridge;
 import com.getcapacitor.BridgeActivity;
 import com.getcapacitor.BridgeWebViewClient;
 import java.io.ByteArrayInputStream;
+import java.io.File;
+import java.io.FileInputStream;
 import java.io.IOException;
 import java.io.InputStream;
 import java.util.HashMap;
@@ -24,6 +26,8 @@ import java.util.Locale;
 import java.util.Map;
 
 public class MainActivity extends BridgeActivity {
+
+    private OtaUpdater otaUpdater;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -39,14 +43,26 @@ public class MainActivity extends BridgeActivity {
         }
 
         if (this.bridge != null) {
-            this.bridge.setWebViewClient(new RangeAwareWebViewClient(this.bridge));
+            this.otaUpdater = new OtaUpdater(this, this.bridge);
+            this.bridge.setWebViewClient(new RangeAwareWebViewClient(this.bridge, this.otaUpdater));
             if (this.bridge.getWebView() != null) {
                 WebSettings settings = this.bridge.getWebView().getSettings();
                 settings.setMediaPlaybackRequiresUserGesture(false);
+                this.bridge.getWebView().addJavascriptInterface(this.otaUpdater, "KuriOta");
             }
+            this.otaUpdater.scheduleStartupCheck();
         }
 
         applyImmersiveFullscreen();
+    }
+
+    @Override
+    public void onDestroy() {
+        if (this.otaUpdater != null) {
+            this.otaUpdater.shutdown();
+            this.otaUpdater = null;
+        }
+        super.onDestroy();
     }
 
     @Override
@@ -69,16 +85,18 @@ public class MainActivity extends BridgeActivity {
     }
 
     /**
-     * Proper HTTP Range (206 Partial Content / 416) serving for uncompressed media assets.
-     * Capacitor's default WebViewLocalServer returns 206 without skipping bytes on the stream.
+     * Thread-safe hybrid OTA + APK asset server with proper HTTP Range
+     * (206 Partial Content / 416) serving for media files.
      */
     private class RangeAwareWebViewClient extends BridgeWebViewClient {
 
         private final Bridge appBridge;
+        private final OtaUpdater updater;
 
-        RangeAwareWebViewClient(Bridge bridge) {
+        RangeAwareWebViewClient(Bridge bridge, OtaUpdater updater) {
             super(bridge);
             this.appBridge = bridge;
+            this.updater = updater;
         }
 
         @Override
@@ -94,25 +112,103 @@ public class MainActivity extends BridgeActivity {
                 return super.shouldInterceptRequest(view, request);
             }
 
-            String path = uri.getPath();
-            if (path == null || !isAllowedMediaPath(path)) {
+            String rawPath = uri.getPath();
+            if (rawPath == null || rawPath.isEmpty()) {
                 return super.shouldInterceptRequest(view, request);
             }
 
-            AssetFileDescriptor afd;
-            try {
-                afd = getAssets().openFd("public" + path);
-            } catch (IOException e) {
-                return super.shouldInterceptRequest(view, request);
+            if (isAllowedMediaPath(rawPath)) {
+                File otaMedia = updater != null ? updater.resolveOtaFile(rawPath) : null;
+                if (otaMedia != null) {
+                    return serveFileWithRange(otaMedia, resolveMimeType(rawPath), request);
+                }
+                AssetFileDescriptor afd;
+                try {
+                    afd = getAssets().openFd("public" + rawPath);
+                } catch (IOException e) {
+                    return super.shouldInterceptRequest(view, request);
+                }
+                return serveAssetWithRange(afd, resolveMimeType(rawPath), request, view);
             }
 
+            // Serve updated non-media files from ota_web/ when present
+            if (updater != null && !hasUnsafeSegment(rawPath)) {
+                String lookupPath = rawPath;
+                String lastSeg = uri.getLastPathSegment();
+                if ("/".equals(rawPath) || (lastSeg != null && !lastSeg.contains("."))) {
+                    lookupPath = "/index.html";
+                }
+                File otaFile = updater.resolveOtaFile(lookupPath);
+                if (otaFile != null) {
+                    try {
+                        InputStream stream = new FileInputStream(otaFile);
+                        if ("/index.html".equals(lookupPath)) {
+                            stream = appBridge.getLocalServer().getJavaScriptInjectedStream(stream);
+                        }
+                        Map<String, String> headers = new HashMap<>();
+                        headers.put("Cache-Control", "no-cache");
+                        return new WebResourceResponse(
+                            resolveMimeType(lookupPath),
+                            null,
+                            200,
+                            "OK",
+                            headers,
+                            stream
+                        );
+                    } catch (IOException e) {
+                        // Fall back to bundled asset
+                    }
+                }
+            }
+
+            return super.shouldInterceptRequest(view, request);
+        }
+
+        private WebResourceResponse serveFileWithRange(
+            File file,
+            String mimeType,
+            WebResourceRequest request
+        ) {
+            long totalLength = file.length();
+            if (totalLength < 0) {
+                return buildRangeNotSatisfiable(0);
+            }
+            return serveStreamWithRange(
+                () -> new FileInputStream(file),
+                null,
+                totalLength,
+                mimeType,
+                request
+            );
+        }
+
+        private WebResourceResponse serveAssetWithRange(
+            AssetFileDescriptor afd,
+            String mimeType,
+            WebResourceRequest request,
+            WebView view
+        ) {
             long totalLength = afd.getLength();
             if (totalLength < 0) {
                 closeQuietly(afd);
                 return super.shouldInterceptRequest(view, request);
             }
+            return serveStreamWithRange(
+                afd::createInputStream,
+                afd,
+                totalLength,
+                mimeType,
+                request
+            );
+        }
 
-            String mimeType = resolveMimeType(path);
+        private WebResourceResponse serveStreamWithRange(
+            StreamOpener opener,
+            AutoCloseable fallbackCloseable,
+            long totalLength,
+            String mimeType,
+            WebResourceRequest request
+        ) {
             Map<String, String> reqHeaders = request.getRequestHeaders();
             String rangeHeader = null;
             if (reqHeaders != null) {
@@ -124,21 +220,21 @@ public class MainActivity extends BridgeActivity {
 
             if (rangeHeader == null || rangeHeader.trim().isEmpty()) {
                 try {
-                    InputStream fullStream = afd.createInputStream();
+                    InputStream fullStream = opener.open();
                     Map<String, String> headers = new HashMap<>();
                     headers.put("Accept-Ranges", "bytes");
                     headers.put("Content-Length", String.valueOf(totalLength));
                     headers.put("Cache-Control", "no-cache");
                     return new WebResourceResponse(mimeType, null, 200, "OK", headers, fullStream);
                 } catch (IOException e) {
-                    closeQuietly(afd);
-                    return super.shouldInterceptRequest(view, request);
+                    closeQuietly(fallbackCloseable);
+                    return buildRangeNotSatisfiable(totalLength);
                 }
             }
 
             String trimmed = rangeHeader.trim();
             if (!trimmed.toLowerCase(Locale.ROOT).startsWith("bytes=")) {
-                closeQuietly(afd);
+                closeQuietly(fallbackCloseable);
                 return buildRangeNotSatisfiable(totalLength);
             }
 
@@ -150,7 +246,7 @@ public class MainActivity extends BridgeActivity {
 
             int dashIdx = spec.indexOf('-');
             if (dashIdx < 0) {
-                closeQuietly(afd);
+                closeQuietly(fallbackCloseable);
                 return buildRangeNotSatisfiable(totalLength);
             }
 
@@ -161,12 +257,12 @@ public class MainActivity extends BridgeActivity {
                 String endPart = spec.substring(dashIdx + 1).trim();
                 if (startPart.isEmpty()) {
                     if (endPart.isEmpty()) {
-                        closeQuietly(afd);
+                        closeQuietly(fallbackCloseable);
                         return buildRangeNotSatisfiable(totalLength);
                     }
                     long suffixLen = Long.parseLong(endPart);
                     if (suffixLen <= 0) {
-                        closeQuietly(afd);
+                        closeQuietly(fallbackCloseable);
                         return buildRangeNotSatisfiable(totalLength);
                     }
                     start = Math.max(0, totalLength - suffixLen);
@@ -176,12 +272,12 @@ public class MainActivity extends BridgeActivity {
                     end = endPart.isEmpty() ? totalLength - 1 : Long.parseLong(endPart);
                 }
             } catch (NumberFormatException e) {
-                closeQuietly(afd);
+                closeQuietly(fallbackCloseable);
                 return buildRangeNotSatisfiable(totalLength);
             }
 
             if (totalLength == 0 || start < 0 || start >= totalLength || start > end) {
-                closeQuietly(afd);
+                closeQuietly(fallbackCloseable);
                 return buildRangeNotSatisfiable(totalLength);
             }
 
@@ -190,7 +286,7 @@ public class MainActivity extends BridgeActivity {
 
             InputStream raw = null;
             try {
-                raw = afd.createInputStream();
+                raw = opener.open();
                 skipFully(raw, start);
                 Map<String, String> headers = new HashMap<>();
                 headers.put("Accept-Ranges", "bytes");
@@ -209,21 +305,29 @@ public class MainActivity extends BridgeActivity {
                 if (raw != null) {
                     closeQuietly(raw);
                 } else {
-                    closeQuietly(afd);
+                    closeQuietly(fallbackCloseable);
                 }
                 return buildRangeNotSatisfiable(totalLength);
             }
         }
     }
 
-    private static boolean isAllowedMediaPath(String path) {
-        if (!path.startsWith("/songs/")) {
-            return false;
-        }
+    @FunctionalInterface
+    private interface StreamOpener {
+        InputStream open() throws IOException;
+    }
+
+    private static boolean hasUnsafeSegment(String path) {
+        if (path.contains("\\")) return true;
         for (String seg : path.split("/")) {
-            if ("..".equals(seg)) {
-                return false;
-            }
+            if ("..".equals(seg)) return true;
+        }
+        return false;
+    }
+
+    private static boolean isAllowedMediaPath(String path) {
+        if (!path.startsWith("/songs/") || hasUnsafeSegment(path)) {
+            return false;
         }
         String lower = path.toLowerCase(Locale.ROOT);
         return lower.endsWith(".mp4")
@@ -234,6 +338,15 @@ public class MainActivity extends BridgeActivity {
 
     private static String resolveMimeType(String path) {
         String lower = path.toLowerCase(Locale.ROOT);
+        if (lower.endsWith(".html")) return "text/html";
+        if (lower.endsWith(".js") || lower.endsWith(".mjs")) return "application/javascript";
+        if (lower.endsWith(".css")) return "text/css";
+        if (lower.endsWith(".json")) return "application/json";
+        if (lower.endsWith(".webmanifest")) return "application/manifest+json";
+        if (lower.endsWith(".jpg") || lower.endsWith(".jpeg")) return "image/jpeg";
+        if (lower.endsWith(".png")) return "image/png";
+        if (lower.endsWith(".svg")) return "image/svg+xml";
+        if (lower.endsWith(".woff2")) return "font/woff2";
         if (lower.endsWith(".mp4")) return "video/mp4";
         if (lower.endsWith(".m4a")) return "audio/mp4";
         if (lower.endsWith(".mp3")) return "audio/mpeg";

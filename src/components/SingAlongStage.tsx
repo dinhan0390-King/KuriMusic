@@ -66,11 +66,21 @@ export const SingAlongStage: React.FC<SingAlongStageProps> = ({
   const cursorModeRef = useRef<CursorMode>(cursorMode);
 
   const [activeLineIdx, setActiveLineIdx] = useState<number>(() =>
-    lines.length > 0 ? 0 : -1,
+    findLineIndexAtTime(lines, videoRef.current?.currentTime ?? 0),
   );
-  const [isInterlude, setIsInterlude] = useState<boolean>(true);
+  const isInterlude = activeLineIdx < 0;
 
   cursorModeRef.current = cursorMode;
+
+  // Reset stage state cleanly whenever song/lines change
+  useEffect(() => {
+    const initialIdx = findLineIndexAtTime(lines, videoRef.current?.currentTime ?? 0);
+    activeLineIdxRef.current = initialIdx;
+    lastWordIndexRef.current = -1;
+    wordRectsRef.current = [];
+    particlesRef.current = [];
+    setActiveLineIdx(initialIdx);
+  }, [lines, videoRef]);
 
   const measureWords = useCallback(() => {
     const stage = stageRef.current;
@@ -206,7 +216,6 @@ export const SingAlongStage: React.FC<SingAlongStageProps> = ({
       if (foundLineIdx !== activeLineIdxRef.current) {
         activeLineIdxRef.current = foundLineIdx;
         setActiveLineIdx(foundLineIdx);
-        setIsInterlude(foundLineIdx === -1);
       }
 
       // Animate bouncing cursor + word progress sweeps directly on DOM refs

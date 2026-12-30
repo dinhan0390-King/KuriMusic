@@ -1,7 +1,14 @@
-import React, { useMemo, useRef, useState } from 'react';
-import { Moon, Music, Play, Plus, Search, Shuffle, SlidersHorizontal, Upload, X } from 'lucide-react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { Moon, Music, Play, Plus, RefreshCw, Search, Shuffle, SlidersHorizontal, Upload, X } from 'lucide-react';
 import type { PlayMode, SongData } from '../types/song';
 import { formatTime, hasLyricsOverride, parsePlainLyricsToLines } from '../data/songs';
+import {
+  applyOtaReload,
+  isOtaSupported,
+  normalizeSearchText,
+  triggerOtaCheck,
+  type OtaUpdateEvent,
+} from '../utils/ota';
 import { KuriMusicLogo } from './CursorIcon';
 
 interface LibraryScreenProps {
@@ -28,15 +35,43 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
   const [newTitle, setNewTitle] = useState('');
   const [newLyrics, setNewLyrics] = useState('');
   const [selectedFile, setSelectedFile] = useState<File | null>(null);
+  const [otaEvent, setOtaEvent] = useState<OtaUpdateEvent | null>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
+  const otaTimerRef = useRef<number | null>(null);
+  const otaSupported = isOtaSupported();
+
+  useEffect(() => {
+    const onOta = (e: Event) => {
+      const detail = (e as CustomEvent<OtaUpdateEvent>).detail;
+      if (!detail) return;
+      setOtaEvent(detail);
+      if (otaTimerRef.current !== null) {
+        window.clearTimeout(otaTimerRef.current);
+        otaTimerRef.current = null;
+      }
+      if (detail.status === 'up-to-date' || detail.status === 'error') {
+        otaTimerRef.current = window.setTimeout(() => {
+          setOtaEvent(null);
+          otaTimerRef.current = null;
+        }, 3200);
+      }
+    };
+    window.addEventListener('kuri-ota-status', onOta);
+    return () => {
+      window.removeEventListener('kuri-ota-status', onOta);
+      if (otaTimerRef.current !== null) {
+        window.clearTimeout(otaTimerRef.current);
+      }
+    };
+  }, []);
 
   const filteredSongs = useMemo(() => {
-    const q = searchQuery.trim().toLowerCase();
+    const q = normalizeSearchText(searchQuery.trim());
     if (!q) return songs;
     return songs.filter(
       (s) =>
-        s.title.toLowerCase().includes(q) ||
-        s.subtitle.toLowerCase().includes(q),
+        normalizeSearchText(s.title).includes(q) ||
+        normalizeSearchText(s.subtitle).includes(q),
     );
   }, [songs, searchQuery]);
 
@@ -75,18 +110,62 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
             <div className="library-brand-sub">{songs.length} bài hát HD • Bấm là hát ngay</div>
           </div>
         </div>
-        <button
-          type="button"
-          className={`btn-icon-pill ${warmFilter ? 'active' : ''}`}
-          onClick={onToggleWarmFilter}
-          title="Bộ lọc dịu mắt"
-          aria-label="Bộ lọc dịu mắt"
-        >
-          <Moon size={17} />
-        </button>
+        <div className="kuri-topbar-right">
+          {otaSupported && (
+            <button
+              type="button"
+              className={`btn-icon-pill ${
+                otaEvent?.status === 'checking' || otaEvent?.status === 'downloading'
+                  ? 'is-spinning'
+                  : otaEvent?.status === 'ready'
+                    ? 'active'
+                    : ''
+              }`}
+              onClick={() => {
+                if (otaEvent?.status === 'ready') {
+                  applyOtaReload();
+                } else {
+                  triggerOtaCheck();
+                }
+              }}
+              title="Kiểm tra cập nhật tự động"
+              aria-label="Kiểm tra cập nhật"
+            >
+              <RefreshCw size={16} />
+            </button>
+          )}
+          <button
+            type="button"
+            className={`btn-icon-pill ${warmFilter ? 'active' : ''}`}
+            onClick={onToggleWarmFilter}
+            title="Bộ lọc dịu mắt"
+            aria-label="Bộ lọc dịu mắt"
+          >
+            <Moon size={17} />
+          </button>
+        </div>
       </header>
 
       <div className="library-scroll">
+        {otaEvent && otaEvent.status !== 'idle' && (
+          <div className={`ota-banner is-${otaEvent.status}`} role="status">
+            <span className="ota-banner-text">
+              {otaEvent.message ||
+                (otaEvent.status === 'ready'
+                  ? `Đã có bản cập nhật mới ${otaEvent.version ?? ''}`
+                  : 'Đang kiểm tra cập nhật...')}
+            </span>
+            {otaEvent.status === 'ready' && (
+              <button
+                type="button"
+                className="ota-banner-btn"
+                onClick={applyOtaReload}
+              >
+                Tải lại ngay
+              </button>
+            )}
+          </div>
+        )}
         {(songs.length > 6 || songs.length > 1) && (
           <div className="search-toolbar">
             {songs.length > 6 && (

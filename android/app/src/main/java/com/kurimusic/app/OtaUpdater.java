@@ -1,0 +1,452 @@
+package com.kurimusic.app;
+
+import android.content.Context;
+import android.content.pm.PackageInfo;
+import android.os.Build;
+import android.os.Handler;
+import android.os.Looper;
+import android.webkit.JavascriptInterface;
+import android.webkit.WebView;
+import com.getcapacitor.Bridge;
+import java.io.ByteArrayOutputStream;
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.FileOutputStream;
+import java.io.IOException;
+import java.io.InputStream;
+import java.net.HttpURLConnection;
+import java.net.URL;
+import java.nio.charset.StandardCharsets;
+import java.security.MessageDigest;
+import java.util.Locale;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+import java.util.concurrent.atomic.AtomicBoolean;
+import java.util.zip.ZipEntry;
+import java.util.zip.ZipInputStream;
+import org.json.JSONObject;
+
+/**
+ * Lightweight native Over-The-Air (OTA) updater for KuriMusic web assets,
+ * lyrics JSON, and poster images (~5 MB zip). Large bundled HD MP4 videos
+ * stay in the APK untouched unless explicitly included in an OTA bundle.
+ */
+public final class OtaUpdater {
+
+    private static final String VERSION_URL =
+        "https://github.com/dinhan0390-King/KuriMusic/releases/download/latest/ota-version.json";
+    private static final String BUNDLE_URL =
+        "https://github.com/dinhan0390-King/KuriMusic/releases/download/latest/ota-bundle.zip";
+    private static final int CONNECT_TIMEOUT_MS = 8000;
+    private static final int READ_TIMEOUT_MS = 30000;
+    private static final int MAX_REDIRECTS = 5;
+
+    private final Context appContext;
+    private final Bridge bridge;
+    private final File otaDir;
+    private final File stagingDir;
+    private final File oldDir;
+    private final File tmpZip;
+    private final long apkVersionCode;
+    private final ExecutorService executor = Executors.newSingleThreadExecutor();
+    private final Handler mainHandler = new Handler(Looper.getMainLooper());
+    private final AtomicBoolean busy = new AtomicBoolean(false);
+    private volatile String otaCanonicalPrefix;
+
+    public OtaUpdater(Context context, Bridge bridge) {
+        this.appContext = context.getApplicationContext();
+        this.bridge = bridge;
+        File filesDir = appContext.getFilesDir();
+        this.otaDir = new File(filesDir, "ota_web");
+        this.stagingDir = new File(filesDir, "ota_staging");
+        this.oldDir = new File(filesDir, "ota_old");
+        this.tmpZip = new File(filesDir, "ota_tmp.zip");
+        this.apkVersionCode = readApkVersionCode(appContext);
+
+        // Clean leftover temp directories & invalidate stale OTA after a newer APK install
+        deleteRecursively(stagingDir);
+        deleteRecursively(oldDir);
+        if (tmpZip.exists()) {
+            //noinspection ResultOfMethodCallIgnored
+            tmpZip.delete();
+        }
+        validateOrClearExistingOta();
+        refreshCanonicalPrefix();
+    }
+
+    private void refreshCanonicalPrefix() {
+        try {
+            String p = otaDir.getCanonicalPath();
+            this.otaCanonicalPrefix = p.endsWith(File.separator) ? p : p + File.separator;
+        } catch (IOException e) {
+            this.otaCanonicalPrefix = null;
+        }
+    }
+
+    private static long readApkVersionCode(Context ctx) {
+        try {
+            PackageInfo info = ctx.getPackageManager().getPackageInfo(ctx.getPackageName(), 0);
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
+                return info.getLongVersionCode();
+            }
+            //noinspection deprecation
+            return info.versionCode;
+        } catch (Exception e) {
+            return 0L;
+        }
+    }
+
+    private void validateOrClearExistingOta() {
+        if (!otaDir.exists()) return;
+        File indexFile = new File(otaDir, "index.html");
+        File catalogFile = new File(otaDir, "songs/catalog.json");
+        File metaFile = new File(otaDir, "ota-meta.json");
+        if (!indexFile.isFile() || !catalogFile.isFile() || !metaFile.isFile()) {
+            deleteRecursively(otaDir);
+            return;
+        }
+        try {
+            JSONObject meta = readJsonFile(metaFile);
+            long savedApkCode = meta.optLong("apkVersionCode", 0L);
+            if (apkVersionCode > savedApkCode && savedApkCode > 0L) {
+                // User installed a newer APK manually; let bundled assets win
+                deleteRecursively(otaDir);
+            }
+        } catch (Exception e) {
+            deleteRecursively(otaDir);
+        }
+    }
+
+    /**
+     * Resolve a request path (e.g. "/assets/index.js" or "/songs/catalog.json")
+     * to a file inside ota_web if it exists and stays strictly inside ota_web.
+     */
+    public File resolveOtaFile(String requestPath) {
+        if (!otaDir.isDirectory() || otaCanonicalPrefix == null || requestPath == null) {
+            return null;
+        }
+        String clean = requestPath.startsWith("/") ? requestPath.substring(1) : requestPath;
+        if (clean.isEmpty() || clean.contains("\\")) {
+            return null;
+        }
+        for (String seg : clean.split("/")) {
+            if ("..".equals(seg)) {
+                return null;
+            }
+        }
+        File candidate = new File(otaDir, clean);
+        if (!candidate.isFile()) {
+            return null;
+        }
+        try {
+            String canonical = candidate.getCanonicalPath();
+            if (!canonical.startsWith(otaCanonicalPrefix)) {
+                return null;
+            }
+            return candidate;
+        } catch (IOException e) {
+            return null;
+        }
+    }
+
+    public void scheduleStartupCheck() {
+        mainHandler.postDelayed(() -> checkForUpdateInternal(false), 2500L);
+    }
+
+    public void shutdown() {
+        executor.shutdownNow();
+    }
+
+    @JavascriptInterface
+    public void checkForUpdate() {
+        checkForUpdateInternal(true);
+    }
+
+    @JavascriptInterface
+    public void applyUpdate() {
+        WebView wv = bridge != null ? bridge.getWebView() : null;
+        if (wv == null) return;
+        final String localUrl = bridge.getLocalUrl();
+        wv.post(() -> {
+            if (localUrl != null && !localUrl.isEmpty()) {
+                wv.loadUrl(localUrl);
+            } else {
+                wv.reload();
+            }
+        });
+    }
+
+    @JavascriptInterface
+    public String getCurrentInfo() {
+        try {
+            JSONObject obj = new JSONObject();
+            JSONObject localMeta = readActiveMeta();
+            obj.put("version", localMeta.optString("version", ""));
+            obj.put("commit", localMeta.optString("commit", ""));
+            obj.put("otaActive", new File(otaDir, "ota-meta.json").isFile());
+            obj.put("apkVersionCode", apkVersionCode);
+            return obj.toString();
+        } catch (Exception e) {
+            return "{}";
+        }
+    }
+
+    private void checkForUpdateInternal(boolean userInitiated) {
+        if (!busy.compareAndSet(false, true)) {
+            return;
+        }
+        executor.execute(() -> {
+            try {
+                if (userInitiated) {
+                    emitStatus("checking", "", "", "Đang kiểm tra bản cập nhật...");
+                }
+
+                String versionJsonStr = downloadString(VERSION_URL);
+                JSONObject remote = new JSONObject(versionJsonStr);
+                String remoteCommit = remote.optString("commit", "").trim();
+                String remoteVersion = remote.optString("version", "").trim();
+                String expectedSha = remote.optString("zipSha256", "").trim().toLowerCase(Locale.ROOT);
+                if (remoteCommit.isEmpty()) {
+                    if (userInitiated) {
+                        emitStatus("up-to-date", "", "", "Bạn đang dùng bản mới nhất.");
+                    }
+                    return;
+                }
+
+                JSONObject current = readActiveMeta();
+                String currentCommit = current.optString("commit", "").trim();
+                if (!currentCommit.isEmpty() && currentCommit.equalsIgnoreCase(remoteCommit)) {
+                    if (userInitiated) {
+                        emitStatus("up-to-date", remoteVersion, remoteCommit, "App đang ở bản mới nhất.");
+                    }
+                    return;
+                }
+
+                emitStatus("downloading", remoteVersion, remoteCommit, "Đang tải bản cập nhật " + remoteVersion + "...");
+                String actualSha = downloadFileWithSha256(BUNDLE_URL, tmpZip);
+                if (!expectedSha.isEmpty() && !expectedSha.equalsIgnoreCase(actualSha)) {
+                    throw new IOException("SHA-256 mismatch for OTA bundle");
+                }
+
+                deleteRecursively(stagingDir);
+                if (!stagingDir.mkdirs()) {
+                    throw new IOException("Failed to create OTA staging directory");
+                }
+                unzipSafely(tmpZip, stagingDir);
+
+                if (!new File(stagingDir, "index.html").isFile()
+                    || !new File(stagingDir, "songs/catalog.json").isFile()) {
+                    throw new IOException("OTA bundle is incomplete");
+                }
+
+                JSONObject meta = new JSONObject();
+                meta.put("version", remoteVersion);
+                meta.put("commit", remoteCommit);
+                meta.put("apkVersionCode", apkVersionCode);
+                meta.put("zipSha256", actualSha);
+                writeStringFile(new File(stagingDir, "ota-meta.json"), meta.toString());
+
+                // Atomic swap: ota_web -> ota_old, ota_staging -> ota_web
+                deleteRecursively(oldDir);
+                if (otaDir.exists() && !otaDir.renameTo(oldDir)) {
+                    throw new IOException("Failed to back up previous OTA directory");
+                }
+                if (!stagingDir.renameTo(otaDir)) {
+                    // Roll back if rename failed
+                    if (oldDir.exists()) {
+                        //noinspection ResultOfMethodCallIgnored
+                        oldDir.renameTo(otaDir);
+                    }
+                    throw new IOException("Failed to activate new OTA directory");
+                }
+                deleteRecursively(oldDir);
+                refreshCanonicalPrefix();
+
+                emitStatus(
+                    "ready",
+                    remoteVersion,
+                    remoteCommit,
+                    "Đã tải xong bản cập nhật " + remoteVersion
+                );
+            } catch (Exception e) {
+                if (userInitiated) {
+                    emitStatus("error", "", "", "Chưa kiểm tra được cập nhật. Thử lại khi có mạng.");
+                }
+            } finally {
+                deleteRecursively(stagingDir);
+                if (tmpZip.exists()) {
+                    //noinspection ResultOfMethodCallIgnored
+                    tmpZip.delete();
+                }
+                busy.set(false);
+            }
+        });
+    }
+
+    private JSONObject readActiveMeta() {
+        File otaMeta = new File(otaDir, "ota-meta.json");
+        if (otaMeta.isFile()) {
+            try {
+                return readJsonFile(otaMeta);
+            } catch (Exception ignored) {
+                // Fall through to bundled version
+            }
+        }
+        try (InputStream in = appContext.getAssets().open("public/ota-version.json")) {
+            return new JSONObject(readStreamToString(in));
+        } catch (Exception ignored) {
+            return new JSONObject();
+        }
+    }
+
+    private void emitStatus(String status, String version, String commit, String message) {
+        WebView wv = bridge != null ? bridge.getWebView() : null;
+        if (wv == null) return;
+        try {
+            JSONObject detail = new JSONObject();
+            detail.put("status", status);
+            if (!version.isEmpty()) detail.put("version", version);
+            if (!commit.isEmpty()) detail.put("commit", commit);
+            if (!message.isEmpty()) detail.put("message", message);
+            final String js =
+                "window.dispatchEvent(new CustomEvent('kuri-ota-status',{detail:" + detail.toString() + "}));";
+            wv.post(() -> wv.evaluateJavascript(js, null));
+        } catch (Exception ignored) {
+            // Ignore UI dispatch errors
+        }
+    }
+
+    private static HttpURLConnection openFollowingRedirects(String urlStr) throws IOException {
+        String current = urlStr;
+        for (int i = 0; i < MAX_REDIRECTS; i++) {
+            HttpURLConnection conn = (HttpURLConnection) new URL(current).openConnection();
+            conn.setInstanceFollowRedirects(false);
+            conn.setConnectTimeout(CONNECT_TIMEOUT_MS);
+            conn.setReadTimeout(READ_TIMEOUT_MS);
+            conn.setRequestProperty("Cache-Control", "no-cache");
+            conn.setRequestProperty("User-Agent", "KuriMusic-Android-OTA");
+            int code = conn.getResponseCode();
+            if (code == HttpURLConnection.HTTP_MOVED_PERM
+                || code == HttpURLConnection.HTTP_MOVED_TEMP
+                || code == HttpURLConnection.HTTP_SEE_OTHER
+                || code == 307
+                || code == 308) {
+                String loc = conn.getHeaderField("Location");
+                conn.disconnect();
+                if (loc == null || loc.isEmpty()) {
+                    throw new IOException("Redirect without Location header");
+                }
+                current = new URL(new URL(current), loc).toString();
+                continue;
+            }
+            if (code < 200 || code >= 300) {
+                conn.disconnect();
+                throw new IOException("HTTP " + code + " for " + current);
+            }
+            return conn;
+        }
+        throw new IOException("Too many redirects for " + urlStr);
+    }
+
+    private static String downloadString(String urlStr) throws IOException {
+        HttpURLConnection conn = openFollowingRedirects(urlStr);
+        try (InputStream in = conn.getInputStream()) {
+            return readStreamToString(in);
+        } finally {
+            conn.disconnect();
+        }
+    }
+
+    private static String downloadFileWithSha256(String urlStr, File dest) throws Exception {
+        HttpURLConnection conn = openFollowingRedirects(urlStr);
+        MessageDigest md = MessageDigest.getInstance("SHA-256");
+        try (InputStream in = conn.getInputStream();
+             FileOutputStream out = new FileOutputStream(dest)) {
+            byte[] buf = new byte[16384];
+            int n;
+            while ((n = in.read(buf)) >= 0) {
+                if (n > 0) {
+                    md.update(buf, 0, n);
+                    out.write(buf, 0, n);
+                }
+            }
+        } finally {
+            conn.disconnect();
+        }
+        byte[] digest = md.digest();
+        StringBuilder sb = new StringBuilder(digest.length * 2);
+        for (byte b : digest) {
+            sb.append(String.format(Locale.ROOT, "%02x", b));
+        }
+        return sb.toString();
+    }
+
+    private static void unzipSafely(File zipFile, File targetDir) throws IOException {
+        String targetRoot = targetDir.getCanonicalPath();
+        String prefix = targetRoot.endsWith(File.separator) ? targetRoot : targetRoot + File.separator;
+        byte[] buf = new byte[16384];
+        try (ZipInputStream zis = new ZipInputStream(new FileInputStream(zipFile))) {
+            ZipEntry entry;
+            while ((entry = zis.getNextEntry()) != null) {
+                File outFile = new File(targetDir, entry.getName());
+                String canonical = outFile.getCanonicalPath();
+                if (!canonical.startsWith(prefix)) {
+                    throw new IOException("Blocked zip slip entry: " + entry.getName());
+                }
+                if (entry.isDirectory()) {
+                    //noinspection ResultOfMethodCallIgnored
+                    outFile.mkdirs();
+                } else {
+                    File parent = outFile.getParentFile();
+                    if (parent != null && !parent.exists()) {
+                        //noinspection ResultOfMethodCallIgnored
+                        parent.mkdirs();
+                    }
+                    try (FileOutputStream fos = new FileOutputStream(outFile)) {
+                        int n;
+                        while ((n = zis.read(buf)) >= 0) {
+                            if (n > 0) fos.write(buf, 0, n);
+                        }
+                    }
+                }
+                zis.closeEntry();
+            }
+        }
+    }
+
+    private static JSONObject readJsonFile(File f) throws Exception {
+        try (InputStream in = new FileInputStream(f)) {
+            return new JSONObject(readStreamToString(in));
+        }
+    }
+
+    private static String readStreamToString(InputStream in) throws IOException {
+        ByteArrayOutputStream baos = new ByteArrayOutputStream();
+        byte[] buf = new byte[4096];
+        int n;
+        while ((n = in.read(buf)) >= 0) {
+            if (n > 0) baos.write(buf, 0, n);
+        }
+        return baos.toString(StandardCharsets.UTF_8.name());
+    }
+
+    private static void writeStringFile(File f, String content) throws IOException {
+        try (FileOutputStream fos = new FileOutputStream(f)) {
+            fos.write(content.getBytes(StandardCharsets.UTF_8));
+        }
+    }
+
+    private static void deleteRecursively(File f) {
+        if (f == null || !f.exists()) return;
+        if (f.isDirectory()) {
+            File[] children = f.listFiles();
+            if (children != null) {
+                for (File child : children) {
+                    deleteRecursively(child);
+                }
+            }
+        }
+        //noinspection ResultOfMethodCallIgnored
+        f.delete();
+    }
+}

@@ -490,6 +490,66 @@ button:active {
   color: #2c2822;
 }
 
+@keyframes kuriSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.btn-icon-pill.is-spinning svg {
+  animation: kuriSpin 1s linear infinite;
+}
+
+.ota-banner {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 16px;
+  background: #e0f2fe;
+  border: 1.5px solid #7dd3fc;
+  color: #0c4a6e;
+  font-size: 0.84rem;
+  font-weight: 800;
+  box-shadow: 0 4px 14px rgba(2, 132, 199, 0.14);
+}
+
+.frame-outer.is-wide .ota-banner {
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+.ota-banner.is-ready {
+  background: #dcfce7;
+  border-color: #86efac;
+  color: #14532d;
+}
+
+.ota-banner.is-error {
+  background: #fee2e2;
+  border-color: #fca5a5;
+  color: #7f1d1d;
+}
+
+.ota-banner-text {
+  min-width: 0;
+  flex: 1;
+}
+
+.ota-banner-btn {
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #16a34a;
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 800;
+  white-space: nowrap;
+  flex-shrink: 0;
+  touch-action: manipulation;
+}
+
 /* ── Library Screen ── */
 .library-screen {
   flex: 1;

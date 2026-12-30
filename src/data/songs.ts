@@ -16,7 +16,7 @@ export async function loadBuiltInSongs(): Promise<SongData[]> {
     // Fallback to single built-in song if catalog.json not yet present
   }
 
-  const results = await Promise.all(
+  const settled = await Promise.allSettled(
     paths.map(async (p) => {
       const res = await fetch(p);
       if (!res.ok) {
@@ -26,6 +26,20 @@ export async function loadBuiltInSongs(): Promise<SongData[]> {
       return applySavedOverride(song);
     }),
   );
+
+  const results: SongData[] = [];
+  for (let i = 0; i < settled.length; i++) {
+    const r = settled[i];
+    if (r.status === 'fulfilled') {
+      results.push(r.value);
+    } else {
+      console.warn(`Bỏ qua bài hát lỗi (${paths[i]}):`, r.reason);
+    }
+  }
+
+  if (results.length === 0) {
+    throw new Error('Không tải được danh sách bài hát nào.');
+  }
 
   return results;
 }
