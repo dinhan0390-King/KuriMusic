@@ -120,6 +120,10 @@ public class MainActivity extends BridgeActivity {
             }
 
             if (isAllowedMediaPath(rawPath)) {
+                File cachedMedia = updater != null ? updater.resolveMediaFile(rawPath) : null;
+                if (cachedMedia != null) {
+                    return serveFileWithRange(cachedMedia, resolveMimeType(rawPath), request);
+                }
                 File otaMedia = updater != null ? updater.resolveOtaFile(rawPath) : null;
                 if (otaMedia != null) {
                     return serveFileWithRange(otaMedia, resolveMimeType(rawPath), request);

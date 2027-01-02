@@ -1,11 +1,12 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { Moon, Music, Play, Plus, RefreshCw, Search, Shuffle, SlidersHorizontal, Upload, X } from 'lucide-react';
-import type { PlayMode, SongData } from '../types/song';
+import { ChevronLeft, Folder, Moon, Music, Play, Plus, RefreshCw, Search, Shuffle, SlidersHorizontal, Upload, X } from 'lucide-react';
+import type { LibraryFolder, PlayMode, SongData } from '../types/song';
 import { formatTime, hasLyricsOverride, parsePlainLyricsToLines } from '../data/songs';
 import {
   applyOtaReload,
   isOtaSupported,
   normalizeSearchText,
+  openApkDownload,
   triggerOtaCheck,
   type OtaUpdateEvent,
 } from '../utils/ota';
@@ -13,6 +14,8 @@ import { KuriMusicLogo } from './CursorIcon';
 
 interface LibraryScreenProps {
   songs: SongData[];
+  activeFolder: LibraryFolder;
+  onSelectFolder: (folder: LibraryFolder) => void;
   warmFilter: boolean;
   onToggleWarmFilter: () => void;
   onPlaySong: (song: SongData, list?: SongData[]) => void;
@@ -23,6 +26,8 @@ interface LibraryScreenProps {
 
 export const LibraryScreen: React.FC<LibraryScreenProps> = ({
   songs,
+  activeFolder,
+  onSelectFolder,
   warmFilter,
   onToggleWarmFilter,
   onPlaySong,
@@ -65,15 +70,59 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
     };
   }, []);
 
+  const ghibliSongs = useMemo(
+    () => songs.filter((s) => !s.isLocal && (s.category === 'ghibli' || /ghibli/i.test(s.subtitle || ''))),
+    [songs],
+  );
+
+  const thomasSongs = useMemo(
+    () => songs.filter((s) => !s.isLocal && s.category !== 'ghibli' && !/ghibli/i.test(s.subtitle || '')),
+    [songs],
+  );
+
+  const localSongs = useMemo(() => songs.filter((s) => s.isLocal), [songs]);
+
+  const folderSongs = useMemo(() => {
+    if (activeFolder === 'ghibli') return ghibliSongs;
+    if (activeFolder === 'thomas') return thomasSongs;
+    return songs;
+  }, [activeFolder, ghibliSongs, thomasSongs, songs]);
+
+  const isSearching = searchQuery.trim().length > 0;
+  const showFolderHome = activeFolder === 'root' && !isSearching;
+
   const filteredSongs = useMemo(() => {
     const q = normalizeSearchText(searchQuery.trim());
-    if (!q) return songs;
-    return songs.filter(
+    const pool = activeFolder === 'root' ? songs : folderSongs;
+    if (!q) return pool;
+    return pool.filter(
       (s) =>
         normalizeSearchText(s.title).includes(q) ||
         normalizeSearchText(s.subtitle).includes(q),
     );
-  }, [songs, searchQuery]);
+  }, [activeFolder, folderSongs, songs, searchQuery]);
+
+  const ghibliPreviews = useMemo(
+    () => ['sanpo', 'itsumo-nando-demo', 'kaze-ni-naru']
+      .map((id) => ghibliSongs.find((s) => s.id === id)?.posterUrl)
+      .filter((u): u is string => Boolean(u)),
+    [ghibliSongs],
+  );
+
+  const thomasPreviews = useMemo(
+    () => ['what-brave-engines-do', 'good-as-new', 'welcome-to-sodor']
+      .map((id) => thomasSongs.find((s) => s.id === id)?.posterUrl)
+      .filter((u): u is string => Boolean(u)),
+    [thomasSongs],
+  );
+
+  const ghibliCover =
+    ghibliSongs.find((s) => s.id === 'gake-no-ue-no-ponyo')?.posterUrl ??
+    ghibliSongs[0]?.posterUrl;
+
+  const thomasCover =
+    thomasSongs.find((s) => s.id === 'all-engines-go-theme')?.posterUrl ??
+    thomasSongs[0]?.posterUrl;
 
   const handleCreateLocal = () => {
     if (!selectedFile) return;
@@ -107,7 +156,9 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
           <KuriMusicLogo size={36} />
           <div>
             <div className="library-brand-name">KuriMusic</div>
-            <div className="library-brand-sub">{songs.length} bài hát HD • Bấm là hát ngay</div>
+            <div className="library-brand-sub">
+              {songs.length} bài hát HD • {ghibliSongs.length} Ghibli • {thomasSongs.length} Thomas
+            </div>
           </div>
         </div>
         <div className="kuri-topbar-right">
@@ -117,13 +168,15 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
               className={`btn-icon-pill ${
                 otaEvent?.status === 'checking' || otaEvent?.status === 'downloading'
                   ? 'is-spinning'
-                  : otaEvent?.status === 'ready'
+                  : otaEvent?.status === 'ready' || otaEvent?.status === 'apk-required'
                     ? 'active'
                     : ''
               }`}
               onClick={() => {
                 if (otaEvent?.status === 'ready') {
                   applyOtaReload();
+                } else if (otaEvent?.status === 'apk-required') {
+                  openApkDownload();
                 } else {
                   triggerOtaCheck();
                 }
@@ -162,6 +215,15 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
                 onClick={applyOtaReload}
               >
                 Tải lại ngay
+              </button>
+            )}
+            {otaEvent.status === 'apk-required' && (
+              <button
+                type="button"
+                className="ota-banner-btn"
+                onClick={openApkDownload}
+              >
+                Tải APK mới
               </button>
             )}
           </div>
@@ -220,67 +282,253 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
           </div>
         )}
 
-        <div className="songs-grid">
-          {filteredSongs.map((song) => {
-            const customSynced = hasLyricsOverride(song.id);
-            return (
+        {showFolderHome ? (
+          <>
+            <div className="folders-grid">
               <article
-                key={song.id}
-                className="song-card is-tappable"
+                className="folder-card is-ghibli"
                 role="button"
                 tabIndex={0}
-                onClick={() => onPlaySong(song, filteredSongs)}
+                onClick={() => onSelectFolder('ghibli')}
                 onKeyDown={(e) => {
                   if (e.key === 'Enter' || e.key === ' ') {
                     e.preventDefault();
-                    onPlaySong(song, filteredSongs);
+                    onSelectFolder('ghibli');
                   }
                 }}
               >
-                <div className="song-poster-wrap">
-                  {song.posterUrl ? (
-                    <img src={song.posterUrl} alt={song.title} className="song-poster" loading="lazy" />
+                <div className="folder-cover-wrap">
+                  {ghibliCover ? (
+                    <img src={ghibliCover} alt="Studio Ghibli" className="folder-cover" />
                   ) : (
                     <div className="song-poster-fallback">
-                      <Music size={48} />
+                      <Music size={52} />
                     </div>
                   )}
-                  <div className="song-poster-play-pill" aria-hidden="true">
-                    <Play size={18} fill="currentColor" style={{ marginLeft: 2 }} />
+                  <div className="folder-count-badge">
+                    <Folder size={13} />
+                    <span>{ghibliSongs.length} bài HD</span>
                   </div>
-                  <div className="song-synced-badge">
-                    <span>HD</span>
-                    <span>•</span>
-                    <span>{customSynced ? 'Đã căn tay' : 'Khớp lời'}</span>
+                  <div className="folder-thumbs-strip" aria-hidden="true">
+                    {ghibliPreviews.map((url) => (
+                      <img key={url} src={url} alt="" className="folder-mini-thumb" />
+                    ))}
                   </div>
-                  <div className="song-duration-badge">{formatTime(song.duration)}</div>
                 </div>
-
-                <div className="song-body compact">
-                  <div className="song-meta-col">
-                    <h2 className="song-title">{song.title}</h2>
-                    <p className="song-subtitle">{song.subtitle}</p>
+                <div className="folder-body">
+                  <div className="folder-meta-col">
+                    <h2 className="folder-title">Studio Ghibli</h2>
+                    <p className="folder-subtitle">Nhạc phim hoạt hình Nhật</p>
                   </div>
                   <button
                     type="button"
-                    className="btn-card-sync"
+                    className="folder-play-btn"
                     onClick={(e) => {
                       e.stopPropagation();
-                      onOpenSync(song);
+                      onStartPlaylist(ghibliSongs, 'auto-next');
                     }}
-                    title="Căn nhịp từng chữ"
-                    aria-label={`Căn nhịp ${song.title}`}
+                    aria-label="Phát tất cả Studio Ghibli"
                   >
-                    <SlidersHorizontal size={16} />
+                    <Play size={14} fill="currentColor" />
+                    <span>Phát tất cả</span>
                   </button>
                 </div>
               </article>
-            );
-          })}
-        </div>
 
-        {songs.length > 6 && filteredSongs.length === 0 && (
-          <div className="search-empty">Không tìm thấy bài hát phù hợp với "{searchQuery}"</div>
+              <article
+                className="folder-card is-thomas"
+                role="button"
+                tabIndex={0}
+                onClick={() => onSelectFolder('thomas')}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    onSelectFolder('thomas');
+                  }
+                }}
+              >
+                <div className="folder-cover-wrap">
+                  {thomasCover ? (
+                    <img src={thomasCover} alt="Thomas & Friends" className="folder-cover" />
+                  ) : (
+                    <div className="song-poster-fallback">
+                      <Music size={52} />
+                    </div>
+                  )}
+                  <div className="folder-count-badge">
+                    <Folder size={13} />
+                    <span>{thomasSongs.length} bài HD</span>
+                  </div>
+                  <div className="folder-thumbs-strip" aria-hidden="true">
+                    {thomasPreviews.map((url) => (
+                      <img key={url} src={url} alt="" className="folder-mini-thumb" />
+                    ))}
+                  </div>
+                </div>
+                <div className="folder-body">
+                  <div className="folder-meta-col">
+                    <h2 className="folder-title">Thomas &amp; Friends</h2>
+                    <p className="folder-subtitle">Đoàn tàu All Engines Go</p>
+                  </div>
+                  <button
+                    type="button"
+                    className="folder-play-btn"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      onStartPlaylist(thomasSongs, 'auto-next');
+                    }}
+                    aria-label="Phát tất cả Thomas & Friends"
+                  >
+                    <Play size={14} fill="currentColor" />
+                    <span>Phát tất cả</span>
+                  </button>
+                </div>
+              </article>
+            </div>
+
+            {localSongs.length > 0 && (
+              <div className="songs-grid">
+                {localSongs.map((song) => (
+                  <article
+                    key={song.id}
+                    className="song-card is-tappable"
+                    role="button"
+                    tabIndex={0}
+                    onClick={() => onPlaySong(song, localSongs)}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        onPlaySong(song, localSongs);
+                      }
+                    }}
+                  >
+                    <div className="song-body compact">
+                      <div className="song-meta-col">
+                        <h2 className="song-title">{song.title}</h2>
+                        <p className="song-subtitle">{song.subtitle}</p>
+                      </div>
+                    </div>
+                  </article>
+                ))}
+              </div>
+            )}
+
+            <button
+              type="button"
+              className="btn-view-all-songs"
+              onClick={() => onSelectFolder('all')}
+            >
+              Xem tất cả {songs.length} bài hát
+            </button>
+          </>
+        ) : (
+          <>
+            <div className="folder-nav-bar">
+              <button
+                type="button"
+                className="folder-back-btn"
+                onClick={() => {
+                  setSearchQuery('');
+                  onSelectFolder('root');
+                }}
+              >
+                <ChevronLeft size={16} />
+                <span>Thư mục</span>
+              </button>
+              <div className="folder-tabs" role="tablist" aria-label="Chọn thư mục bài hát">
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={activeFolder === 'ghibli'}
+                  className={`folder-tab-pill is-ghibli ${activeFolder === 'ghibli' ? 'active' : ''}`}
+                  onClick={() => onSelectFolder('ghibli')}
+                >
+                  Studio Ghibli ({ghibliSongs.length})
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={activeFolder === 'thomas'}
+                  className={`folder-tab-pill is-thomas ${activeFolder === 'thomas' ? 'active' : ''}`}
+                  onClick={() => onSelectFolder('thomas')}
+                >
+                  Thomas &amp; Friends ({thomasSongs.length})
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={activeFolder === 'all' || (activeFolder === 'root' && isSearching)}
+                  className={`folder-tab-pill ${activeFolder === 'all' || (activeFolder === 'root' && isSearching) ? 'active' : ''}`}
+                  onClick={() => onSelectFolder('all')}
+                >
+                  Tất cả ({songs.length})
+                </button>
+              </div>
+            </div>
+
+            <div className="songs-grid">
+              {filteredSongs.map((song) => {
+                const customSynced = hasLyricsOverride(song.id);
+                return (
+                  <article
+                    key={song.id}
+                    className="song-card is-tappable"
+                    role="button"
+                    tabIndex={0}
+                    onClick={() => onPlaySong(song, filteredSongs)}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        onPlaySong(song, filteredSongs);
+                      }
+                    }}
+                  >
+                    <div className="song-poster-wrap">
+                      {song.posterUrl ? (
+                        <img src={song.posterUrl} alt={song.title} className="song-poster" loading="lazy" />
+                      ) : (
+                        <div className="song-poster-fallback">
+                          <Music size={48} />
+                        </div>
+                      )}
+                      <div className="song-poster-play-pill" aria-hidden="true">
+                        <Play size={18} fill="currentColor" style={{ marginLeft: 2 }} />
+                      </div>
+                      <div className="song-synced-badge">
+                        <span>HD</span>
+                        <span>•</span>
+                        <span>{customSynced ? 'Đã căn tay' : 'Khớp lời'}</span>
+                      </div>
+                      <div className="song-duration-badge">{formatTime(song.duration)}</div>
+                    </div>
+
+                    <div className="song-body compact">
+                      <div className="song-meta-col">
+                        <h2 className="song-title">{song.title}</h2>
+                        <p className="song-subtitle">{song.subtitle}</p>
+                      </div>
+                      <button
+                        type="button"
+                        className="btn-card-sync"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          onOpenSync(song);
+                        }}
+                        title="Căn nhịp từng chữ"
+                        aria-label={`Căn nhịp ${song.title}`}
+                      >
+                        <SlidersHorizontal size={16} />
+                      </button>
+                    </div>
+                  </article>
+                );
+              })}
+            </div>
+
+            {songs.length > 6 && filteredSongs.length === 0 && (
+              <div className="search-empty">Không tìm thấy bài hát phù hợp với "{searchQuery}"</div>
+            )}
+          </>
         )}
 
         <button type="button" className="add-song-card" onClick={() => setShowAddModal(true)}>

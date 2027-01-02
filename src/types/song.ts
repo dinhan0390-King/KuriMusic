@@ -4,6 +4,10 @@ export type PlayMode = 'auto-next' | 'shuffle' | 'repeat-one';
 
 export type AppScreen = 'library' | 'player' | 'sync';
 
+export type SongCategory = 'ghibli' | 'thomas';
+
+export type LibraryFolder = 'root' | 'ghibli' | 'thomas' | 'all';
+
 export interface LyricWord {
   text: string;
   start: number;
@@ -24,7 +28,9 @@ export interface SongData {
   title: string;
   subtitle: string;
   videoUrl: string;
+  remoteVideoUrl?: string;
   posterUrl?: string;
+  category?: SongCategory;
   duration: number;
   defaultCursor: CursorMode;
   lines: LyricLine[];

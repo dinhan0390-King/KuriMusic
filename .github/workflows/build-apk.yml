@@ -169,7 +169,7 @@ jobs:
           sha = hashlib.sha256(out_zip.read_bytes()).hexdigest()
           meta = json.loads((dist / "ota-version.json").read_text("utf-8"))
           meta["zipSha256"] = sha
-          meta["minApkVersionCode"] = 12
+          meta["minApkVersionCode"] = 9
           meta["bundleSize"] = out_zip.stat().st_size
           meta["fileCount"] = count
           meta["buildTime"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")

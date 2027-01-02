@@ -1,7 +1,9 @@
 package com.kurimusic.app;
 
 import android.content.Context;
+import android.content.Intent;
 import android.content.pm.PackageInfo;
+import android.net.Uri;
 import android.os.Build;
 import android.os.Handler;
 import android.os.Looper;
@@ -18,10 +20,14 @@ import java.net.HttpURLConnection;
 import java.net.URL;
 import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;
+import java.util.Collections;
+import java.util.HashSet;
 import java.util.Locale;
+import java.util.Set;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.concurrent.atomic.AtomicBoolean;
+import java.util.regex.Pattern;
 import java.util.zip.ZipEntry;
 import java.util.zip.ZipInputStream;
 import org.json.JSONObject;
@@ -37,27 +43,38 @@ public final class OtaUpdater {
         "https://github.com/dinhan0390-King/KuriMusic/releases/download/latest/ota-version.json";
     private static final String BUNDLE_URL =
         "https://github.com/dinhan0390-King/KuriMusic/releases/download/latest/ota-bundle.zip";
+    private static final String APK_DOWNLOAD_URL =
+        "https://github.com/dinhan0390-King/KuriMusic/releases/download/latest/KuriMusic.apk";
+    private static final String ALLOWED_MEDIA_URL_PREFIX =
+        "https://github.com/dinhan0390-King/KuriMusic/releases/download/";
+    private static final Pattern SAFE_SONG_ID = Pattern.compile("^[a-z0-9-]+$");
     private static final int CONNECT_TIMEOUT_MS = 8000;
     private static final int READ_TIMEOUT_MS = 30000;
+    private static final int MEDIA_READ_TIMEOUT_MS = 60000;
     private static final int MAX_REDIRECTS = 5;
 
     private final Context appContext;
     private final Bridge bridge;
     private final File otaDir;
+    private final File otaMediaDir;
     private final File stagingDir;
     private final File oldDir;
     private final File tmpZip;
     private final long apkVersionCode;
     private final ExecutorService executor = Executors.newSingleThreadExecutor();
+    private final ExecutorService mediaExecutor = Executors.newSingleThreadExecutor();
+    private final Set<String> inFlightVideos = Collections.synchronizedSet(new HashSet<>());
     private final Handler mainHandler = new Handler(Looper.getMainLooper());
     private final AtomicBoolean busy = new AtomicBoolean(false);
     private volatile String otaCanonicalPrefix;
+    private volatile String otaMediaCanonicalPrefix;
 
     public OtaUpdater(Context context, Bridge bridge) {
         this.appContext = context.getApplicationContext();
         this.bridge = bridge;
         File filesDir = appContext.getFilesDir();
         this.otaDir = new File(filesDir, "ota_web");
+        this.otaMediaDir = new File(filesDir, "ota_media");
         this.stagingDir = new File(filesDir, "ota_staging");
         this.oldDir = new File(filesDir, "ota_old");
         this.tmpZip = new File(filesDir, "ota_tmp.zip");
@@ -70,6 +87,10 @@ public final class OtaUpdater {
             //noinspection ResultOfMethodCallIgnored
             tmpZip.delete();
         }
+        if (!otaMediaDir.exists()) {
+            //noinspection ResultOfMethodCallIgnored
+            otaMediaDir.mkdirs();
+        }
         validateOrClearExistingOta();
         refreshCanonicalPrefix();
     }
@@ -80,6 +101,12 @@ public final class OtaUpdater {
             this.otaCanonicalPrefix = p.endsWith(File.separator) ? p : p + File.separator;
         } catch (IOException e) {
             this.otaCanonicalPrefix = null;
+        }
+        try {
+            String mp = otaMediaDir.getCanonicalPath();
+            this.otaMediaCanonicalPrefix = mp.endsWith(File.separator) ? mp : mp + File.separator;
+        } catch (IOException e) {
+            this.otaMediaCanonicalPrefix = null;
         }
     }
 
@@ -149,12 +176,98 @@ public final class OtaUpdater {
         }
     }
 
+    /**
+     * Resolve a cached offline video inside persistent ota_media/ (survives ota_web swaps).
+     */
+    public File resolveMediaFile(String requestPath) {
+        if (!otaMediaDir.isDirectory() || otaMediaCanonicalPrefix == null || requestPath == null) {
+            return null;
+        }
+        String clean = requestPath.startsWith("/") ? requestPath.substring(1) : requestPath;
+        if (clean.isEmpty() || clean.contains("\\")) {
+            return null;
+        }
+        for (String seg : clean.split("/")) {
+            if ("..".equals(seg)) {
+                return null;
+            }
+        }
+        File candidate = new File(otaMediaDir, clean);
+        if (!candidate.isFile() || candidate.length() < 102400L) {
+            return null;
+        }
+        try {
+            String canonical = candidate.getCanonicalPath();
+            if (!canonical.startsWith(otaMediaCanonicalPrefix)) {
+                return null;
+            }
+            return candidate;
+        } catch (IOException e) {
+            return null;
+        }
+    }
+
     public void scheduleStartupCheck() {
         mainHandler.postDelayed(() -> checkForUpdateInternal(false), 2500L);
     }
 
     public void shutdown() {
         executor.shutdownNow();
+        mediaExecutor.shutdownNow();
+    }
+
+    @JavascriptInterface
+    public void cacheVideo(String songId, String remoteUrl) {
+        if (songId == null || remoteUrl == null) return;
+        String safeId = songId.trim().toLowerCase(Locale.ROOT);
+        if (!SAFE_SONG_ID.matcher(safeId).matches()) return;
+        if (!remoteUrl.startsWith(ALLOWED_MEDIA_URL_PREFIX)) return;
+
+        File targetDir = new File(otaMediaDir, "songs/" + safeId);
+        File targetFile = new File(targetDir, "video.mp4");
+        if (targetFile.isFile() && targetFile.length() >= 102400L) {
+            return;
+        }
+        if (!inFlightVideos.add(safeId)) {
+            return;
+        }
+        mediaExecutor.execute(() -> {
+            File tmpFile = new File(targetDir, "video.mp4.tmp");
+            HttpURLConnection conn = null;
+            try {
+                if (!targetDir.exists() && !targetDir.mkdirs()) {
+                    return;
+                }
+                conn = openFollowingRedirects(remoteUrl, MEDIA_READ_TIMEOUT_MS);
+                try (InputStream in = conn.getInputStream();
+                     FileOutputStream out = new FileOutputStream(tmpFile)) {
+                    byte[] buf = new byte[32768];
+                    int n;
+                    while ((n = in.read(buf)) >= 0) {
+                        if (n > 0) out.write(buf, 0, n);
+                    }
+                }
+                if (tmpFile.isFile() && tmpFile.length() >= 102400L) {
+                    if (targetFile.exists()) {
+                        //noinspection ResultOfMethodCallIgnored
+                        targetFile.delete();
+                    }
+                    //noinspection ResultOfMethodCallIgnored
+                    tmpFile.renameTo(targetFile);
+                } else if (tmpFile.exists()) {
+                    //noinspection ResultOfMethodCallIgnored
+                    tmpFile.delete();
+                }
+            } catch (Exception ignored) {
+                if (tmpFile.exists()) {
+                    //noinspection ResultOfMethodCallIgnored
+                    tmpFile.delete();
+                }
+            } finally {
+                if (conn != null) conn.disconnect();
+                inFlightVideos.remove(safeId);
+            }
+        });
     }
 
     @JavascriptInterface
@@ -174,6 +287,17 @@ public final class OtaUpdater {
                 wv.reload();
             }
         });
+    }
+
+    @JavascriptInterface
+    public void openApkDownload() {
+        try {
+            Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse(APK_DOWNLOAD_URL));
+            intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+            appContext.startActivity(intent);
+        } catch (Exception ignored) {
+            emitStatus("error", "", "", "Không mở được trình duyệt để tải APK.");
+        }
     }
 
     @JavascriptInterface
@@ -208,14 +332,12 @@ public final class OtaUpdater {
                 String expectedSha = remote.optString("zipSha256", "").trim().toLowerCase(Locale.ROOT);
                 long minApkCode = remote.optLong("minApkVersionCode", 0L);
                 if (minApkCode > apkVersionCode) {
-                    if (userInitiated) {
-                        emitStatus(
-                            "error",
-                            remoteVersion,
-                            remoteCommit,
-                            "Có bài hát mới — hãy tải APK mới để thêm video."
-                        );
-                    }
+                    emitStatus(
+                        "apk-required",
+                        remoteVersion,
+                        remoteCommit,
+                        "Đã có bản " + remoteVersion + " thêm bài hát mới — bấm để tải APK mới."
+                    );
                     return;
                 }
                 if (remoteCommit.isEmpty()) {
@@ -329,12 +451,16 @@ public final class OtaUpdater {
     }
 
     private static HttpURLConnection openFollowingRedirects(String urlStr) throws IOException {
+        return openFollowingRedirects(urlStr, READ_TIMEOUT_MS);
+    }
+
+    private static HttpURLConnection openFollowingRedirects(String urlStr, int readTimeoutMs) throws IOException {
         String current = urlStr;
         for (int i = 0; i < MAX_REDIRECTS; i++) {
             HttpURLConnection conn = (HttpURLConnection) new URL(current).openConnection();
             conn.setInstanceFollowRedirects(false);
             conn.setConnectTimeout(CONNECT_TIMEOUT_MS);
-            conn.setReadTimeout(READ_TIMEOUT_MS);
+            conn.setReadTimeout(readTimeoutMs);
             conn.setRequestProperty("Cache-Control", "no-cache");
             conn.setRequestProperty("User-Agent", "KuriMusic-Android-OTA");
             int code = conn.getResponseCode();

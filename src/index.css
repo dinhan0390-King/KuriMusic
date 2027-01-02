@@ -286,6 +286,251 @@ button:active {
   gap: 14px;
 }
 
+.folders-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.frame-outer.is-wide .folders-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 1040px;
+  width: 100%;
+  margin: 0 auto;
+  gap: 20px;
+}
+
+.folder-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 26px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 2px solid rgba(44, 40, 34, 0.08);
+  box-shadow: 0 12px 30px rgba(44, 40, 34, 0.12);
+  cursor: pointer;
+  transition: transform 0.16s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+  touch-action: manipulation;
+}
+
+.folder-card.is-ghibli {
+  border-color: rgba(16, 185, 129, 0.28);
+}
+
+.folder-card.is-thomas {
+  border-color: rgba(14, 165, 233, 0.28);
+}
+
+.folder-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 38px rgba(44, 40, 34, 0.18);
+}
+
+.folder-card:active {
+  transform: scale(0.985);
+}
+
+.folder-cover-wrap {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: #1b2230;
+  overflow: hidden;
+}
+
+.folder-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.folder-cover-wrap::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.06) 0%, rgba(0, 0, 0, 0.0) 50%, rgba(0, 0, 0, 0.42) 100%);
+  pointer-events: none;
+}
+
+.folder-count-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.94);
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: #0369a1;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+}
+
+.folder-card.is-ghibli .folder-count-badge {
+  color: #047857;
+}
+
+.folder-thumbs-strip {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.folder-mini-thumb {
+  width: 48px;
+  height: 29px;
+  object-fit: cover;
+  border-radius: 7px;
+  border: 2px solid rgba(255, 255, 255, 0.95);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.folder-body {
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.folder-meta-col {
+  min-width: 0;
+  flex: 1;
+}
+
+.folder-title {
+  margin: 0;
+  font-family: 'Fredoka', 'Nunito', sans-serif;
+  font-size: 1.32rem;
+  font-weight: 700;
+  color: var(--kuri-ink);
+  line-height: 1.15;
+}
+
+.folder-subtitle {
+  margin: 3px 0 0;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--kuri-ink-muted);
+}
+
+.folder-play-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 14px;
+  border-radius: 999px;
+  background: #f96838;
+  color: #ffffff;
+  font-size: 0.84rem;
+  font-weight: 800;
+  white-space: nowrap;
+  flex-shrink: 0;
+  box-shadow: 0 6px 14px rgba(249, 104, 56, 0.32);
+}
+
+.folder-card.is-ghibli .folder-play-btn {
+  background: #10b981;
+  box-shadow: 0 6px 14px rgba(16, 185, 129, 0.32);
+}
+
+.folder-card.is-thomas .folder-play-btn {
+  background: #0ea5e9;
+  box-shadow: 0 6px 14px rgba(14, 165, 233, 0.32);
+}
+
+.btn-view-all-songs {
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 12px 16px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1.5px solid rgba(44, 40, 34, 0.12);
+  color: var(--kuri-ink);
+  font-size: 0.92rem;
+  font-weight: 800;
+  text-align: center;
+  transition: background 0.14s ease, transform 0.14s ease;
+}
+
+.btn-view-all-songs:hover {
+  background: #ffffff;
+  transform: translateY(-1px);
+}
+
+.folder-nav-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.frame-outer.is-wide .folder-nav-bar {
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+.folder-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1.5px solid rgba(44, 40, 34, 0.14);
+  color: var(--kuri-ink);
+  font-size: 0.84rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.folder-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  flex: 1;
+}
+
+.folder-tab-pill {
+  padding: 7px 13px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.8);
+  border: 1.5px solid rgba(44, 40, 34, 0.12);
+  color: var(--kuri-ink-muted);
+  font-size: 0.83rem;
+  font-weight: 800;
+  white-space: nowrap;
+  transition: all 0.14s ease;
+}
+
+.folder-tab-pill.active {
+  background: var(--kuri-ink);
+  border-color: var(--kuri-ink);
+  color: #ffffff;
+}
+
+.folder-tab-pill.is-ghibli.active {
+  background: #10b981;
+  border-color: #10b981;
+  color: #ffffff;
+}
+
+.folder-tab-pill.is-thomas.active {
+  background: #0ea5e9;
+  border-color: #0ea5e9;
+  color: #ffffff;
+}
+
 .frame-outer.is-wide .songs-grid {
   grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
   max-width: 1040px;
@@ -525,6 +770,16 @@ button:active {
   background: #dcfce7;
   border-color: #86efac;
   color: #14532d;
+}
+
+.ota-banner.is-apk-required {
+  background: #fef3c7;
+  border-color: #fcd34d;
+  color: #78350f;
+}
+
+.ota-banner.is-apk-required .ota-banner-btn {
+  background: #f96838;
 }
 
 .ota-banner.is-error {

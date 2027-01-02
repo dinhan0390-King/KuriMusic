@@ -1,7 +1,7 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Capacitor } from '@capacitor/core';
 import { App as CapApp } from '@capacitor/app';
-import type { AppScreen, LyricLine, PlayMode, SongData } from './types/song';
+import type { AppScreen, LibraryFolder, LyricLine, PlayMode, SongData } from './types/song';
 import { clearLyricsOverride, loadBuiltInSongs, saveLyricsOverride } from './data/songs';
 import { PhoneFrame } from './components/PhoneFrame';
 import { LibraryScreen } from './components/LibraryScreen';
@@ -15,11 +15,14 @@ export const App: React.FC = () => {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [screen, setScreen] = useState<AppScreen>('library');
+  const [activeFolder, setActiveFolder] = useState<LibraryFolder>('root');
   const [activeSongId, setActiveSongId] = useState<string | null>(null);
   const [playMode, setPlayMode] = useState<PlayMode>('auto-next');
   const [queueIds, setQueueIds] = useState<string[] | null>(null);
   const [warmFilter, setWarmFilter] = useState(false);
   const historyRef = useRef<string[]>([]);
+  const activeFolderRef = useRef<LibraryFolder>('root');
+  activeFolderRef.current = activeFolder;
 
   useEffect(() => {
     loadBuiltInSongs()
@@ -33,13 +36,17 @@ export const App: React.FC = () => {
       });
   }, []);
 
-  // Android hardware back button returns to list instead of exiting the app
+  // Android hardware back button navigates sync -> player -> folder -> root -> exit
   useEffect(() => {
     if (!Capacitor.isNativePlatform()) return;
     const listener = CapApp.addListener('backButton', () => {
       setScreen((prev) => {
         if (prev === 'sync') return 'player';
         if (prev === 'player') return 'library';
+        if (activeFolderRef.current !== 'root') {
+          setActiveFolder('root');
+          return 'library';
+        }
         CapApp.exitApp();
         return prev;
       });
@@ -219,6 +226,8 @@ export const App: React.FC = () => {
       {!loading && !error && screen === 'library' && (
         <LibraryScreen
           songs={songs}
+          activeFolder={activeFolder}
+          onSelectFolder={setActiveFolder}
           warmFilter={warmFilter}
           onToggleWarmFilter={() => setWarmFilter((v) => !v)}
           onPlaySong={handlePlaySong}

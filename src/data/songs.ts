@@ -23,7 +23,9 @@ export async function loadBuiltInSongs(): Promise<SongData[]> {
         throw new Error(`Không tải được ${p} (${res.status})`);
       }
       const song = (await res.json()) as SongData;
-      return applySavedOverride(song);
+      const derivedCategory =
+        song.category ?? (/ghibli/i.test(song.subtitle || '') ? 'ghibli' : 'thomas');
+      return applySavedOverride({ ...song, category: derivedCategory });
     }),
   );
 

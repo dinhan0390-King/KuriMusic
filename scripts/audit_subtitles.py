@@ -206,7 +206,7 @@ def main() -> None:
     failed = [r for r in rows if r["status"] == "FAIL"]
 
     md = [
-        "# KuriMusic — Báo cáo kiểm định phụ đề (60 bài hát HD)",
+        f"# KuriMusic — Báo cáo kiểm định phụ đề ({len(rows)} bài hát HD)",
         "",
         f"- **Tổng số bài:** {len(rows)}",
         f"- **ĐẠT chuẩn nghiêm khắc (PASS):** **{passed} / {len(rows)}**",

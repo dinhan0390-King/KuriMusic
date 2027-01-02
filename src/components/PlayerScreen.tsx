@@ -21,6 +21,7 @@ import {
 } from 'lucide-react';
 import type { CursorMode, PlayMode, SongData } from '../types/song';
 import { formatTime } from '../data/songs';
+import { cacheRemoteVideo } from '../utils/ota';
 import { SingAlongStage } from './SingAlongStage';
 
 interface PlayerScreenProps {
@@ -87,7 +88,11 @@ export const PlayerScreen: React.FC<PlayerScreenProps> = ({
   const [isFullscreen, setIsFullscreen] = useState<boolean>(false);
   const [transitionToast, setTransitionToast] = useState<{ seq: number; title: string } | null>(null);
   const [videoError, setVideoError] = useState<string | null>(null);
+  const [useRemoteSrc, setUseRemoteSrc] = useState<boolean>(false);
   const toastSeqRef = useRef<number>(0);
+
+  const activeVideoSrc =
+    useRemoteSrc && song.remoteVideoUrl ? song.remoteVideoUrl : song.videoUrl;
 
   playbackRateRef.current = playbackRate;
 
@@ -166,6 +171,7 @@ export const PlayerScreen: React.FC<PlayerScreenProps> = ({
     setCursorMode(song.defaultCursor || 'steam');
     setChromeVisible(true);
     setVideoError(null);
+    setUseRemoteSrc(false);
 
     if (isSongSwitch) {
       if (toastTimerRef.current !== null) {
@@ -178,14 +184,17 @@ export const PlayerScreen: React.FC<PlayerScreenProps> = ({
         toastTimerRef.current = null;
       }, 2800);
     }
+  }, [song.id, song.duration, song.defaultCursor, song.title]);
 
+  // Load & autoplay whenever switching songs OR falling back seamlessly to remote HTTPS stream
+  useEffect(() => {
     const v = videoRef.current;
     if (!v) return;
     v.currentTime = 0;
     v.playbackRate = playbackRateRef.current;
     v.load();
     tryAutoPlay();
-  }, [song.id, song.duration, song.defaultCursor, song.title, tryAutoPlay]);
+  }, [song.id, activeVideoSrc, tryAutoPlay]);
 
   useEffect(() => {
     const v = videoRef.current;
@@ -389,7 +398,7 @@ export const PlayerScreen: React.FC<PlayerScreenProps> = ({
           <video
             ref={videoRef}
             className="video-el"
-            src={song.videoUrl}
+            src={activeVideoSrc}
             poster={song.posterUrl}
             playsInline
             autoPlay
@@ -412,8 +421,19 @@ export const PlayerScreen: React.FC<PlayerScreenProps> = ({
             }}
             onPause={() => setIsPlaying(false)}
             onError={() => {
+              if (!useRemoteSrc && song.remoteVideoUrl) {
+                setVideoError(null);
+                wantAutoPlayRef.current = true;
+                setUseRemoteSrc(true);
+                cacheRemoteVideo(song.id, song.remoteVideoUrl);
+                return;
+              }
               setIsPlaying(false);
-              setVideoError('Không phát được video bài này. Vui lòng thử lại hoặc chuyển bài tiếp.');
+              setVideoError(
+                song.remoteVideoUrl
+                  ? 'Video bài mới cần mạng Wi-Fi/4G lần đầu để phát. Hãy bật mạng rồi bấm Thử lại.'
+                  : 'Không phát được video bài này. Vui lòng thử lại hoặc chuyển bài tiếp.',
+              );
             }}
             onEnded={() => {
               setIsPlaying(false);

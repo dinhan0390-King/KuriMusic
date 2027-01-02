@@ -1,0 +1,800 @@
+{
+  "id": "asagohan-no-uta",
+  "title": "朝ごはんの歌 (Breakfast Song)",
+  "subtitle": "Megumi Watada • Studio Ghibli",
+  "videoUrl": "songs/asagohan-no-uta/video.mp4",
+  "posterUrl": "songs/asagohan-no-uta/poster.jpg",
+  "duration": 178.21,
+  "defaultCursor": "steam",
+  "lines": [
+    {
+      "id": "line-1",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 9.5,
+      "end": 14.683,
+      "words": [
+        {
+          "text": "おなべは",
+          "start": 9.5,
+          "end": 10.678
+        },
+        {
+          "text": "ぐらぐら",
+          "start": 10.678,
+          "end": 11.856
+        },
+        {
+          "text": "おかまは",
+          "start": 11.856,
+          "end": 13.033
+        },
+        {
+          "text": "しゅーしゅー",
+          "start": 13.033,
+          "end": 14.683
+        }
+      ]
+    },
+    {
+      "id": "line-2",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 17.3,
+      "end": 20.6,
+      "words": [
+        {
+          "text": "おと",
+          "start": 17.3,
+          "end": 18.125
+        },
+        {
+          "text": "うふ",
+          "start": 18.125,
+          "end": 18.95
+        },
+        {
+          "text": "ふるふる",
+          "start": 18.95,
+          "end": 20.6
+        }
+      ]
+    },
+    {
+      "id": "line-3",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 20.7,
+      "end": 24.0,
+      "words": [
+        {
+          "text": "なっ",
+          "start": 20.7,
+          "end": 21.433
+        },
+        {
+          "text": "とうは",
+          "start": 21.433,
+          "end": 22.533
+        },
+        {
+          "text": "ねばねば",
+          "start": 22.533,
+          "end": 24.0
+        }
+      ]
+    },
+    {
+      "id": "line-4",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 25.0,
+      "end": 28.7,
+      "words": [
+        {
+          "text": "やけた",
+          "start": 25.0,
+          "end": 25.653
+        },
+        {
+          "text": "フライパンに",
+          "start": 25.653,
+          "end": 26.959
+        },
+        {
+          "text": "たまごを",
+          "start": 26.959,
+          "end": 27.829
+        },
+        {
+          "text": "おとして",
+          "start": 27.829,
+          "end": 28.7
+        }
+      ]
+    },
+    {
+      "id": "line-5",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 28.8,
+      "end": 31.6,
+      "words": [
+        {
+          "text": "おなべに",
+          "start": 28.8,
+          "end": 29.92
+        },
+        {
+          "text": "みそを",
+          "start": 29.92,
+          "end": 30.76
+        },
+        {
+          "text": "といて",
+          "start": 30.76,
+          "end": 31.6
+        }
+      ]
+    },
+    {
+      "id": "line-6",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 32.9,
+      "end": 36.2,
+      "words": [
+        {
+          "text": "ごはんは",
+          "start": 32.9,
+          "end": 34.0
+        },
+        {
+          "text": "おひつに",
+          "start": 34.0,
+          "end": 35.1
+        },
+        {
+          "text": "うつして",
+          "start": 35.1,
+          "end": 36.2
+        }
+      ]
+    },
+    {
+      "id": "line-7",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 36.3,
+      "end": 40.1,
+      "words": [
+        {
+          "text": "したくは",
+          "start": 36.3,
+          "end": 37.82
+        },
+        {
+          "text": "じょう",
+          "start": 37.82,
+          "end": 38.96
+        },
+        {
+          "text": "じょう",
+          "start": 38.96,
+          "end": 40.1
+        }
+      ]
+    },
+    {
+      "id": "line-8",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 40.2,
+      "end": 43.0,
+      "words": [
+        {
+          "text": "みんなを",
+          "start": 40.2,
+          "end": 41.6
+        },
+        {
+          "text": "おこして",
+          "start": 41.6,
+          "end": 43.0
+        }
+      ]
+    },
+    {
+      "id": "line-9",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 43.7,
+      "end": 47.3,
+      "words": [
+        {
+          "text": "みんなが",
+          "start": 43.7,
+          "end": 45.3
+        },
+        {
+          "text": "そろっ",
+          "start": 45.3,
+          "end": 46.5
+        },
+        {
+          "text": "たら",
+          "start": 46.5,
+          "end": 47.3
+        }
+      ]
+    },
+    {
+      "id": "line-10",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 48.0,
+      "end": 51.0,
+      "words": [
+        {
+          "text": "さあ",
+          "start": 48.0,
+          "end": 48.545
+        },
+        {
+          "text": "たくさん",
+          "start": 48.545,
+          "end": 49.636
+        },
+        {
+          "text": "めしあがれ",
+          "start": 49.636,
+          "end": 51.0
+        }
+      ]
+    },
+    {
+      "id": "line-11",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 51.1,
+      "end": 54.927,
+      "words": [
+        {
+          "text": "おひさまも",
+          "start": 51.1,
+          "end": 52.75
+        },
+        {
+          "text": "かがや",
+          "start": 52.8,
+          "end": 53.864
+        },
+        {
+          "text": "いてる",
+          "start": 53.864,
+          "end": 54.927
+        }
+      ]
+    },
+    {
+      "id": "line-12",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 55.1,
+      "end": 61.773,
+      "words": [
+        {
+          "text": "みんな",
+          "start": 55.1,
+          "end": 56.75
+        },
+        {
+          "text": "わた",
+          "start": 56.8,
+          "end": 58.109
+        },
+        {
+          "text": "しが",
+          "start": 58.109,
+          "end": 59.418
+        },
+        {
+          "text": "つくっ",
+          "start": 59.418,
+          "end": 61.068
+        },
+        {
+          "text": "た",
+          "start": 61.118,
+          "end": 61.773
+        }
+      ]
+    },
+    {
+      "id": "line-13",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 62.4,
+      "end": 65.85,
+      "words": [
+        {
+          "text": "いそ",
+          "start": 62.4,
+          "end": 63.3
+        },
+        {
+          "text": "いで",
+          "start": 63.3,
+          "end": 64.2
+        },
+        {
+          "text": "いそいで",
+          "start": 64.2,
+          "end": 65.85
+        }
+      ]
+    },
+    {
+      "id": "line-14",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 66.1,
+      "end": 69.7,
+      "words": [
+        {
+          "text": "あじ",
+          "start": 66.1,
+          "end": 66.9
+        },
+        {
+          "text": "わって",
+          "start": 66.9,
+          "end": 68.1
+        },
+        {
+          "text": "たべてね",
+          "start": 68.1,
+          "end": 69.7
+        }
+      ]
+    },
+    {
+      "id": "line-15",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 86.3,
+      "end": 89.8,
+      "words": [
+        {
+          "text": "あわじゅうじゅう",
+          "start": 86.3,
+          "end": 87.856
+        },
+        {
+          "text": "あぶらも",
+          "start": 87.856,
+          "end": 88.633
+        },
+        {
+          "text": "じゅわじゅわ",
+          "start": 88.633,
+          "end": 89.8
+        }
+      ]
+    },
+    {
+      "id": "line-16",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 93.0,
+      "end": 97.0,
+      "words": [
+        {
+          "text": "みみたぶ",
+          "start": 93.0,
+          "end": 94.067
+        },
+        {
+          "text": "つまんで",
+          "start": 94.067,
+          "end": 95.133
+        },
+        {
+          "text": "みずで",
+          "start": 95.133,
+          "end": 95.933
+        },
+        {
+          "text": "ひやして",
+          "start": 95.933,
+          "end": 97.0
+        }
+      ]
+    },
+    {
+      "id": "line-17",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 97.1,
+      "end": 99.9,
+      "words": [
+        {
+          "text": "そんな",
+          "start": 97.1,
+          "end": 97.94
+        },
+        {
+          "text": "ひま",
+          "start": 97.94,
+          "end": 98.5
+        },
+        {
+          "text": "ありません",
+          "start": 98.5,
+          "end": 99.9
+        }
+      ]
+    },
+    {
+      "id": "line-18",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 100.6,
+      "end": 102.8,
+      "words": [
+        {
+          "text": "きゅうりを",
+          "start": 100.6,
+          "end": 101.822
+        },
+        {
+          "text": "きざんで",
+          "start": 101.822,
+          "end": 102.8
+        }
+      ]
+    },
+    {
+      "id": "line-19",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 102.9,
+      "end": 104.9,
+      "words": [
+        {
+          "text": "こばちに",
+          "start": 102.9,
+          "end": 103.9
+        },
+        {
+          "text": "わけたら",
+          "start": 103.9,
+          "end": 104.9
+        }
+      ]
+    },
+    {
+      "id": "line-20",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 105.0,
+      "end": 108.0,
+      "words": [
+        {
+          "text": "みそしるに",
+          "start": 105.0,
+          "end": 106.5
+        },
+        {
+          "text": "ねぎ",
+          "start": 106.5,
+          "end": 107.1
+        },
+        {
+          "text": "ぱっぱ",
+          "start": 107.1,
+          "end": 108.0
+        }
+      ]
+    },
+    {
+      "id": "line-21",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 108.1,
+      "end": 110.5,
+      "words": [
+        {
+          "text": "おちゃわん",
+          "start": 108.1,
+          "end": 109.433
+        },
+        {
+          "text": "ならべて",
+          "start": 109.433,
+          "end": 110.5
+        }
+      ]
+    },
+    {
+      "id": "line-22",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 110.6,
+      "end": 112.4,
+      "words": [
+        {
+          "text": "おはしも",
+          "start": 110.6,
+          "end": 111.5
+        },
+        {
+          "text": "くばって",
+          "start": 111.5,
+          "end": 112.4
+        }
+      ]
+    },
+    {
+      "id": "line-23",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 112.5,
+      "end": 116.1,
+      "words": [
+        {
+          "text": "したくは",
+          "start": 112.5,
+          "end": 113.94
+        },
+        {
+          "text": "じょう",
+          "start": 113.94,
+          "end": 115.02
+        },
+        {
+          "text": "じょう",
+          "start": 115.02,
+          "end": 116.1
+        }
+      ]
+    },
+    {
+      "id": "line-24",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 116.2,
+      "end": 119.0,
+      "words": [
+        {
+          "text": "ねむそうな",
+          "start": 116.2,
+          "end": 117.756
+        },
+        {
+          "text": "かおして",
+          "start": 117.756,
+          "end": 119.0
+        }
+      ]
+    },
+    {
+      "id": "line-25",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 120.0,
+      "end": 123.4,
+      "words": [
+        {
+          "text": "みんなが",
+          "start": 120.0,
+          "end": 121.511
+        },
+        {
+          "text": "そろっ",
+          "start": 121.511,
+          "end": 122.644
+        },
+        {
+          "text": "たら",
+          "start": 122.644,
+          "end": 123.4
+        }
+      ]
+    },
+    {
+      "id": "line-26",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 123.5,
+      "end": 126.8,
+      "words": [
+        {
+          "text": "さあ",
+          "start": 123.5,
+          "end": 124.1
+        },
+        {
+          "text": "たくさん",
+          "start": 124.1,
+          "end": 125.3
+        },
+        {
+          "text": "めしあがれ",
+          "start": 125.3,
+          "end": 126.8
+        }
+      ]
+    },
+    {
+      "id": "line-27",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 126.9,
+      "end": 130.95,
+      "words": [
+        {
+          "text": "きょうも",
+          "start": 126.9,
+          "end": 128.1
+        },
+        {
+          "text": "いちにち",
+          "start": 128.1,
+          "end": 129.3
+        },
+        {
+          "text": "がんばろうね",
+          "start": 129.3,
+          "end": 130.95
+        }
+      ]
+    },
+    {
+      "id": "line-28",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 131.2,
+      "end": 136.541,
+      "words": [
+        {
+          "text": "みんな",
+          "start": 131.2,
+          "end": 132.782
+        },
+        {
+          "text": "わた",
+          "start": 132.782,
+          "end": 133.836
+        },
+        {
+          "text": "しが",
+          "start": 133.836,
+          "end": 134.891
+        },
+        {
+          "text": "つくった",
+          "start": 134.891,
+          "end": 136.541
+        }
+      ]
+    },
+    {
+      "id": "line-29",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 143.2,
+      "end": 145.37,
+      "words": [
+        {
+          "text": "でも",
+          "start": 143.2,
+          "end": 143.72
+        },
+        {
+          "text": "ちこくしないでね",
+          "start": 143.72,
+          "end": 145.37
+        }
+      ]
+    },
+    {
+      "id": "line-30",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 145.9,
+      "end": 149.989,
+      "words": [
+        {
+          "text": "みんなで",
+          "start": 145.9,
+          "end": 147.55
+        },
+        {
+          "text": "あさ",
+          "start": 147.6,
+          "end": 148.556
+        },
+        {
+          "text": "ごはん",
+          "start": 148.556,
+          "end": 149.989
+        }
+      ]
+    },
+    {
+      "id": "line-31",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 150.3,
+      "end": 153.5,
+      "words": [
+        {
+          "text": "わた",
+          "start": 150.3,
+          "end": 151.1
+        },
+        {
+          "text": "しが",
+          "start": 151.1,
+          "end": 151.9
+        },
+        {
+          "text": "つくった",
+          "start": 151.9,
+          "end": 153.5
+        }
+      ]
+    },
+    {
+      "id": "line-32",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 153.6,
+      "end": 157.15,
+      "words": [
+        {
+          "text": "いそ",
+          "start": 153.6,
+          "end": 154.55
+        },
+        {
+          "text": "いで",
+          "start": 154.55,
+          "end": 155.5
+        },
+        {
+          "text": "いそいで",
+          "start": 155.5,
+          "end": 157.15
+        }
+      ]
+    },
+    {
+      "id": "line-33",
+      "speaker": "めぐみ",
+      "speakerColor": "#fb923c",
+      "start": 158.0,
+      "end": 160.8,
+      "words": [
+        {
+          "text": "でも",
+          "start": 158.0,
+          "end": 158.509
+        },
+        {
+          "text": "あじわって",
+          "start": 158.509,
+          "end": 159.782
+        },
+        {
+          "text": "たべてね",
+          "start": 159.782,
+          "end": 160.8
+        }
+      ]
+    }
+  ],
+  "category": "ghibli",
+  "remoteVideoUrl": "https://github.com/dinhan0390-King/KuriMusic/releases/download/media-stream/asagohan-no-uta.mp4"
+}

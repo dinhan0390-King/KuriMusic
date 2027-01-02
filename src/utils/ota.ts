@@ -1,5 +1,5 @@
 export interface OtaUpdateEvent {
-  status: 'idle' | 'checking' | 'downloading' | 'ready' | 'up-to-date' | 'error';
+  status: 'idle' | 'checking' | 'downloading' | 'ready' | 'apk-required' | 'up-to-date' | 'error';
   version?: string;
   commit?: string;
   message?: string;
@@ -8,6 +8,8 @@ export interface OtaUpdateEvent {
 interface KuriOtaBridge {
   checkForUpdate: () => void;
   applyUpdate: () => void;
+  openApkDownload?: () => void;
+  cacheVideo?: (songId: string, remoteUrl: string) => void;
   getCurrentInfo: () => string;
 }
 
@@ -27,6 +29,14 @@ export function triggerOtaCheck(): void {
 
 export function applyOtaReload(): void {
   window.KuriOta?.applyUpdate();
+}
+
+export function openApkDownload(): void {
+  window.KuriOta?.openApkDownload?.();
+}
+
+export function cacheRemoteVideo(songId: string, remoteUrl: string): void {
+  window.KuriOta?.cacheVideo?.(songId, remoteUrl);
 }
 
 export function getOtaCurrentInfo(): { version?: string; commit?: string; otaActive?: boolean } {
