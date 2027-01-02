@@ -149,7 +149,7 @@ jobs:
           sha = hashlib.sha256(out_zip.read_bytes()).hexdigest()
           meta = json.loads((dist / "ota-version.json").read_text("utf-8"))
           meta["zipSha256"] = sha
-          meta["minApkVersionCode"] = 11
+          meta["minApkVersionCode"] = 12
           meta["bundleSize"] = out_zip.stat().st_size
           meta["fileCount"] = count
           meta["buildTime"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -221,9 +221,21 @@ jobs:
               echo "::error::Failed to upload release assets to 'latest' after 3 attempts."
               exit 1
             fi
-            gh release edit latest \
-              --title "KuriMusic v${VERSION} (${SONG_COUNT} HD Songs + Auto-Update OTA)" \
-              --notes "$NOTES"
+            edited=false
+            for attempt in 1 2 3; do
+              if gh release edit latest \
+                --title "KuriMusic v${VERSION} (${SONG_COUNT} HD Songs + Auto-Update OTA)" \
+                --notes "$NOTES"; then
+                edited=true
+                break
+              fi
+              echo "Release edit attempt ${attempt} failed."
+              if [ "$attempt" -lt 3 ]; then sleep 5; fi
+            done
+            if [ "$edited" != "true" ]; then
+              echo "::error::Failed to update release 'latest' title/notes after 3 attempts."
+              exit 1
+            fi
           else
             gh release create latest KuriMusic.apk ota-bundle.zip ota-version.json \
               --title "KuriMusic v${VERSION} (${SONG_COUNT} HD Songs + Auto-Update OTA)" \

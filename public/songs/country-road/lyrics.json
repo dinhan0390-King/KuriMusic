@@ -1,0 +1,805 @@
+{
+  "id": "country-road",
+  "title": "カントリー・ロード (Country Road)",
+  "subtitle": "Megumi Watada • Studio Ghibli",
+  "videoUrl": "songs/country-road/video.mp4",
+  "posterUrl": "songs/country-road/poster.jpg",
+  "duration": 262.5,
+  "defaultCursor": "steam",
+  "lines": [
+    {
+      "id": "line-1",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 14.0,
+      "end": 17.22,
+      "words": [
+        {
+          "text": "カントリー",
+          "start": 14.0,
+          "end": 15.65
+        },
+        {
+          "text": "ロード",
+          "start": 15.72,
+          "end": 17.22
+        }
+      ]
+    },
+    {
+      "id": "line-2",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 18.1,
+      "end": 21.47,
+      "words": [
+        {
+          "text": "このみち",
+          "start": 18.1,
+          "end": 19.75
+        },
+        {
+          "text": "ずっと",
+          "start": 19.82,
+          "end": 21.47
+        }
+      ]
+    },
+    {
+      "id": "line-3",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 22.1,
+      "end": 25.212,
+      "words": [
+        {
+          "text": "ゆけば",
+          "start": 22.1,
+          "end": 23.562
+        },
+        {
+          "text": "あのまちに",
+          "start": 23.562,
+          "end": 25.212
+        }
+      ]
+    },
+    {
+      "id": "line-4",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 26.1,
+      "end": 29.464,
+      "words": [
+        {
+          "text": "つづいてる",
+          "start": 26.1,
+          "end": 27.75
+        },
+        {
+          "text": "きがする",
+          "start": 27.82,
+          "end": 29.464
+        }
+      ]
+    },
+    {
+      "id": "line-5",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 29.9,
+      "end": 32.858,
+      "words": [
+        {
+          "text": "カントリー",
+          "start": 29.9,
+          "end": 31.55
+        },
+        {
+          "text": "ロード",
+          "start": 31.62,
+          "end": 32.858
+        }
+      ]
+    },
+    {
+      "id": "line-6",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 38.8,
+      "end": 40.45,
+      "words": [
+        {
+          "text": "ひとりぼっち",
+          "start": 38.8,
+          "end": 40.45
+        }
+      ]
+    },
+    {
+      "id": "line-7",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 42.2,
+      "end": 43.85,
+      "words": [
+        {
+          "text": "おそれずに",
+          "start": 42.2,
+          "end": 43.85
+        }
+      ]
+    },
+    {
+      "id": "line-8",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 45.6,
+      "end": 47.25,
+      "words": [
+        {
+          "text": "いきようと",
+          "start": 45.6,
+          "end": 47.25
+        }
+      ]
+    },
+    {
+      "id": "line-9",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 48.7,
+      "end": 50.35,
+      "words": [
+        {
+          "text": "ゆめみてた",
+          "start": 48.7,
+          "end": 50.35
+        }
+      ]
+    },
+    {
+      "id": "line-10",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 52.5,
+      "end": 55.87,
+      "words": [
+        {
+          "text": "さみしさ",
+          "start": 52.5,
+          "end": 54.15
+        },
+        {
+          "text": "おしこめて",
+          "start": 54.22,
+          "end": 55.87
+        }
+      ]
+    },
+    {
+      "id": "line-11",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 57.6,
+      "end": 60.493,
+      "words": [
+        {
+          "text": "つよい",
+          "start": 57.6,
+          "end": 58.843
+        },
+        {
+          "text": "じぶんを",
+          "start": 58.843,
+          "end": 60.493
+        }
+      ]
+    },
+    {
+      "id": "line-12",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 60.6,
+      "end": 63.6,
+      "words": [
+        {
+          "text": "まもって",
+          "start": 60.6,
+          "end": 62.25
+        },
+        {
+          "text": "いこう",
+          "start": 62.314,
+          "end": 63.6
+        }
+      ]
+    },
+    {
+      "id": "line-13",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 63.7,
+      "end": 66.2,
+      "words": [
+        {
+          "text": "カントリー",
+          "start": 63.7,
+          "end": 65.263
+        },
+        {
+          "text": "ロード",
+          "start": 65.263,
+          "end": 66.2
+        }
+      ]
+    },
+    {
+      "id": "line-14",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 66.5,
+      "end": 69.87,
+      "words": [
+        {
+          "text": "このみち",
+          "start": 66.5,
+          "end": 68.15
+        },
+        {
+          "text": "ずっと",
+          "start": 68.22,
+          "end": 69.87
+        }
+      ]
+    },
+    {
+      "id": "line-15",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 72.3,
+      "end": 75.67,
+      "words": [
+        {
+          "text": "ゆけば",
+          "start": 72.3,
+          "end": 73.95
+        },
+        {
+          "text": "あのまちに",
+          "start": 74.02,
+          "end": 75.67
+        }
+      ]
+    },
+    {
+      "id": "line-16",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 77.6,
+      "end": 80.97,
+      "words": [
+        {
+          "text": "つづいてる",
+          "start": 77.6,
+          "end": 79.25
+        },
+        {
+          "text": "きがする",
+          "start": 79.32,
+          "end": 80.97
+        }
+      ]
+    },
+    {
+      "id": "line-17",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 83.3,
+      "end": 88.895,
+      "words": [
+        {
+          "text": "カント",
+          "start": 83.3,
+          "end": 84.95
+        },
+        {
+          "text": "リー",
+          "start": 85.02,
+          "end": 86.57
+        },
+        {
+          "text": "ロー",
+          "start": 86.57,
+          "end": 88.12
+        },
+        {
+          "text": "ド",
+          "start": 88.12,
+          "end": 88.895
+        }
+      ]
+    },
+    {
+      "id": "line-18",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 93.1,
+      "end": 96.47,
+      "words": [
+        {
+          "text": "あるきつかれ",
+          "start": 93.1,
+          "end": 94.75
+        },
+        {
+          "text": "たたずむと",
+          "start": 94.82,
+          "end": 96.47
+        }
+      ]
+    },
+    {
+      "id": "line-19",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 99.5,
+      "end": 103.909,
+      "words": [
+        {
+          "text": "うかんでくる",
+          "start": 99.5,
+          "end": 101.15
+        },
+        {
+          "text": "ふるさとの",
+          "start": 101.22,
+          "end": 102.87
+        },
+        {
+          "text": "まち",
+          "start": 102.94,
+          "end": 103.909
+        }
+      ]
+    },
+    {
+      "id": "line-20",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 106.5,
+      "end": 112.1,
+      "words": [
+        {
+          "text": "おかを",
+          "start": 106.5,
+          "end": 108.15
+        },
+        {
+          "text": "まく",
+          "start": 108.18,
+          "end": 109.3
+        },
+        {
+          "text": "さかの",
+          "start": 109.3,
+          "end": 110.95
+        },
+        {
+          "text": "みち",
+          "start": 110.98,
+          "end": 112.1
+        }
+      ]
+    },
+    {
+      "id": "line-21",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 112.2,
+      "end": 116.65,
+      "words": [
+        {
+          "text": "そんな",
+          "start": 112.2,
+          "end": 113.6
+        },
+        {
+          "text": "ぼくを",
+          "start": 113.6,
+          "end": 115.0
+        },
+        {
+          "text": "しかっている",
+          "start": 115.0,
+          "end": 116.65
+        }
+      ]
+    },
+    {
+      "id": "line-22",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 117.9,
+      "end": 121.27,
+      "words": [
+        {
+          "text": "カントリー",
+          "start": 117.9,
+          "end": 119.55
+        },
+        {
+          "text": "ロード",
+          "start": 119.62,
+          "end": 121.27
+        }
+      ]
+    },
+    {
+      "id": "line-23",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 124.0,
+      "end": 129.09,
+      "words": [
+        {
+          "text": "このみち",
+          "start": 124.0,
+          "end": 125.65
+        },
+        {
+          "text": "ずっと",
+          "start": 125.72,
+          "end": 127.37
+        },
+        {
+          "text": "ゆけば",
+          "start": 127.44,
+          "end": 129.09
+        }
+      ]
+    },
+    {
+      "id": "line-24",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 130.8,
+      "end": 134.17,
+      "words": [
+        {
+          "text": "あのまちに",
+          "start": 130.8,
+          "end": 132.45
+        },
+        {
+          "text": "つづいてる",
+          "start": 132.52,
+          "end": 134.17
+        }
+      ]
+    },
+    {
+      "id": "line-25",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 136.7,
+      "end": 141.615,
+      "words": [
+        {
+          "text": "きがする",
+          "start": 136.7,
+          "end": 138.35
+        },
+        {
+          "text": "カントリー",
+          "start": 138.42,
+          "end": 140.07
+        },
+        {
+          "text": "ロード",
+          "start": 140.14,
+          "end": 141.615
+        }
+      ]
+    },
+    {
+      "id": "line-26",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 175.4,
+      "end": 178.77,
+      "words": [
+        {
+          "text": "くじけそうな",
+          "start": 175.4,
+          "end": 177.05
+        },
+        {
+          "text": "ときだって",
+          "start": 177.12,
+          "end": 178.77
+        }
+      ]
+    },
+    {
+      "id": "line-27",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 180.3,
+      "end": 184.965,
+      "words": [
+        {
+          "text": "けっして",
+          "start": 180.3,
+          "end": 181.808
+        },
+        {
+          "text": "なみだは",
+          "start": 181.808,
+          "end": 183.315
+        },
+        {
+          "text": "みせないで",
+          "start": 183.315,
+          "end": 184.965
+        }
+      ]
+    },
+    {
+      "id": "line-28",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 186.2,
+      "end": 189.57,
+      "words": [
+        {
+          "text": "こころなしか",
+          "start": 186.2,
+          "end": 187.85
+        },
+        {
+          "text": "ほちょうが",
+          "start": 187.92,
+          "end": 189.57
+        }
+      ]
+    },
+    {
+      "id": "line-29",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 190.2,
+      "end": 195.733,
+      "words": [
+        {
+          "text": "はやくなって",
+          "start": 190.2,
+          "end": 191.85
+        },
+        {
+          "text": "ゆく",
+          "start": 191.92,
+          "end": 192.683
+        },
+        {
+          "text": "おもいで",
+          "start": 192.683,
+          "end": 194.208
+        },
+        {
+          "text": "けすため",
+          "start": 194.208,
+          "end": 195.733
+        }
+      ]
+    },
+    {
+      "id": "line-30",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 198.6,
+      "end": 201.97,
+      "words": [
+        {
+          "text": "カントリー",
+          "start": 198.6,
+          "end": 200.25
+        },
+        {
+          "text": "ロード",
+          "start": 200.32,
+          "end": 201.97
+        }
+      ]
+    },
+    {
+      "id": "line-31",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 204.1,
+      "end": 209.07,
+      "words": [
+        {
+          "text": "このみち",
+          "start": 204.1,
+          "end": 205.7
+        },
+        {
+          "text": "ふるさとへ",
+          "start": 205.7,
+          "end": 207.35
+        },
+        {
+          "text": "つづいても",
+          "start": 207.42,
+          "end": 209.07
+        }
+      ]
+    },
+    {
+      "id": "line-32",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 209.8,
+      "end": 213.1,
+      "words": [
+        {
+          "text": "ぼくは",
+          "start": 209.8,
+          "end": 211.45
+        },
+        {
+          "text": "いかないさ",
+          "start": 211.45,
+          "end": 213.1
+        }
+      ]
+    },
+    {
+      "id": "line-33",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 214.3,
+      "end": 215.95,
+      "words": [
+        {
+          "text": "いけない",
+          "start": 214.3,
+          "end": 215.95
+        }
+      ]
+    },
+    {
+      "id": "line-34",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 220.6,
+      "end": 223.482,
+      "words": [
+        {
+          "text": "カントリー",
+          "start": 220.6,
+          "end": 222.25
+        },
+        {
+          "text": "ロード",
+          "start": 222.32,
+          "end": 223.482
+        }
+      ]
+    },
+    {
+      "id": "line-35",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 223.8,
+      "end": 226.645,
+      "words": [
+        {
+          "text": "カントリー",
+          "start": 223.8,
+          "end": 225.45
+        },
+        {
+          "text": "ロード",
+          "start": 225.52,
+          "end": 226.645
+        }
+      ]
+    },
+    {
+      "id": "line-36",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 227.4,
+      "end": 229.05,
+      "words": [
+        {
+          "text": "あしたは",
+          "start": 227.4,
+          "end": 229.05
+        }
+      ]
+    },
+    {
+      "id": "line-37",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 231.3,
+      "end": 234.67,
+      "words": [
+        {
+          "text": "いつもの",
+          "start": 231.3,
+          "end": 232.95
+        },
+        {
+          "text": "ぼくさ",
+          "start": 233.02,
+          "end": 234.67
+        }
+      ]
+    },
+    {
+      "id": "line-38",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 236.7,
+      "end": 238.35,
+      "words": [
+        {
+          "text": "かえりたい",
+          "start": 236.7,
+          "end": 238.35
+        }
+      ]
+    },
+    {
+      "id": "line-39",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 239.1,
+      "end": 240.75,
+      "words": [
+        {
+          "text": "かえれない",
+          "start": 239.1,
+          "end": 240.75
+        }
+      ]
+    },
+    {
+      "id": "line-40",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 242.7,
+      "end": 244.35,
+      "words": [
+        {
+          "text": "さよなら",
+          "start": 242.7,
+          "end": 244.35
+        }
+      ]
+    },
+    {
+      "id": "line-41",
+      "speaker": "めぐみ",
+      "speakerColor": "#facc15",
+      "start": 247.1,
+      "end": 250.433,
+      "words": [
+        {
+          "text": "カントリー",
+          "start": 247.1,
+          "end": 248.75
+        },
+        {
+          "text": "ロード",
+          "start": 248.82,
+          "end": 250.433
+        }
+      ]
+    }
+  ]
+}
