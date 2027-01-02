@@ -9,62 +9,117 @@
   "lines": [
     {
       "id": "line-1",
-      "speaker": "Thomas",
-      "speakerColor": "#38bdf8",
-      "start": 26.9,
-      "end": 27.9,
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 0.9,
+      "end": 4.15,
       "words": [
         {
-          "text": "Feet!",
-          "start": 26.9,
-          "end": 27.9
+          "text": "Feet,",
+          "start": 0.9,
+          "end": 1.85
+        },
+        {
+          "text": "tailbone,",
+          "start": 2.35,
+          "end": 3.05
+        },
+        {
+          "text": "ribs",
+          "start": 3.15,
+          "end": 3.45
+        },
+        {
+          "text": "and",
+          "start": 3.45,
+          "end": 3.65
+        },
+        {
+          "text": "claws,",
+          "start": 3.65,
+          "end": 4.15
         }
       ]
     },
     {
       "id": "line-2",
-      "speaker": "Nia",
-      "speakerColor": "#fb923c",
-      "start": 28.3,
-      "end": 29.1,
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 4.35,
+      "end": 5.45,
       "words": [
         {
-          "text": "Tailbone!",
-          "start": 28.3,
-          "end": 29.1
+          "text": "Head",
+          "start": 4.35,
+          "end": 4.6
+        },
+        {
+          "text": "and",
+          "start": 4.6,
+          "end": 4.85
+        },
+        {
+          "text": "jaws!",
+          "start": 4.85,
+          "end": 5.45
         }
       ]
     },
     {
       "id": "line-3",
-      "speaker": "Diesel",
-      "speakerColor": "#94a3b8",
-      "start": 29.2,
-      "end": 29.8,
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 9.8,
+      "end": 13.15,
       "words": [
         {
-          "text": "Ribs!",
-          "start": 29.2,
-          "end": 29.8
+          "text": "Feet,",
+          "start": 9.8,
+          "end": 10.65
+        },
+        {
+          "text": "tailbone,",
+          "start": 11.3,
+          "end": 12.0
+        },
+        {
+          "text": "ribs",
+          "start": 12.1,
+          "end": 12.4
+        },
+        {
+          "text": "and",
+          "start": 12.4,
+          "end": 12.6
+        },
+        {
+          "text": "claws,",
+          "start": 12.6,
+          "end": 13.15
         }
       ]
     },
     {
       "id": "line-4",
-      "speaker": "Percy",
-      "speakerColor": "#4ade80",
-      "start": 29.8,
-      "end": 30.8,
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 13.55,
+      "end": 14.95,
       "words": [
         {
-          "text": "And",
-          "start": 29.8,
-          "end": 30.1
+          "text": "Head",
+          "start": 13.55,
+          "end": 13.95
         },
         {
-          "text": "claws!",
-          "start": 30.1,
-          "end": 30.8
+          "text": "and",
+          "start": 13.95,
+          "end": 14.25
+        },
+        {
+          "text": "jaws!",
+          "start": 14.25,
+          "end": 14.95
         }
       ]
     },
@@ -72,86 +127,91 @@
       "id": "line-5",
       "speaker": "Tất cả",
       "speakerColor": "#f472b6",
-      "start": 31.2,
-      "end": 33.8,
+      "start": 15.85,
+      "end": 19.05,
       "words": [
         {
           "text": "Feet,",
-          "start": 31.2,
-          "end": 31.8
+          "start": 15.85,
+          "end": 16.55
         },
         {
           "text": "tailbone,",
-          "start": 32.1,
-          "end": 32.7
+          "start": 17.2,
+          "end": 17.9
         },
         {
           "text": "ribs",
-          "start": 32.8,
-          "end": 33.1
+          "start": 18.0,
+          "end": 18.3
         },
         {
           "text": "and",
-          "start": 33.1,
-          "end": 33.3
+          "start": 18.3,
+          "end": 18.55
         },
         {
           "text": "claws,",
-          "start": 33.3,
-          "end": 33.8
+          "start": 18.55,
+          "end": 19.05
         }
       ]
     },
     {
       "id": "line-6",
-      "speaker": "Kana",
-      "speakerColor": "#c084fc",
-      "start": 34.0,
-      "end": 35.1,
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 19.45,
+      "end": 20.75,
       "words": [
         {
           "text": "Head",
-          "start": 34.0,
-          "end": 34.3
+          "start": 19.45,
+          "end": 19.8
         },
         {
           "text": "and",
-          "start": 34.3,
-          "end": 34.5
+          "start": 19.8,
+          "end": 20.1
         },
         {
           "text": "jaws!",
-          "start": 34.5,
-          "end": 35.1
+          "start": 20.1,
+          "end": 20.75
         }
       ]
     },
     {
       "id": "line-7",
-      "speaker": "Thomas",
-      "speakerColor": "#38bdf8",
-      "start": 35.7,
-      "end": 38.2,
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 21.65,
+      "end": 24.4,
       "words": [
         {
-          "text": "We",
-          "start": 35.7,
-          "end": 36.2
+          "text": "Feet,",
+          "start": 21.65,
+          "end": 22.35
         },
         {
-          "text": "got",
-          "start": 36.5,
-          "end": 36.8
+          "text": "tailbone,",
+          "start": 23.0,
+          "end": 23.55
         },
         {
-          "text": "it!",
-          "start": 36.8,
-          "end": 37.3
+          "text": "ribs",
+          "start": 23.6,
+          "end": 23.8
         },
         {
-          "text": "Great!",
-          "start": 37.5,
-          "end": 38.2
+          "text": "and",
+          "start": 23.8,
+          "end": 23.95
+        },
+        {
+          "text": "claws,",
+          "start": 23.95,
+          "end": 24.4
         }
       ]
     },
@@ -159,62 +219,226 @@
       "id": "line-8",
       "speaker": "Tất cả",
       "speakerColor": "#f472b6",
-      "start": 38.9,
-      "end": 41.4,
+      "start": 24.55,
+      "end": 25.65,
       "words": [
         {
-          "text": "Feet,",
-          "start": 38.9,
-          "end": 39.5
-        },
-        {
-          "text": "tailbone,",
-          "start": 39.7,
-          "end": 40.3
-        },
-        {
-          "text": "ribs",
-          "start": 40.5,
-          "end": 40.7
+          "text": "Head",
+          "start": 24.55,
+          "end": 24.8
         },
         {
           "text": "and",
-          "start": 40.7,
-          "end": 40.9
+          "start": 24.8,
+          "end": 25.05
         },
         {
-          "text": "claws,",
-          "start": 40.9,
-          "end": 41.4
+          "text": "jaws!",
+          "start": 25.05,
+          "end": 25.65
         }
       ]
     },
     {
       "id": "line-9",
-      "speaker": "Tất cả",
-      "speakerColor": "#f472b6",
-      "start": 41.6,
-      "end": 42.6,
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 25.9,
+      "end": 27.6,
       "words": [
         {
-          "text": "Head",
-          "start": 41.6,
-          "end": 41.8
+          "text": "Stomp",
+          "start": 25.9,
+          "end": 26.5
         },
         {
           "text": "and",
-          "start": 41.8,
-          "end": 42.0
+          "start": 26.55,
+          "end": 26.95
         },
         {
-          "text": "jaws!",
-          "start": 42.0,
-          "end": 42.6
+          "text": "fight,",
+          "start": 27.05,
+          "end": 27.6
         }
       ]
     },
     {
       "id": "line-10",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 27.65,
+      "end": 30.25,
+      "words": [
+        {
+          "text": "and",
+          "start": 27.65,
+          "end": 28.05
+        },
+        {
+          "text": "swipe,",
+          "start": 28.15,
+          "end": 28.7
+        },
+        {
+          "text": "and",
+          "start": 28.75,
+          "end": 29.2
+        },
+        {
+          "text": "roar!",
+          "start": 29.35,
+          "end": 30.25
+        }
+      ]
+    },
+    {
+      "id": "line-11",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 30.8,
+      "end": 33.65,
+      "words": [
+        {
+          "text": "Feet,",
+          "start": 30.8,
+          "end": 31.35
+        },
+        {
+          "text": "tailbone,",
+          "start": 31.4,
+          "end": 32.25
+        },
+        {
+          "text": "ribs",
+          "start": 32.45,
+          "end": 32.75
+        },
+        {
+          "text": "and",
+          "start": 32.75,
+          "end": 33.05
+        },
+        {
+          "text": "claws,",
+          "start": 33.05,
+          "end": 33.65
+        }
+      ]
+    },
+    {
+      "id": "line-12",
+      "speaker": "Kana",
+      "speakerColor": "#c084fc",
+      "start": 33.9,
+      "end": 35.1,
+      "words": [
+        {
+          "text": "Head",
+          "start": 33.9,
+          "end": 34.1
+        },
+        {
+          "text": "and",
+          "start": 34.1,
+          "end": 34.3
+        },
+        {
+          "text": "jaws!",
+          "start": 34.3,
+          "end": 35.1
+        }
+      ]
+    },
+    {
+      "id": "line-13",
+      "speaker": "Thomas",
+      "speakerColor": "#38bdf8",
+      "start": 35.6,
+      "end": 38.2,
+      "words": [
+        {
+          "text": "We",
+          "start": 35.6,
+          "end": 36.2
+        },
+        {
+          "text": "got",
+          "start": 36.45,
+          "end": 36.75
+        },
+        {
+          "text": "it!",
+          "start": 36.75,
+          "end": 37.3
+        },
+        {
+          "text": "Great!",
+          "start": 37.4,
+          "end": 38.2
+        }
+      ]
+    },
+    {
+      "id": "line-14",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 38.9,
+      "end": 41.35,
+      "words": [
+        {
+          "text": "Feet,",
+          "start": 38.9,
+          "end": 39.25
+        },
+        {
+          "text": "tailbone,",
+          "start": 39.3,
+          "end": 40.15
+        },
+        {
+          "text": "ribs",
+          "start": 40.2,
+          "end": 40.48
+        },
+        {
+          "text": "and",
+          "start": 40.48,
+          "end": 40.75
+        },
+        {
+          "text": "claws,",
+          "start": 40.75,
+          "end": 41.35
+        }
+      ]
+    },
+    {
+      "id": "line-15",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 41.55,
+      "end": 42.6,
+      "words": [
+        {
+          "text": "Head",
+          "start": 41.55,
+          "end": 41.75
+        },
+        {
+          "text": "and",
+          "start": 41.75,
+          "end": 41.95
+        },
+        {
+          "text": "jaws!",
+          "start": 41.95,
+          "end": 42.6
+        }
+      ]
+    },
+    {
+      "id": "line-16",
       "speaker": "Tất cả",
       "speakerColor": "#f472b6",
       "start": 43.0,
@@ -223,211 +447,27 @@
         {
           "text": "Feet,",
           "start": 43.0,
-          "end": 43.7
+          "end": 43.28
         },
         {
           "text": "tailbone,",
-          "start": 43.9,
-          "end": 44.6
+          "start": 43.3,
+          "end": 44.3
         },
         {
           "text": "ribs",
-          "start": 44.9,
-          "end": 45.2
+          "start": 44.55,
+          "end": 44.9
         },
         {
           "text": "and",
+          "start": 44.95,
+          "end": 45.18
+        },
+        {
+          "text": "claws,",
           "start": 45.2,
-          "end": 45.4
-        },
-        {
-          "text": "claws,",
-          "start": 45.4,
           "end": 45.8
-        }
-      ]
-    },
-    {
-      "id": "line-11",
-      "speaker": "Tất cả",
-      "speakerColor": "#f472b6",
-      "start": 45.9,
-      "end": 47.2,
-      "words": [
-        {
-          "text": "Head",
-          "start": 45.9,
-          "end": 46.1
-        },
-        {
-          "text": "and",
-          "start": 46.1,
-          "end": 46.4
-        },
-        {
-          "text": "jaws!",
-          "start": 46.4,
-          "end": 47.2
-        }
-      ]
-    },
-    {
-      "id": "line-12",
-      "speaker": "Tất cả",
-      "speakerColor": "#f472b6",
-      "start": 47.8,
-      "end": 51.6,
-      "words": [
-        {
-          "text": "Stomp",
-          "start": 47.8,
-          "end": 48.0
-        },
-        {
-          "text": "and",
-          "start": 48.0,
-          "end": 48.4
-        },
-        {
-          "text": "bite",
-          "start": 48.4,
-          "end": 48.9
-        },
-        {
-          "text": "and",
-          "start": 48.9,
-          "end": 49.4
-        },
-        {
-          "text": "swipe",
-          "start": 49.6,
-          "end": 50.0
-        },
-        {
-          "text": "and",
-          "start": 50.0,
-          "end": 50.5
-        },
-        {
-          "text": "roar!",
-          "start": 50.7,
-          "end": 51.6
-        }
-      ]
-    },
-    {
-      "id": "line-13",
-      "speaker": "Tất cả",
-      "speakerColor": "#f472b6",
-      "start": 52.1,
-      "end": 54.9,
-      "words": [
-        {
-          "text": "Feet,",
-          "start": 52.1,
-          "end": 52.9
-        },
-        {
-          "text": "tailbone,",
-          "start": 53.2,
-          "end": 53.8
-        },
-        {
-          "text": "ribs",
-          "start": 54.0,
-          "end": 54.3
-        },
-        {
-          "text": "and",
-          "start": 54.3,
-          "end": 54.5
-        },
-        {
-          "text": "claws,",
-          "start": 54.5,
-          "end": 54.9
-        }
-      ]
-    },
-    {
-      "id": "line-14",
-      "speaker": "Tất cả",
-      "speakerColor": "#f472b6",
-      "start": 55.0,
-      "end": 56.6,
-      "words": [
-        {
-          "text": "Head",
-          "start": 55.0,
-          "end": 55.3
-        },
-        {
-          "text": "and",
-          "start": 55.3,
-          "end": 55.5
-        },
-        {
-          "text": "jaws!",
-          "start": 55.5,
-          "end": 56.6
-        }
-      ]
-    },
-    {
-      "id": "line-15",
-      "speaker": "Tất cả",
-      "speakerColor": "#f472b6",
-      "start": 70.3,
-      "end": 72.9,
-      "words": [
-        {
-          "text": "Feet,",
-          "start": 70.3,
-          "end": 71.1
-        },
-        {
-          "text": "tailbone,",
-          "start": 71.5,
-          "end": 72.0
-        },
-        {
-          "text": "ribs",
-          "start": 72.0,
-          "end": 72.2
-        },
-        {
-          "text": "and",
-          "start": 72.2,
-          "end": 72.4
-        },
-        {
-          "text": "claws,",
-          "start": 72.4,
-          "end": 72.9
-        }
-      ]
-    },
-    {
-      "id": "line-16",
-      "speaker": "Tất cả",
-      "speakerColor": "#f472b6",
-      "start": 73.0,
-      "end": 73.9,
-      "words": [
-        {
-          "text": "Head",
-          "start": 73.0,
-          "end": 73.2
-        },
-        {
-          "text": "and",
-          "start": 73.2,
-          "end": 73.4
-        },
-        {
-          "text": "jaws!",
-          "start": 73.4,
-          "end": 73.9
         }
       ]
     },
@@ -435,101 +475,76 @@
       "id": "line-17",
       "speaker": "Tất cả",
       "speakerColor": "#f472b6",
-      "start": 74.0,
-      "end": 76.6,
+      "start": 45.95,
+      "end": 47.05,
       "words": [
         {
-          "text": "Feet,",
-          "start": 74.0,
-          "end": 74.8
-        },
-        {
-          "text": "tailbone,",
-          "start": 75.1,
-          "end": 75.6
-        },
-        {
-          "text": "ribs",
-          "start": 75.8,
-          "end": 76.0
+          "text": "Head",
+          "start": 45.95,
+          "end": 46.15
         },
         {
           "text": "and",
-          "start": 76.0,
-          "end": 76.2
+          "start": 46.15,
+          "end": 46.38
         },
         {
-          "text": "claws,",
-          "start": 76.2,
-          "end": 76.6
+          "text": "jaws!",
+          "start": 46.38,
+          "end": 47.05
         }
       ]
     },
     {
       "id": "line-18",
-      "speaker": "Tất cả",
-      "speakerColor": "#f472b6",
-      "start": 76.7,
-      "end": 77.5,
+      "speaker": "Percy",
+      "speakerColor": "#4ade80",
+      "start": 47.55,
+      "end": 49.05,
       "words": [
         {
-          "text": "Head",
-          "start": 76.7,
-          "end": 76.9
+          "text": "Stomp",
+          "start": 47.55,
+          "end": 47.88
         },
         {
           "text": "and",
-          "start": 76.9,
-          "end": 77.1
+          "start": 47.9,
+          "end": 48.28
         },
         {
-          "text": "jaws!",
-          "start": 77.1,
-          "end": 77.5
+          "text": "fight,",
+          "start": 48.35,
+          "end": 49.05
         }
       ]
     },
     {
       "id": "line-19",
-      "speaker": "Tất cả",
-      "speakerColor": "#f472b6",
-      "start": 77.6,
-      "end": 81.0,
+      "speaker": "Percy",
+      "speakerColor": "#4ade80",
+      "start": 49.15,
+      "end": 51.6,
       "words": [
         {
-          "text": "Stomp",
-          "start": 77.6,
-          "end": 78.3
+          "text": "and",
+          "start": 49.15,
+          "end": 49.45
+        },
+        {
+          "text": "swipe,",
+          "start": 49.5,
+          "end": 50.05
         },
         {
           "text": "and",
-          "start": 78.4,
-          "end": 78.6
-        },
-        {
-          "text": "bite",
-          "start": 78.6,
-          "end": 79.0
-        },
-        {
-          "text": "and",
-          "start": 79.0,
-          "end": 79.3
-        },
-        {
-          "text": "swipe",
-          "start": 79.3,
-          "end": 79.9
-        },
-        {
-          "text": "and",
-          "start": 80.0,
-          "end": 80.2
+          "start": 50.1,
+          "end": 50.55
         },
         {
           "text": "roar!",
-          "start": 80.2,
-          "end": 81.0
+          "start": 50.65,
+          "end": 51.6
         }
       ]
     },
@@ -537,33 +552,33 @@
       "id": "line-20",
       "speaker": "Tất cả",
       "speakerColor": "#f472b6",
-      "start": 81.3,
-      "end": 83.2,
+      "start": 52.15,
+      "end": 54.9,
       "words": [
         {
           "text": "Feet,",
-          "start": 81.3,
-          "end": 81.6
+          "start": 52.15,
+          "end": 52.75
         },
         {
           "text": "tailbone,",
-          "start": 81.6,
-          "end": 82.2
+          "start": 52.8,
+          "end": 53.55
         },
         {
           "text": "ribs",
-          "start": 82.3,
-          "end": 82.6
+          "start": 53.65,
+          "end": 54.0
         },
         {
           "text": "and",
-          "start": 82.6,
-          "end": 82.8
+          "start": 54.05,
+          "end": 54.35
         },
         {
           "text": "claws,",
-          "start": 82.8,
-          "end": 83.2
+          "start": 54.35,
+          "end": 54.9
         }
       ]
     },
@@ -571,23 +586,250 @@
       "id": "line-21",
       "speaker": "Tất cả",
       "speakerColor": "#f472b6",
-      "start": 83.3,
-      "end": 85.2,
+      "start": 55.05,
+      "end": 56.35,
       "words": [
         {
           "text": "Head",
-          "start": 83.3,
+          "start": 55.05,
+          "end": 55.25
+        },
+        {
+          "text": "and",
+          "start": 55.25,
+          "end": 55.48
+        },
+        {
+          "text": "jaws!",
+          "start": 55.48,
+          "end": 56.35
+        }
+      ]
+    },
+    {
+      "id": "line-22",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 70.55,
+      "end": 72.75,
+      "words": [
+        {
+          "text": "Feet,",
+          "start": 70.55,
+          "end": 71.3
+        },
+        {
+          "text": "tailbone,",
+          "start": 71.4,
+          "end": 71.92
+        },
+        {
+          "text": "ribs",
+          "start": 71.95,
+          "end": 72.1
+        },
+        {
+          "text": "and",
+          "start": 72.1,
+          "end": 72.25
+        },
+        {
+          "text": "claws,",
+          "start": 72.25,
+          "end": 72.75
+        }
+      ]
+    },
+    {
+      "id": "line-23",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 72.88,
+      "end": 73.55,
+      "words": [
+        {
+          "text": "Head",
+          "start": 72.88,
+          "end": 73.08
+        },
+        {
+          "text": "and",
+          "start": 73.08,
+          "end": 73.28
+        },
+        {
+          "text": "jaws!",
+          "start": 73.28,
+          "end": 73.55
+        }
+      ]
+    },
+    {
+      "id": "line-24",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 73.6,
+      "end": 76.38,
+      "words": [
+        {
+          "text": "Feet,",
+          "start": 73.6,
+          "end": 74.55
+        },
+        {
+          "text": "tailbone,",
+          "start": 74.8,
+          "end": 75.55
+        },
+        {
+          "text": "ribs",
+          "start": 75.65,
+          "end": 75.85
+        },
+        {
+          "text": "and",
+          "start": 75.85,
+          "end": 76.0
+        },
+        {
+          "text": "claws,",
+          "start": 76.0,
+          "end": 76.38
+        }
+      ]
+    },
+    {
+      "id": "line-25",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 76.45,
+      "end": 77.5,
+      "words": [
+        {
+          "text": "Head",
+          "start": 76.45,
+          "end": 76.68
+        },
+        {
+          "text": "and",
+          "start": 76.68,
+          "end": 76.88
+        },
+        {
+          "text": "jaws!",
+          "start": 76.88,
+          "end": 77.5
+        }
+      ]
+    },
+    {
+      "id": "line-26",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 77.75,
+      "end": 78.85,
+      "words": [
+        {
+          "text": "Stomp",
+          "start": 77.75,
+          "end": 78.08
+        },
+        {
+          "text": "and",
+          "start": 78.1,
+          "end": 78.45
+        },
+        {
+          "text": "fight,",
+          "start": 78.48,
+          "end": 78.85
+        }
+      ]
+    },
+    {
+      "id": "line-27",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 78.88,
+      "end": 80.85,
+      "words": [
+        {
+          "text": "and",
+          "start": 78.88,
+          "end": 79.25
+        },
+        {
+          "text": "swipe,",
+          "start": 79.28,
+          "end": 79.68
+        },
+        {
+          "text": "and",
+          "start": 79.7,
+          "end": 80.1
+        },
+        {
+          "text": "roar!",
+          "start": 80.15,
+          "end": 80.85
+        }
+      ]
+    },
+    {
+      "id": "line-28",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 80.95,
+      "end": 83.25,
+      "words": [
+        {
+          "text": "Feet,",
+          "start": 80.95,
+          "end": 81.75
+        },
+        {
+          "text": "tailbone,",
+          "start": 81.85,
+          "end": 82.45
+        },
+        {
+          "text": "ribs",
+          "start": 82.5,
+          "end": 82.68
+        },
+        {
+          "text": "and",
+          "start": 82.68,
+          "end": 82.82
+        },
+        {
+          "text": "claws,",
+          "start": 82.82,
+          "end": 83.25
+        }
+      ]
+    },
+    {
+      "id": "line-29",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 83.35,
+      "end": 84.85,
+      "words": [
+        {
+          "text": "Head",
+          "start": 83.35,
           "end": 83.6
         },
         {
           "text": "and",
           "start": 83.6,
-          "end": 84.0
+          "end": 83.9
         },
         {
           "text": "jaws!",
-          "start": 84.0,
-          "end": 85.2
+          "start": 83.9,
+          "end": 84.85
         }
       ]
     }

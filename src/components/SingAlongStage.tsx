@@ -346,17 +346,8 @@ export const SingAlongStage: React.FC<SingAlongStageProps> = ({
           }
         }
       } else if (cursorOuter && cursorInner) {
-        // Instrumental / intro: gently bob near center-top of stage
-        const stage = stageRef.current;
-        const w = stage ? stage.clientWidth : 360;
-        const cx = w / 2 + Math.sin(now * 0.0018) * 26;
-        const cy = 62 + Math.sin(now * 0.0042) * 8;
-        cursorOuter.style.opacity = '0.92';
-        cursorOuter.style.transform = `translate3d(${cx.toFixed(1)}px, ${cy.toFixed(1)}px, 0)`;
-        cursorInner.style.transform =
-          mode === 'stone'
-            ? `rotate(${((now * 0.12) % 360).toFixed(1)}deg)`
-            : `scale(${(1 + Math.sin(now * 0.005) * 0.05).toFixed(3)})`;
+        // Instrumental / intro: hide cursor cleanly so video stays unobstructed
+        cursorOuter.style.opacity = '0';
       }
 
       // Render smoke / sparkle particles onto canvas
@@ -400,7 +391,7 @@ export const SingAlongStage: React.FC<SingAlongStageProps> = ({
   return (
     <div
       ref={stageRef}
-      className={`singalong-stage ${overlayMode ? 'is-overlay' : ''} ${overlayMode && chromeVisible ? 'with-chrome' : ''}`}
+      className={`singalong-stage ${overlayMode ? 'is-overlay' : ''} ${overlayMode && chromeVisible ? 'with-chrome' : ''} ${isInterlude ? 'is-empty' : ''}`}
     >
       {/* Smoke trail canvas */}
       <canvas ref={canvasRef} className="puff-canvas" aria-hidden="true" />
@@ -436,17 +427,11 @@ export const SingAlongStage: React.FC<SingAlongStageProps> = ({
             </span>
           ))}
         </div>
-      ) : (
-        <div className="lyric-interlude">
-          <span>♪</span>
-          <span>Nhạc dạo...</span>
-          <span>♪</span>
-        </div>
-      )}
+      ) : null}
 
-      {lines.length > 0 && !overlayMode && (
+      {lines.length > 0 && !overlayMode && activeLineIdx >= 0 && (
         <div className="lyric-progress-dots">
-          {activeLineIdx >= 0 ? `Câu ${activeLineIdx + 1} / ${lines.length}` : 'Chuẩn bị hát nhé!'}
+          {`Câu ${activeLineIdx + 1} / ${lines.length}`}
         </div>
       )}
     </div>

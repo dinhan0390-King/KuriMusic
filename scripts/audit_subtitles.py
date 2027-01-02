@@ -14,7 +14,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 PUBLIC_DIR = ROOT / "public"
 SONGS_DIR = PUBLIC_DIR / "songs"
+WHISPER_CACHE = ROOT / "scripts" / "whisper_cache"
 REPORT_PATH = ROOT / "scripts" / "subtitle_audit_report.md"
+
+OUTRO_NOISE_RE = re.compile(r"^(thanks?|thank|for|watching|subscribe|bye|you|aishma|shh|oh|ooh|hmm|ah|uh)$", re.I)
 
 ASR_TYPO_RE = re.compile(
     r"\b("
@@ -139,6 +142,39 @@ def audit_song(meta: dict) -> dict:
     if long_lines:
         issues.append(f"LONG_LINE({long_lines})")
 
+    # Coverage Gate #10: verify no large sung chunk from whisper_cache is missing from lyrics.json
+    wp = WHISPER_CACHE / f"{sid}.json"
+    if wp.exists() and lines:
+        raw_ww = json.loads(wp.read_text(encoding="utf-8"))
+        ww = [
+            (str(x[0]).strip(), float(x[1]), float(x[2]))
+            for x in raw_ww
+            if len(x) >= 3 and str(x[0]).strip()
+        ]
+        # Exclude YouTube end-card "Thanks for watching!" tokens near the end
+        ww_clean = [
+            w for w in ww
+            if not (w[1] > dur - 5.0 and OUTRO_NOISE_RE.match(re.sub(r"[^a-zA-Z]", "", w[0])))
+        ]
+        if ww_clean and len(words) < len(ww_clean) * 0.80:
+            issues.append(f"LOW_COV({len(words)}/{len(ww_clean)})")
+        # Check start, internal gaps >= 3.5s, and end for >= 4 missed sung words
+        early = [w for w in ww_clean if w[2] < lines[0]["start"] - 1.5 and not OUTRO_NOISE_RE.match(re.sub(r"[^a-zA-Z]", "", w[0]))]
+        if len(early) >= 4:
+            issues.append(f"MISS_START({len(early)}w)")
+        gap_misses = 0
+        for i in range(len(lines) - 1):
+            g0, g1 = float(lines[i]["end"]), float(lines[i + 1]["start"])
+            if g1 - g0 >= 3.5:
+                mid = [w for w in ww_clean if w[1] >= g0 + 0.6 and w[2] <= g1 - 0.6]
+                if len(mid) >= 4:
+                    gap_misses += 1
+        if gap_misses:
+            issues.append(f"MISS_GAP({gap_misses})")
+        late = [w for w in ww_clean if w[1] > lines[-1]["end"] + 1.5 and not OUTRO_NOISE_RE.match(re.sub(r"[^a-zA-Z]", "", w[0]))]
+        if len(late) >= 4:
+            issues.append(f"MISS_END({len(late)}w)")
+
     first_t = words[0]["start"] if words else 0.0
     last_t = words[-1]["end"] if words else 0.0
     sample = " | ".join(" ".join(w["text"] for w in l["words"]) for l in lines[:2])
@@ -184,6 +220,7 @@ def main() -> None:
         "7. Không có vòng lặp hallucination Whisper (`>= 5` từ trùng liên tiếp)",
         "8. Không dính lỗi chính tả ASR đã biết (`jaga`, `jugger`, `ashma`, `egg number`, `brom`, `what fairs`, `soda`, `car go`, ...)",
         "9. Đủ số lượng từ hát (`>= 65` từ/bài)",
+        "10. **Coverage Gate:** Không sót đoạn hát `>= 4` từ trong bất kỳ khoảng trống `>= 3.5s` / đầu / cuối nào so với `whisper_cache` (`MISS_START/GAP/END = 0`, `>= 80%` độ phủ từ)",
         "",
         "## Bảng kết quả chi tiết",
         "",

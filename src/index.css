@@ -1142,6 +1142,10 @@ button:active {
   padding-bottom: calc(78px + env(safe-area-inset-bottom));
 }
 
+.singalong-stage.is-overlay.is-empty {
+  background: transparent;
+}
+
 /* Position speaker pill neatly at bottom-left, 100% clear of words & bouncing puff arc! */
 .singalong-stage.is-overlay .speaker-badge {
   position: absolute;
@@ -1203,12 +1207,6 @@ button:active {
   -webkit-text-stroke: 0;
   paint-order: stroke fill;
   text-shadow: none;
-}
-
-.singalong-stage.is-overlay .lyric-interlude {
-  font-size: clamp(1.25rem, 2.6vw, 1.8rem);
-  -webkit-text-stroke: 2.5px rgba(15, 23, 42, 0.88);
-  paint-order: stroke fill;
 }
 
 .singalong-stage.is-overlay .lyric-line-next {
@@ -1459,19 +1457,6 @@ button:active {
 
 .frame-outer.is-wide .lyric-word {
   font-size: clamp(2.1rem, 3.8vw, 3.2rem);
-}
-
-.lyric-interlude {
-  position: relative;
-  z-index: 3;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-family: 'Fredoka', 'Nunito', sans-serif;
-  font-size: 1.55rem;
-  font-weight: 600;
-  color: rgba(255, 255, 255, 0.88);
-  text-shadow: 0 3px 10px rgba(0, 0, 0, 0.45);
 }
 
 .lyric-line-next {

@@ -1259,6 +1259,68 @@
       "id": "line-43",
       "speaker": "Tất cả",
       "speakerColor": "#f472b6",
+      "start": 100.56,
+      "end": 100.95,
+      "words": [
+        {
+          "text": "Hey!",
+          "start": 100.56,
+          "end": 100.95
+        }
+      ]
+    },
+    {
+      "id": "line-44",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 103.88,
+      "end": 104.44,
+      "words": [
+        {
+          "text": "Hey!",
+          "start": 103.88,
+          "end": 104.44
+        }
+      ]
+    },
+    {
+      "id": "line-45",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 104.8,
+      "end": 106.25,
+      "words": [
+        {
+          "text": "Fa",
+          "start": 104.8,
+          "end": 105.04
+        },
+        {
+          "text": "la",
+          "start": 105.04,
+          "end": 105.26
+        },
+        {
+          "text": "la",
+          "start": 105.26,
+          "end": 105.5
+        },
+        {
+          "text": "la",
+          "start": 105.52,
+          "end": 105.72
+        },
+        {
+          "text": "la!",
+          "start": 105.72,
+          "end": 106.25
+        }
+      ]
+    },
+    {
+      "id": "line-46",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
       "start": 110.96,
       "end": 111.56,
       "words": [
@@ -1270,7 +1332,7 @@
       ]
     },
     {
-      "id": "line-44",
+      "id": "line-47",
       "speaker": "Tất cả",
       "speakerColor": "#f472b6",
       "start": 112.04,
@@ -1304,7 +1366,7 @@
       ]
     },
     {
-      "id": "line-45",
+      "id": "line-48",
       "speaker": "Tất cả",
       "speakerColor": "#f472b6",
       "start": 113.74,
@@ -1318,7 +1380,7 @@
       ]
     },
     {
-      "id": "line-46",
+      "id": "line-49",
       "speaker": "Tất cả",
       "speakerColor": "#f472b6",
       "start": 114.48,
@@ -1332,7 +1394,7 @@
       ]
     },
     {
-      "id": "line-47",
+      "id": "line-50",
       "speaker": "Tất cả",
       "speakerColor": "#f472b6",
       "start": 115.66,

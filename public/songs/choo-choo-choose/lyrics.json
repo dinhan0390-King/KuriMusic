@@ -1462,6 +1462,40 @@
     },
     {
       "id": "line-43",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 94.72,
+      "end": 98.12,
+      "words": [
+        {
+          "text": "I",
+          "start": 94.72,
+          "end": 95.55
+        },
+        {
+          "text": "can",
+          "start": 95.6,
+          "end": 95.8
+        },
+        {
+          "text": "choo-",
+          "start": 95.82,
+          "end": 96.32
+        },
+        {
+          "text": "choo-",
+          "start": 96.46,
+          "end": 97.02
+        },
+        {
+          "text": "choose!",
+          "start": 97.22,
+          "end": 98.12
+        }
+      ]
+    },
+    {
+      "id": "line-44",
       "speaker": "Percy",
       "speakerColor": "#4ade80",
       "start": 98.78,
@@ -1480,7 +1514,7 @@
       ]
     },
     {
-      "id": "line-44",
+      "id": "line-45",
       "speaker": "Percy",
       "speakerColor": "#4ade80",
       "start": 99.36,
@@ -1499,7 +1533,7 @@
       ]
     },
     {
-      "id": "line-45",
+      "id": "line-46",
       "speaker": "Percy",
       "speakerColor": "#4ade80",
       "start": 102.245,
@@ -1523,7 +1557,7 @@
       ]
     },
     {
-      "id": "line-46",
+      "id": "line-47",
       "speaker": "Percy",
       "speakerColor": "#4ade80",
       "start": 106.574,

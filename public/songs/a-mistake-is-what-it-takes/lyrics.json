@@ -49,7 +49,7 @@
           "end": 3.4
         },
         {
-          "text": "tall!",
+          "text": "stall!",
           "start": 3.4,
           "end": 3.68
         }
@@ -666,23 +666,18 @@
       "end": 76.28,
       "words": [
         {
-          "text": "Swing",
+          "text": "I",
           "start": 73.86,
-          "end": 74.22
+          "end": 74.36
         },
         {
-          "text": "on,",
+          "text": "might",
+          "start": 74.36,
+          "end": 74.96
+        },
+        {
+          "text": "roll!",
           "start": 74.96,
-          "end": 75.44
-        },
-        {
-          "text": "lift",
-          "start": 75.44,
-          "end": 75.8
-        },
-        {
-          "text": "off!",
-          "start": 75.92,
           "end": 76.28
         }
       ]
@@ -705,7 +700,7 @@
           "end": 77.34
         },
         {
-          "text": "crowl!",
+          "text": "fold!",
           "start": 77.372,
           "end": 77.564
         }
@@ -729,7 +724,7 @@
           "end": 77.948
         },
         {
-          "text": "fall!",
+          "text": "fold!",
           "start": 77.948,
           "end": 78.14
         }
@@ -849,6 +844,84 @@
           "text": "takes!",
           "start": 86.0,
           "end": 86.58
+        }
+      ]
+    },
+    {
+      "id": "line-26",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 87.1,
+      "end": 89.56,
+      "words": [
+        {
+          "text": "To",
+          "start": 87.1,
+          "end": 87.75
+        },
+        {
+          "text": "learn,",
+          "start": 87.78,
+          "end": 88.08
+        },
+        {
+          "text": "don't",
+          "start": 88.1,
+          "end": 88.48
+        },
+        {
+          "text": "pump",
+          "start": 88.52,
+          "end": 88.78
+        },
+        {
+          "text": "the",
+          "start": 88.8,
+          "end": 89.06
+        },
+        {
+          "text": "brakes,",
+          "start": 89.08,
+          "end": 89.56
+        }
+      ]
+    },
+    {
+      "id": "line-27",
+      "speaker": "Tất cả",
+      "speakerColor": "#f472b6",
+      "start": 89.6,
+      "end": 93.56,
+      "words": [
+        {
+          "text": "A",
+          "start": 89.6,
+          "end": 90.45
+        },
+        {
+          "text": "mistake",
+          "start": 90.52,
+          "end": 90.92
+        },
+        {
+          "text": "is",
+          "start": 90.94,
+          "end": 91.34
+        },
+        {
+          "text": "what",
+          "start": 91.36,
+          "end": 91.68
+        },
+        {
+          "text": "it",
+          "start": 91.7,
+          "end": 92.04
+        },
+        {
+          "text": "takes!",
+          "start": 92.06,
+          "end": 93.56
         }
       ]
     }

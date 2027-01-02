@@ -21,6 +21,8 @@ import java.io.File;
 import java.io.FileInputStream;
 import java.io.IOException;
 import java.io.InputStream;
+import java.nio.ByteBuffer;
+import java.nio.channels.FileChannel;
 import java.util.HashMap;
 import java.util.Locale;
 import java.util.Map;
@@ -176,6 +178,7 @@ public class MainActivity extends BridgeActivity {
             return serveStreamWithRange(
                 () -> new FileInputStream(file),
                 null,
+                0L,
                 totalLength,
                 mimeType,
                 request
@@ -189,13 +192,15 @@ public class MainActivity extends BridgeActivity {
             WebView view
         ) {
             long totalLength = afd.getLength();
-            if (totalLength < 0) {
+            long startOffset = afd.getStartOffset();
+            if (totalLength < 0 || startOffset < 0) {
                 closeQuietly(afd);
                 return super.shouldInterceptRequest(view, request);
             }
             return serveStreamWithRange(
                 afd::createInputStream,
                 afd,
+                startOffset,
                 totalLength,
                 mimeType,
                 request
@@ -205,6 +210,7 @@ public class MainActivity extends BridgeActivity {
         private WebResourceResponse serveStreamWithRange(
             StreamOpener opener,
             AutoCloseable fallbackCloseable,
+            long baseOffset,
             long totalLength,
             String mimeType,
             WebResourceRequest request
@@ -219,15 +225,23 @@ public class MainActivity extends BridgeActivity {
             }
 
             if (rangeHeader == null || rangeHeader.trim().isEmpty()) {
+                InputStream raw = null;
                 try {
-                    InputStream fullStream = opener.open();
+                    raw = opener.open();
+                    InputStream body = (raw instanceof FileInputStream)
+                        ? new PreadInputStream((FileInputStream) raw, baseOffset, totalLength)
+                        : new BoundedInputStream(raw, totalLength);
                     Map<String, String> headers = new HashMap<>();
                     headers.put("Accept-Ranges", "bytes");
                     headers.put("Content-Length", String.valueOf(totalLength));
                     headers.put("Cache-Control", "no-cache");
-                    return new WebResourceResponse(mimeType, null, 200, "OK", headers, fullStream);
+                    return new WebResourceResponse(mimeType, null, 200, "OK", headers, body);
                 } catch (IOException e) {
-                    closeQuietly(fallbackCloseable);
+                    if (raw != null) {
+                        closeQuietly(raw);
+                    } else {
+                        closeQuietly(fallbackCloseable);
+                    }
                     return buildRangeNotSatisfiable(totalLength);
                 }
             }
@@ -287,7 +301,15 @@ public class MainActivity extends BridgeActivity {
             InputStream raw = null;
             try {
                 raw = opener.open();
-                skipFully(raw, start);
+                InputStream body;
+                if (raw instanceof FileInputStream) {
+                    // Use stateless POSIX pread64 via FileChannel.read(buf, absPos) so concurrent
+                    // Range requests against base.apk never collide on a shared kernel FD offset!
+                    body = new PreadInputStream((FileInputStream) raw, baseOffset + start, contentLength);
+                } else {
+                    skipFully(raw, start);
+                    body = new BoundedInputStream(raw, contentLength);
+                }
                 Map<String, String> headers = new HashMap<>();
                 headers.put("Accept-Ranges", "bytes");
                 headers.put("Content-Range", "bytes " + start + "-" + end + "/" + totalLength);
@@ -299,7 +321,7 @@ public class MainActivity extends BridgeActivity {
                     206,
                     "Partial Content",
                     headers,
-                    new BoundedInputStream(raw, contentLength)
+                    body
                 );
             } catch (IOException e) {
                 if (raw != null) {
@@ -395,6 +417,76 @@ public class MainActivity extends BridgeActivity {
             closeable.close();
         } catch (Exception ignored) {
             // Ignore close errors
+        }
+    }
+
+    /**
+     * Stateless InputStream backed by FileChannel.read(ByteBuffer, position) (POSIX pread64).
+     * Immune to shared kernel file-descriptor offset collisions across concurrent WebView
+     * Range requests into the APK archive.
+     */
+    private static final class PreadInputStream extends InputStream {
+
+        private final FileInputStream owner;
+        private final FileChannel channel;
+        private long position;
+        private long remaining;
+        private boolean closed = false;
+        private final byte[] singleByte = new byte[1];
+
+        PreadInputStream(FileInputStream owner, long absoluteStart, long length) {
+            this.owner = owner;
+            this.channel = owner.getChannel();
+            this.position = absoluteStart;
+            this.remaining = Math.max(0L, length);
+        }
+
+        @Override
+        public int read() throws IOException {
+            int n = read(singleByte, 0, 1);
+            return n == 1 ? (singleByte[0] & 0xFF) : -1;
+        }
+
+        @Override
+        public int read(byte[] b, int off, int len) throws IOException {
+            if (len == 0) return 0;
+            if (closed || remaining <= 0L) return -1;
+            int toRead = (int) Math.min(len, remaining);
+            ByteBuffer buf = ByteBuffer.wrap(b, off, toRead);
+            int read = 0;
+            while (read == 0) {
+                read = channel.read(buf, position);
+                if (read < 0) {
+                    remaining = 0L;
+                    return -1;
+                }
+            }
+            position += read;
+            remaining -= read;
+            return read;
+        }
+
+        @Override
+        public long skip(long n) {
+            if (closed || n <= 0L || remaining <= 0L) return 0L;
+            long toSkip = Math.min(n, remaining);
+            position += toSkip;
+            remaining -= toSkip;
+            return toSkip;
+        }
+
+        @Override
+        public int available() {
+            if (closed || remaining <= 0L) return 0;
+            return (int) Math.min(remaining, Integer.MAX_VALUE);
+        }
+
+        @Override
+        public synchronized void close() throws IOException {
+            if (!closed) {
+                closed = true;
+                owner.close();
+            }
         }
     }
 
