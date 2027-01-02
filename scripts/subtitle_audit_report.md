@@ -1,8 +1,8 @@
 # KuriMusic — Báo cáo kiểm định phụ đề (60 bài hát HD)
 
-- **Tổng số bài:** 67
-- **ĐẠT chuẩn nghiêm khắc (PASS):** **67 / 67**
-- **Cần rà soát lại (FAIL):** **0 / 67**
+- **Tổng số bài:** 66
+- **ĐẠT chuẩn nghiêm khắc (PASS):** **66 / 66**
+- **Cần rà soát lại (FAIL):** **0 / 66**
 
 ## Tiêu chí kiểm định
 1. Không chồng lấp thời gian (`OVERLAP = 0`)
@@ -70,20 +70,19 @@
 | 48 | **PASS** | Make Things Right (`make-things-right`) | 41L / 175W | `0.7s – 106.9s` / `107.3s` | — |
 | 49 | **PASS** | Nothing's Stopping Me Now! (`nothings-stopping-me-now`) | 40L / 190W | `0.1s – 100.9s` / `113.9s` | — |
 | 50 | **PASS** | Quackity Quack (`quackity-quack`) | 38L / 161W | `1.4s – 101.9s` / `103.8s` | — |
-| 51 | **PASS** | Railroad Races (`railroad-races`) | 50L / 203W | `1.3s – 99.5s` / `106.1s` | — |
-| 52 | **PASS** | Sense of Sodor (`sense-of-sodor`) | 59L / 284W | `0.9s – 112.5s` / `123.7s` | — |
-| 53 | **PASS** | Slow It On Down (`slow-it-on-down`) | 41L / 172W | `15.7s – 113.4s` / `116.2s` | — |
-| 54 | **PASS** | Song of Sodor (`song-of-sodor`) | 40L / 192W | `0.1s – 114.8s` / `117.7s` | — |
-| 55 | **PASS** | Spring Start (`spring-start`) | 79L / 329W | `0.1s – 119.0s` / `133.9s` | — |
-| 56 | **PASS** | Stay on Track with Yourself (`stay-on-track-with-yourself`) | 48L / 264W | `0.1s – 120.9s` / `134.8s` | — |
-| 57 | **PASS** | Stuff (`stuff`) | 27L / 131W | `17.4s – 104.6s` / `105.9s` | — |
-| 58 | **PASS** | Surprise (`surprise`) | 48L / 168W | `0.1s – 118.8s` / `132.9s` | — |
-| 59 | **PASS** | The Do-Over Dance (`the-do-over-dance`) | 55L / 207W | `0.1s – 110.3s` / `122.6s` | — |
-| 60 | **PASS** | The True You (`the-true-you`) | 47L / 262W | `1.7s – 114.3s` / `126.9s` | — |
-| 61 | **PASS** | The Waiting Game (`the-waiting-game`) | 36L / 154W | `11.4s – 102.7s` / `104.6s` | — |
-| 62 | **PASS** | The World Has a Mind of Its Own (`the-world-has-a-mind-of-its-own`) | 37L / 173W | `7.4s – 114.3s` / `126.0s` | — |
-| 63 | **PASS** | This Was Unexpected (`this-was-unexpected`) | 26L / 121W | `8.8s – 88.7s` / `102.9s` | — |
-| 64 | **PASS** | Training Song (`training-song`) | 43L / 216W | `0.1s – 111.1s` / `115.3s` | — |
-| 65 | **PASS** | What I See (`what-i-see`) | 51L / 286W | `2.1s – 121.2s` / `133.5s` | — |
-| 66 | **PASS** | When I Go Fast (`when-i-go-fast`) | 51L / 271W | `0.1s – 113.9s` / `119.6s` | — |
-| 67 | **PASS** | Worth Doing Right (`worth-doing-right`) | 36L / 161W | `0.1s – 99.1s` / `111.8s` | — |
+| 51 | **PASS** | Sense of Sodor (`sense-of-sodor`) | 59L / 284W | `0.9s – 112.5s` / `123.7s` | — |
+| 52 | **PASS** | Slow It On Down (`slow-it-on-down`) | 41L / 172W | `15.7s – 113.4s` / `116.2s` | — |
+| 53 | **PASS** | Song of Sodor (`song-of-sodor`) | 40L / 192W | `0.1s – 114.8s` / `117.7s` | — |
+| 54 | **PASS** | Spring Start (`spring-start`) | 79L / 329W | `0.1s – 119.0s` / `133.9s` | — |
+| 55 | **PASS** | Stay on Track with Yourself (`stay-on-track-with-yourself`) | 48L / 264W | `0.1s – 120.9s` / `134.8s` | — |
+| 56 | **PASS** | Stuff (`stuff`) | 27L / 131W | `17.4s – 104.6s` / `105.9s` | — |
+| 57 | **PASS** | Surprise (`surprise`) | 48L / 168W | `0.1s – 118.8s` / `132.9s` | — |
+| 58 | **PASS** | The Do-Over Dance (`the-do-over-dance`) | 55L / 207W | `0.1s – 110.3s` / `122.6s` | — |
+| 59 | **PASS** | The True You (`the-true-you`) | 47L / 262W | `1.7s – 114.3s` / `126.9s` | — |
+| 60 | **PASS** | The Waiting Game (`the-waiting-game`) | 36L / 154W | `11.4s – 102.7s` / `104.6s` | — |
+| 61 | **PASS** | The World Has a Mind of Its Own (`the-world-has-a-mind-of-its-own`) | 37L / 173W | `7.4s – 114.3s` / `126.0s` | — |
+| 62 | **PASS** | This Was Unexpected (`this-was-unexpected`) | 26L / 121W | `8.8s – 88.7s` / `102.9s` | — |
+| 63 | **PASS** | Training Song (`training-song`) | 43L / 216W | `0.1s – 111.1s` / `115.3s` | — |
+| 64 | **PASS** | What I See (`what-i-see`) | 51L / 286W | `2.1s – 121.2s` / `133.5s` | — |
+| 65 | **PASS** | When I Go Fast (`when-i-go-fast`) | 51L / 271W | `0.1s – 113.9s` / `119.6s` | — |
+| 66 | **PASS** | Worth Doing Right (`worth-doing-right`) | 36L / 161W | `0.1s – 99.1s` / `111.8s` | — |

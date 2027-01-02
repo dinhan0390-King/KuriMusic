@@ -79,6 +79,26 @@ jobs:
             rm -rf /tmp/media
           fi
 
+      - name: Prune non-catalog song directories
+        run: |
+          node -e "
+            const fs = require('fs');
+            const path = require('path');
+            const cat = JSON.parse(fs.readFileSync('public/songs/catalog.json', 'utf8'));
+            const allowed = new Set(cat.map(rel => rel.split('/')[1]));
+            const songsDir = path.join('public', 'songs');
+            let removed = 0;
+            for (const entry of fs.readdirSync(songsDir, { withFileTypes: true })) {
+              if (entry.isDirectory() && !allowed.has(entry.name)) {
+                const target = path.join(songsDir, entry.name);
+                fs.rmSync(target, { recursive: true, force: true });
+                console.log('Pruned non-catalog directory: ' + target);
+                removed++;
+              }
+            }
+            console.log('Prune complete. Removed ' + removed + ' non-catalog directorie(s).');
+          "
+
       - name: Verify all catalog songs have complete HD assets
         run: |
           node -e "
@@ -180,17 +200,25 @@ jobs:
               info = {i.filename: i for i in zf.infolist()}
           missing = []
           compressed = []
+          expected = set()
           for rel in cat:
               s = json.loads((Path("public") / rel).read_text("utf-8"))
               key = "assets/public/" + s["videoUrl"].lstrip("./")
+              expected.add(key)
               if key not in info:
                   missing.append(key)
               elif info[key].compress_type != 0:
                   compressed.append(key)
-          if missing or compressed:
-              raise SystemExit(f"APK verification FAILED: missing={len(missing)} {missing[:5]}, compressed={len(compressed)} {compressed[:5]}")
+          actual_mp4s = {name for name in info if name.startswith("assets/public/songs/") and name.lower().endswith(".mp4")}
+          extras = sorted(actual_mp4s - expected)
+          if missing or compressed or extras:
+              raise SystemExit(
+                  f"APK verification FAILED: missing={len(missing)} {missing[:5]}, "
+                  f"compressed={len(compressed)} {compressed[:5]}, "
+                  f"extras={len(extras)} {extras[:5]}"
+              )
           apk_size = Path("KuriMusic.apk").stat().st_size
-          print(f"APK verification PASSED: {len(cat)}/{len(cat)} uncompressed MP4s inside KuriMusic.apk ({apk_size:,} bytes)")
+          print(f"APK verification PASSED: {len(cat)}/{len(cat)} uncompressed MP4s inside KuriMusic.apk, 0 extras ({apk_size:,} bytes)")
           PY
 
       - name: Upload APK artifact
