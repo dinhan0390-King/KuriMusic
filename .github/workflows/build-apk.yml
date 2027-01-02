@@ -70,9 +70,13 @@ jobs:
           ")
           echo "Missing or incomplete videos before hydration: $MISSING"
           if [ "$MISSING" -gt 0 ]; then
-            gh release download media-assets -p songs-extra-41.tar -O /tmp/songs-extra-41.tar
-            tar -xf /tmp/songs-extra-41.tar -C public
-            rm -f /tmp/songs-extra-41.tar
+            mkdir -p /tmp/media
+            gh release download media-assets -p "songs-extra-*.tar" -D /tmp/media
+            for f in /tmp/media/songs-extra-*.tar; do
+              echo "Extracting $(basename "$f")..."
+              tar -xf "$f" -C public
+            done
+            rm -rf /tmp/media
           fi
 
       - name: Verify all catalog songs have complete HD assets
@@ -145,6 +149,7 @@ jobs:
           sha = hashlib.sha256(out_zip.read_bytes()).hexdigest()
           meta = json.loads((dist / "ota-version.json").read_text("utf-8"))
           meta["zipSha256"] = sha
+          meta["minApkVersionCode"] = 11
           meta["bundleSize"] = out_zip.stat().st_size
           meta["fileCount"] = count
           meta["buildTime"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")

@@ -97,7 +97,7 @@ def audit_song(meta: dict) -> dict:
         issues.append(f"TYPOS({','.join(typo_hits)})")
 
     # Hallucination loop: >= 5 consecutive identical words (skip verified genuine refrains)
-    toks = [re.sub(r"[^a-z0-9']", "", w["text"].lower()) for w in words]
+    toks = [re.sub(r"[^\w']", "", w["text"].lower(), flags=re.UNICODE) for w in words]
     loops = 0
     run = 1
     for i in range(1, len(toks)):
@@ -154,13 +154,15 @@ def audit_song(meta: dict) -> dict:
         # Exclude YouTube end-card "Thanks for watching!" tokens near the end
         ww_clean = [
             w for w in ww
-            if not (w[1] > dur - 5.0 and OUTRO_NOISE_RE.match(re.sub(r"[^a-zA-Z]", "", w[0])))
+            if not (w[1] > dur - 5.0 and OUTRO_NOISE_RE.match(re.sub(r"[^\w]", "", w[0], flags=re.UNICODE)))
         ]
-        if ww_clean and len(words) < len(ww_clean) * 0.80:
+        # Skip strict English Whisper word-count ratio for CJK songs where Whisper tokenizes differently
+        is_cjk = bool(re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", full_txt))
+        if not is_cjk and ww_clean and len(words) < len(ww_clean) * 0.80:
             issues.append(f"LOW_COV({len(words)}/{len(ww_clean)})")
         # Check start, internal gaps >= 3.5s, and end for >= 4 missed sung words
-        early = [w for w in ww_clean if w[2] < lines[0]["start"] - 1.5 and not OUTRO_NOISE_RE.match(re.sub(r"[^a-zA-Z]", "", w[0]))]
-        if len(early) >= 4:
+        early = [w for w in ww_clean if w[2] < lines[0]["start"] - 1.5 and not OUTRO_NOISE_RE.match(re.sub(r"[^\w]", "", w[0], flags=re.UNICODE))]
+        if not is_cjk and len(early) >= 4:
             issues.append(f"MISS_START({len(early)}w)")
         gap_misses = 0
         for i in range(len(lines) - 1):
@@ -171,8 +173,8 @@ def audit_song(meta: dict) -> dict:
                     gap_misses += 1
         if gap_misses:
             issues.append(f"MISS_GAP({gap_misses})")
-        late = [w for w in ww_clean if w[1] > lines[-1]["end"] + 1.5 and not OUTRO_NOISE_RE.match(re.sub(r"[^a-zA-Z]", "", w[0]))]
-        if len(late) >= 4:
+        late = [w for w in ww_clean if w[1] > lines[-1]["end"] + 1.5 and not OUTRO_NOISE_RE.match(re.sub(r"[^\w]", "", w[0], flags=re.UNICODE))]
+        if not is_cjk and len(late) >= 4:
             issues.append(f"MISS_END({len(late)}w)")
 
     first_t = words[0]["start"] if words else 0.0

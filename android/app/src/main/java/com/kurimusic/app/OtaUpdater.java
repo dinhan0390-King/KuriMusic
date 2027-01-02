@@ -206,6 +206,18 @@ public final class OtaUpdater {
                 String remoteCommit = remote.optString("commit", "").trim();
                 String remoteVersion = remote.optString("version", "").trim();
                 String expectedSha = remote.optString("zipSha256", "").trim().toLowerCase(Locale.ROOT);
+                long minApkCode = remote.optLong("minApkVersionCode", 0L);
+                if (minApkCode > apkVersionCode) {
+                    if (userInitiated) {
+                        emitStatus(
+                            "error",
+                            remoteVersion,
+                            remoteCommit,
+                            "Có bài hát mới — hãy tải APK mới để thêm video."
+                        );
+                    }
+                    return;
+                }
                 if (remoteCommit.isEmpty()) {
                     if (userInitiated) {
                         emitStatus("up-to-date", "", "", "Bạn đang dùng bản mới nhất.");

@@ -1,0 +1,819 @@
+{
+  "id": "gake-no-ue-no-ponyo",
+  "title": "崖の上のポニョ (Ponyo)",
+  "subtitle": "藤岡藤巻と大橋のぞみ • Studio Ghibli",
+  "videoUrl": "songs/gake-no-ue-no-ponyo/video.mp4",
+  "posterUrl": "songs/gake-no-ue-no-ponyo/poster.jpg",
+  "duration": 164.77,
+  "defaultCursor": "steam",
+  "lines": [
+    {
+      "id": "p1",
+      "speaker": "みんなで",
+      "speakerColor": "#facc15",
+      "start": 5.65,
+      "end": 9.45,
+      "words": [
+        {
+          "text": "ポーニョ",
+          "start": 5.65,
+          "end": 6.75
+        },
+        {
+          "text": "ポーニョ",
+          "start": 6.75,
+          "end": 7.65
+        },
+        {
+          "text": "ポニョ",
+          "start": 7.65,
+          "end": 8.2
+        },
+        {
+          "text": "さかなのこ",
+          "start": 8.2,
+          "end": 9.45
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "speaker": "みんなで",
+      "speakerColor": "#facc15",
+      "start": 9.65,
+      "end": 13.4,
+      "words": [
+        {
+          "text": "あおい",
+          "start": 9.65,
+          "end": 10.5
+        },
+        {
+          "text": "うみから",
+          "start": 10.5,
+          "end": 11.45
+        },
+        {
+          "text": "やって",
+          "start": 11.45,
+          "end": 12.5
+        },
+        {
+          "text": "きた",
+          "start": 12.5,
+          "end": 13.4
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "speaker": "みんなで",
+      "speakerColor": "#facc15",
+      "start": 13.5,
+      "end": 17.36,
+      "words": [
+        {
+          "text": "ポーニョ",
+          "start": 13.5,
+          "end": 14.55
+        },
+        {
+          "text": "ポーニョ",
+          "start": 14.55,
+          "end": 15.35
+        },
+        {
+          "text": "ポニョ",
+          "start": 15.35,
+          "end": 15.92
+        },
+        {
+          "text": "ふくらんだ",
+          "start": 15.92,
+          "end": 17.36
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "speaker": "みんなで",
+      "speakerColor": "#facc15",
+      "start": 17.4,
+      "end": 21.0,
+      "words": [
+        {
+          "text": "まんまる",
+          "start": 17.4,
+          "end": 18.42
+        },
+        {
+          "text": "おなかの",
+          "start": 18.42,
+          "end": 19.52
+        },
+        {
+          "text": "おんなのこ",
+          "start": 19.52,
+          "end": 21.0
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "speaker": "のぞみ",
+      "speakerColor": "#fb7185",
+      "start": 30.0,
+      "end": 33.42,
+      "words": [
+        {
+          "text": "ぺーたぺた",
+          "start": 30.0,
+          "end": 31.22
+        },
+        {
+          "text": "ぴょーん",
+          "start": 31.22,
+          "end": 32.4
+        },
+        {
+          "text": "ぴょん",
+          "start": 32.4,
+          "end": 33.42
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "speaker": "のぞみ",
+      "speakerColor": "#fb7185",
+      "start": 34.0,
+      "end": 37.45,
+      "words": [
+        {
+          "text": "あしって",
+          "start": 34.0,
+          "end": 35.02
+        },
+        {
+          "text": "いいな",
+          "start": 35.02,
+          "end": 35.85
+        },
+        {
+          "text": "かけちゃお",
+          "start": 35.85,
+          "end": 37.45
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "speaker": "のぞみ",
+      "speakerColor": "#fb7185",
+      "start": 37.52,
+      "end": 41.5,
+      "words": [
+        {
+          "text": "にーぎ",
+          "start": 37.52,
+          "end": 38.62
+        },
+        {
+          "text": "にぎ",
+          "start": 38.62,
+          "end": 39.78
+        },
+        {
+          "text": "ぶーん",
+          "start": 39.78,
+          "end": 40.65
+        },
+        {
+          "text": "ぶん",
+          "start": 40.65,
+          "end": 41.5
+        }
+      ]
+    },
+    {
+      "id": "p8",
+      "speaker": "のぞみ",
+      "speakerColor": "#fb7185",
+      "start": 41.88,
+      "end": 45.36,
+      "words": [
+        {
+          "text": "おてては",
+          "start": 41.88,
+          "end": 42.9
+        },
+        {
+          "text": "いいな",
+          "start": 42.9,
+          "end": 43.82
+        },
+        {
+          "text": "つないでよ",
+          "start": 43.82,
+          "end": 45.36
+        }
+      ]
+    },
+    {
+      "id": "p9",
+      "speaker": "のぞみ",
+      "speakerColor": "#fb7185",
+      "start": 46.0,
+      "end": 49.3,
+      "words": [
+        {
+          "text": "あのこと",
+          "start": 46.0,
+          "end": 47.08
+        },
+        {
+          "text": "はねる",
+          "start": 47.08,
+          "end": 48.32
+        },
+        {
+          "text": "と",
+          "start": 48.32,
+          "end": 49.3
+        }
+      ]
+    },
+    {
+      "id": "p10",
+      "speaker": "のぞみ",
+      "speakerColor": "#fb7185",
+      "start": 50.0,
+      "end": 53.04,
+      "words": [
+        {
+          "text": "こころも",
+          "start": 50.0,
+          "end": 51.3
+        },
+        {
+          "text": "おどるよ",
+          "start": 51.3,
+          "end": 53.04
+        }
+      ]
+    },
+    {
+      "id": "p11",
+      "speaker": "おとうさん",
+      "speakerColor": "#38bdf8",
+      "start": 53.92,
+      "end": 55.86,
+      "words": [
+        {
+          "text": "パクパク",
+          "start": 53.92,
+          "end": 54.92
+        },
+        {
+          "text": "チュッギュッ",
+          "start": 54.92,
+          "end": 55.86
+        }
+      ]
+    },
+    {
+      "id": "p12",
+      "speaker": "おとうさん",
+      "speakerColor": "#38bdf8",
+      "start": 55.9,
+      "end": 57.92,
+      "words": [
+        {
+          "text": "パクパク",
+          "start": 55.9,
+          "end": 56.82
+        },
+        {
+          "text": "チュッギュッ",
+          "start": 56.82,
+          "end": 57.92
+        }
+      ]
+    },
+    {
+      "id": "p13",
+      "speaker": "おとうさん",
+      "speakerColor": "#38bdf8",
+      "start": 58.0,
+      "end": 63.2,
+      "words": [
+        {
+          "text": "あの",
+          "start": 58.0,
+          "end": 59.1
+        },
+        {
+          "text": "こが",
+          "start": 59.1,
+          "end": 60.38
+        },
+        {
+          "text": "だい",
+          "start": 60.38,
+          "end": 61.6
+        },
+        {
+          "text": "すき",
+          "start": 61.6,
+          "end": 63.2
+        }
+      ]
+    },
+    {
+      "id": "p14",
+      "speaker": "おとうさん",
+      "speakerColor": "#38bdf8",
+      "start": 63.92,
+      "end": 65.76,
+      "words": [
+        {
+          "text": "まっかっか",
+          "start": 63.92,
+          "end": 65.18
+        },
+        {
+          "text": "の",
+          "start": 65.18,
+          "end": 65.76
+        }
+      ]
+    },
+    {
+      "id": "p15",
+      "speaker": "みんなで",
+      "speakerColor": "#facc15",
+      "start": 65.82,
+      "end": 69.36,
+      "words": [
+        {
+          "text": "ポーニョ",
+          "start": 65.82,
+          "end": 66.62
+        },
+        {
+          "text": "ポーニョ",
+          "start": 66.62,
+          "end": 67.32
+        },
+        {
+          "text": "ポニョ",
+          "start": 67.32,
+          "end": 67.9
+        },
+        {
+          "text": "さかなのこ",
+          "start": 67.9,
+          "end": 69.36
+        }
+      ]
+    },
+    {
+      "id": "p16",
+      "speaker": "みんなで",
+      "speakerColor": "#facc15",
+      "start": 69.75,
+      "end": 73.16,
+      "words": [
+        {
+          "text": "あおい",
+          "start": 69.75,
+          "end": 70.52
+        },
+        {
+          "text": "うみから",
+          "start": 70.52,
+          "end": 71.44
+        },
+        {
+          "text": "やって",
+          "start": 71.44,
+          "end": 72.42
+        },
+        {
+          "text": "きた",
+          "start": 72.42,
+          "end": 73.16
+        }
+      ]
+    },
+    {
+      "id": "p17",
+      "speaker": "みんなで",
+      "speakerColor": "#facc15",
+      "start": 73.92,
+      "end": 77.38,
+      "words": [
+        {
+          "text": "ポーニョ",
+          "start": 73.92,
+          "end": 74.64
+        },
+        {
+          "text": "ポーニョ",
+          "start": 74.64,
+          "end": 75.38
+        },
+        {
+          "text": "ポニョ",
+          "start": 75.38,
+          "end": 75.92
+        },
+        {
+          "text": "ふくらんだ",
+          "start": 75.92,
+          "end": 77.38
+        }
+      ]
+    },
+    {
+      "id": "p18",
+      "speaker": "みんなで",
+      "speakerColor": "#facc15",
+      "start": 77.42,
+      "end": 81.12,
+      "words": [
+        {
+          "text": "まんまる",
+          "start": 77.42,
+          "end": 78.44
+        },
+        {
+          "text": "おなかの",
+          "start": 78.44,
+          "end": 79.52
+        },
+        {
+          "text": "おんなのこ",
+          "start": 79.52,
+          "end": 81.12
+        }
+      ]
+    },
+    {
+      "id": "p19",
+      "speaker": "のぞみ",
+      "speakerColor": "#fb7185",
+      "start": 97.46,
+      "end": 101.1,
+      "words": [
+        {
+          "text": "フークフク",
+          "start": 97.46,
+          "end": 99.2
+        },
+        {
+          "text": "いい",
+          "start": 99.2,
+          "end": 100.2
+        },
+        {
+          "text": "におい",
+          "start": 100.2,
+          "end": 101.1
+        }
+      ]
+    },
+    {
+      "id": "p20",
+      "speaker": "のぞみ",
+      "speakerColor": "#fb7185",
+      "start": 101.2,
+      "end": 106.0,
+      "words": [
+        {
+          "text": "おなかが",
+          "start": 101.2,
+          "end": 102.92
+        },
+        {
+          "text": "すいた",
+          "start": 102.92,
+          "end": 103.85
+        },
+        {
+          "text": "たべ",
+          "start": 104.05,
+          "end": 104.92
+        },
+        {
+          "text": "ちゃお",
+          "start": 104.92,
+          "end": 106.0
+        }
+      ]
+    },
+    {
+      "id": "p21",
+      "speaker": "のぞみ",
+      "speakerColor": "#fb7185",
+      "start": 106.06,
+      "end": 109.3,
+      "words": [
+        {
+          "text": "よくよく",
+          "start": 106.06,
+          "end": 107.35
+        },
+        {
+          "text": "みて",
+          "start": 107.35,
+          "end": 108.3
+        },
+        {
+          "text": "みよう",
+          "start": 108.3,
+          "end": 109.3
+        }
+      ]
+    },
+    {
+      "id": "p22",
+      "speaker": "のぞみ",
+      "speakerColor": "#fb7185",
+      "start": 109.38,
+      "end": 113.16,
+      "words": [
+        {
+          "text": "あのこも",
+          "start": 109.38,
+          "end": 110.92
+        },
+        {
+          "text": "きっと",
+          "start": 110.92,
+          "end": 111.82
+        },
+        {
+          "text": "みている",
+          "start": 111.82,
+          "end": 113.16
+        }
+      ]
+    },
+    {
+      "id": "p23",
+      "speaker": "のぞみ",
+      "speakerColor": "#fb7185",
+      "start": 113.26,
+      "end": 117.36,
+      "words": [
+        {
+          "text": "いっしょ",
+          "start": 113.26,
+          "end": 114.65
+        },
+        {
+          "text": "に",
+          "start": 114.65,
+          "end": 115.4
+        },
+        {
+          "text": "わらう",
+          "start": 115.4,
+          "end": 116.5
+        },
+        {
+          "text": "と",
+          "start": 116.5,
+          "end": 117.36
+        }
+      ]
+    },
+    {
+      "id": "p24",
+      "speaker": "のぞみ",
+      "speakerColor": "#fb7185",
+      "start": 117.46,
+      "end": 121.2,
+      "words": [
+        {
+          "text": "ほっぺ",
+          "start": 117.46,
+          "end": 118.6
+        },
+        {
+          "text": "が",
+          "start": 118.6,
+          "end": 119.5
+        },
+        {
+          "text": "あついよ",
+          "start": 119.5,
+          "end": 121.2
+        }
+      ]
+    },
+    {
+      "id": "p25",
+      "speaker": "おとうさん",
+      "speakerColor": "#38bdf8",
+      "start": 121.26,
+      "end": 123.4,
+      "words": [
+        {
+          "text": "ワクワク",
+          "start": 121.26,
+          "end": 122.9
+        },
+        {
+          "text": "チュッギュッ",
+          "start": 122.9,
+          "end": 123.4
+        }
+      ]
+    },
+    {
+      "id": "p26",
+      "speaker": "おとうさん",
+      "speakerColor": "#38bdf8",
+      "start": 123.42,
+      "end": 125.48,
+      "words": [
+        {
+          "text": "ワクワク",
+          "start": 123.42,
+          "end": 124.8
+        },
+        {
+          "text": "チュッギュッ",
+          "start": 124.8,
+          "end": 125.48
+        }
+      ]
+    },
+    {
+      "id": "p27",
+      "speaker": "おとうさん",
+      "speakerColor": "#38bdf8",
+      "start": 125.54,
+      "end": 130.88,
+      "words": [
+        {
+          "text": "あの",
+          "start": 125.54,
+          "end": 127.08
+        },
+        {
+          "text": "こが",
+          "start": 127.08,
+          "end": 128.4
+        },
+        {
+          "text": "だい",
+          "start": 128.4,
+          "end": 129.62
+        },
+        {
+          "text": "すき",
+          "start": 129.62,
+          "end": 130.88
+        }
+      ]
+    },
+    {
+      "id": "p28",
+      "speaker": "おとうさん",
+      "speakerColor": "#38bdf8",
+      "start": 130.94,
+      "end": 134.18,
+      "words": [
+        {
+          "text": "まっか",
+          "start": 130.94,
+          "end": 132.28
+        },
+        {
+          "text": "っか",
+          "start": 132.28,
+          "end": 133.6
+        },
+        {
+          "text": "の",
+          "start": 133.6,
+          "end": 134.18
+        }
+      ]
+    },
+    {
+      "id": "p29",
+      "speaker": "みんなで",
+      "speakerColor": "#facc15",
+      "start": 134.22,
+      "end": 137.45,
+      "words": [
+        {
+          "text": "ポーニョ",
+          "start": 134.22,
+          "end": 134.92
+        },
+        {
+          "text": "ポーニョ",
+          "start": 134.92,
+          "end": 135.42
+        },
+        {
+          "text": "ポニョ",
+          "start": 135.42,
+          "end": 135.9
+        },
+        {
+          "text": "さかなのこ",
+          "start": 135.9,
+          "end": 137.45
+        }
+      ]
+    },
+    {
+      "id": "p30",
+      "speaker": "みんなで",
+      "speakerColor": "#facc15",
+      "start": 137.75,
+      "end": 141.1,
+      "words": [
+        {
+          "text": "がけの",
+          "start": 137.75,
+          "end": 138.52
+        },
+        {
+          "text": "うえに",
+          "start": 138.52,
+          "end": 139.62
+        },
+        {
+          "text": "やって",
+          "start": 139.62,
+          "end": 140.5
+        },
+        {
+          "text": "きた",
+          "start": 140.5,
+          "end": 141.1
+        }
+      ]
+    },
+    {
+      "id": "p31",
+      "speaker": "みんなで",
+      "speakerColor": "#facc15",
+      "start": 141.16,
+      "end": 145.36,
+      "words": [
+        {
+          "text": "ポーニョ",
+          "start": 141.16,
+          "end": 142.72
+        },
+        {
+          "text": "ポーニョ",
+          "start": 142.72,
+          "end": 143.52
+        },
+        {
+          "text": "ポニョ",
+          "start": 143.52,
+          "end": 144.04
+        },
+        {
+          "text": "おんなのこ",
+          "start": 144.04,
+          "end": 145.36
+        }
+      ]
+    },
+    {
+      "id": "p32",
+      "speaker": "みんなで",
+      "speakerColor": "#facc15",
+      "start": 145.4,
+      "end": 149.15,
+      "words": [
+        {
+          "text": "まんまる",
+          "start": 145.4,
+          "end": 146.42
+        },
+        {
+          "text": "おなかの",
+          "start": 146.42,
+          "end": 147.48
+        },
+        {
+          "text": "げんきなこ",
+          "start": 147.48,
+          "end": 149.15
+        }
+      ]
+    }
+  ]
+}
