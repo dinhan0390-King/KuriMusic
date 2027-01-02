@@ -3,6 +3,7 @@ package com.kurimusic.app;
 import android.content.Context;
 import android.content.Intent;
 import android.content.pm.PackageInfo;
+import android.content.res.AssetFileDescriptor;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Handler;
@@ -20,8 +21,10 @@ import java.net.HttpURLConnection;
 import java.net.URL;
 import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;
+import java.util.ArrayList;
 import java.util.Collections;
 import java.util.HashSet;
+import java.util.List;
 import java.util.Locale;
 import java.util.Set;
 import java.util.concurrent.ExecutorService;
@@ -30,6 +33,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.regex.Pattern;
 import java.util.zip.ZipEntry;
 import java.util.zip.ZipInputStream;
+import org.json.JSONArray;
 import org.json.JSONObject;
 
 /**
@@ -66,6 +70,7 @@ public final class OtaUpdater {
     private final Set<String> inFlightVideos = Collections.synchronizedSet(new HashSet<>());
     private final Handler mainHandler = new Handler(Looper.getMainLooper());
     private final AtomicBoolean busy = new AtomicBoolean(false);
+    private final AtomicBoolean mediaSyncBusy = new AtomicBoolean(false);
     private volatile String otaCanonicalPrefix;
     private volatile String otaMediaCanonicalPrefix;
 
@@ -209,11 +214,110 @@ public final class OtaUpdater {
 
     public void scheduleStartupCheck() {
         mainHandler.postDelayed(() -> checkForUpdateInternal(false), 2500L);
+        mainHandler.postDelayed(() -> syncOfflineVideosInternal(false), 6000L);
     }
 
     public void shutdown() {
         executor.shutdownNow();
         mediaExecutor.shutdownNow();
+    }
+
+    private String readActiveText(String relPath) throws IOException {
+        String clean = relPath.startsWith("/") ? relPath.substring(1) : relPath;
+        File otaFile = resolveOtaFile("/" + clean);
+        if (otaFile != null) {
+            try (InputStream in = new FileInputStream(otaFile)) {
+                return readStreamToString(in);
+            }
+        }
+        try (InputStream in = appContext.getAssets().open("public/" + clean)) {
+            return readStreamToString(in);
+        }
+    }
+
+    private boolean hasLocalVideo(String songId) {
+        if (songId == null || songId.isEmpty()) return false;
+        File cached = new File(otaMediaDir, "songs/" + songId + "/video.mp4");
+        if (cached.isFile() && cached.length() >= 102400L) {
+            return true;
+        }
+        try (AssetFileDescriptor afd = appContext.getAssets().openFd("public/songs/" + songId + "/video.mp4")) {
+            return afd.getLength() >= 102400L;
+        } catch (Exception e) {
+            return false;
+        }
+    }
+
+    private void pruneUnusedCachedMedia(Set<String> activeSongIds) {
+        File songsRoot = new File(otaMediaDir, "songs");
+        if (!songsRoot.isDirectory()) return;
+        File[] children = songsRoot.listFiles();
+        if (children == null) return;
+        for (File child : children) {
+            if (child.isDirectory() && !activeSongIds.contains(child.getName())) {
+                deleteRecursively(child);
+            }
+        }
+    }
+
+    private boolean downloadVideoFile(String safeId, String remoteUrl) {
+        File targetDir = new File(otaMediaDir, "songs/" + safeId);
+        File targetFile = new File(targetDir, "video.mp4");
+        if (targetFile.isFile() && targetFile.length() >= 102400L) {
+            return true;
+        }
+        if (!inFlightVideos.add(safeId)) {
+            return false;
+        }
+        File tmpFile = new File(targetDir, "video.mp4.tmp");
+        HttpURLConnection conn = null;
+        try {
+            if (!targetDir.exists() && !targetDir.mkdirs()) {
+                return false;
+            }
+            conn = openFollowingRedirects(remoteUrl, MEDIA_READ_TIMEOUT_MS);
+            try (InputStream in = conn.getInputStream();
+                 FileOutputStream out = new FileOutputStream(tmpFile)) {
+                byte[] buf = new byte[32768];
+                int n;
+                while ((n = in.read(buf)) >= 0) {
+                    if (n > 0) out.write(buf, 0, n);
+                }
+            }
+            if (tmpFile.isFile() && tmpFile.length() >= 102400L) {
+                if (targetFile.exists()) {
+                    //noinspection ResultOfMethodCallIgnored
+                    targetFile.delete();
+                }
+                return tmpFile.renameTo(targetFile);
+            }
+            if (tmpFile.exists()) {
+                //noinspection ResultOfMethodCallIgnored
+                tmpFile.delete();
+            }
+            return false;
+        } catch (Exception ignored) {
+            if (tmpFile.exists()) {
+                //noinspection ResultOfMethodCallIgnored
+                tmpFile.delete();
+            }
+            return false;
+        } finally {
+            if (conn != null) conn.disconnect();
+            inFlightVideos.remove(safeId);
+        }
+    }
+
+    private static final class PendingVideo {
+        final String id;
+        final String title;
+        final String remoteUrl;
+
+        PendingVideo(String id, String title, String remoteUrl) {
+            this.id = id;
+            this.title = title;
+            this.remoteUrl = remoteUrl;
+        }
     }
 
     @JavascriptInterface
@@ -222,52 +326,168 @@ public final class OtaUpdater {
         String safeId = songId.trim().toLowerCase(Locale.ROOT);
         if (!SAFE_SONG_ID.matcher(safeId).matches()) return;
         if (!remoteUrl.startsWith(ALLOWED_MEDIA_URL_PREFIX)) return;
+        mediaExecutor.execute(() -> downloadVideoFile(safeId, remoteUrl));
+    }
 
-        File targetDir = new File(otaMediaDir, "songs/" + safeId);
-        File targetFile = new File(targetDir, "video.mp4");
-        if (targetFile.isFile() && targetFile.length() >= 102400L) {
-            return;
+    @JavascriptInterface
+    public void syncOfflineVideos() {
+        syncOfflineVideosInternal(true);
+    }
+
+    @JavascriptInterface
+    public String getOfflineMediaStatus() {
+        int totalCount = 0;
+        int cachedCount = 0;
+        int missingCount = 0;
+        try {
+            JSONArray cat = new JSONArray(readActiveText("songs/catalog.json"));
+            for (int i = 0; i < cat.length(); i++) {
+                String rel = cat.optString(i, "").trim();
+                if (rel.isEmpty()) continue;
+                try {
+                    JSONObject song = new JSONObject(readActiveText(rel));
+                    String id = song.optString("id", "").trim().toLowerCase(Locale.ROOT);
+                    if (!SAFE_SONG_ID.matcher(id).matches()) continue;
+                    totalCount++;
+                    if (hasLocalVideo(id)) {
+                        cachedCount++;
+                    } else {
+                        String remoteUrl = song.optString("remoteVideoUrl", "").trim();
+                        if (remoteUrl.startsWith(ALLOWED_MEDIA_URL_PREFIX)) {
+                            missingCount++;
+                        }
+                    }
+                } catch (Exception ignored) {
+                    // Skip unreadable song metadata
+                }
+            }
+        } catch (Exception ignored) {
+            // Return default zero counts
         }
-        if (!inFlightVideos.add(safeId)) {
+        try {
+            JSONObject obj = new JSONObject();
+            obj.put("supported", true);
+            obj.put("syncing", mediaSyncBusy.get());
+            obj.put("totalCount", totalCount);
+            obj.put("cachedCount", cachedCount);
+            obj.put("missingCount", missingCount);
+            return obj.toString();
+        } catch (Exception e) {
+            return "{\"supported\":true,\"syncing\":false,\"totalCount\":0,\"cachedCount\":0,\"missingCount\":0}";
+        }
+    }
+
+    private void syncOfflineVideosInternal(boolean userInitiated) {
+        if (!mediaSyncBusy.compareAndSet(false, true)) {
             return;
         }
         mediaExecutor.execute(() -> {
-            File tmpFile = new File(targetDir, "video.mp4.tmp");
-            HttpURLConnection conn = null;
             try {
-                if (!targetDir.exists() && !targetDir.mkdirs()) {
+                JSONArray cat = new JSONArray(readActiveText("songs/catalog.json"));
+                Set<String> activeIds = new HashSet<>();
+                List<PendingVideo> missing = new ArrayList<>();
+                for (int i = 0; i < cat.length(); i++) {
+                    String rel = cat.optString(i, "").trim();
+                    if (rel.isEmpty()) continue;
+                    try {
+                        JSONObject song = new JSONObject(readActiveText(rel));
+                        String id = song.optString("id", "").trim().toLowerCase(Locale.ROOT);
+                        if (!SAFE_SONG_ID.matcher(id).matches()) continue;
+                        activeIds.add(id);
+                        if (!hasLocalVideo(id)) {
+                            String remoteUrl = song.optString("remoteVideoUrl", "").trim();
+                            if (remoteUrl.startsWith(ALLOWED_MEDIA_URL_PREFIX)) {
+                                String title = song.optString("title", id);
+                                missing.add(new PendingVideo(id, title, remoteUrl));
+                            }
+                        }
+                    } catch (Exception ignored) {
+                        // Skip malformed entry
+                    }
+                }
+
+                pruneUnusedCachedMedia(activeIds);
+
+                if (missing.isEmpty()) {
+                    if (userInitiated) {
+                        emitMediaSync("done", 0, 0, 0, "", "Tất cả bài hát đã sẵn sàng xem offline!");
+                    }
                     return;
                 }
-                conn = openFollowingRedirects(remoteUrl, MEDIA_READ_TIMEOUT_MS);
-                try (InputStream in = conn.getInputStream();
-                     FileOutputStream out = new FileOutputStream(tmpFile)) {
-                    byte[] buf = new byte[32768];
-                    int n;
-                    while ((n = in.read(buf)) >= 0) {
-                        if (n > 0) out.write(buf, 0, n);
+
+                int total = missing.size();
+                int completed = 0;
+                int failed = 0;
+                for (int i = 0; i < total; i++) {
+                    PendingVideo item = missing.get(i);
+                    emitMediaSync(
+                        "syncing",
+                        completed,
+                        total,
+                        total - completed,
+                        item.title,
+                        "Đang tải về máy xem offline (" + (i + 1) + "/" + total + "): " + item.title
+                    );
+                    if (downloadVideoFile(item.id, item.remoteUrl)) {
+                        completed++;
+                    } else {
+                        failed++;
                     }
                 }
-                if (tmpFile.isFile() && tmpFile.length() >= 102400L) {
-                    if (targetFile.exists()) {
-                        //noinspection ResultOfMethodCallIgnored
-                        targetFile.delete();
-                    }
-                    //noinspection ResultOfMethodCallIgnored
-                    tmpFile.renameTo(targetFile);
-                } else if (tmpFile.exists()) {
-                    //noinspection ResultOfMethodCallIgnored
-                    tmpFile.delete();
+
+                if (failed == 0) {
+                    emitMediaSync(
+                        "done",
+                        completed,
+                        total,
+                        0,
+                        "",
+                        "Đã tải xong " + completed + " bài mới — xem offline 100%!"
+                    );
+                } else {
+                    emitMediaSync(
+                        "error",
+                        completed,
+                        total,
+                        failed,
+                        "",
+                        "Còn " + failed + " bài chưa lưu offline. Bật mạng rồi bấm Tải offline."
+                    );
                 }
-            } catch (Exception ignored) {
-                if (tmpFile.exists()) {
-                    //noinspection ResultOfMethodCallIgnored
-                    tmpFile.delete();
+            } catch (Exception e) {
+                if (userInitiated) {
+                    emitMediaSync("error", 0, 0, 0, "", "Chưa đồng bộ được video offline. Thử lại khi có mạng.");
                 }
             } finally {
-                if (conn != null) conn.disconnect();
-                inFlightVideos.remove(safeId);
+                mediaSyncBusy.set(false);
             }
         });
+    }
+
+    private void emitMediaSync(
+        String status,
+        int completed,
+        int total,
+        int missingCount,
+        String currentTitle,
+        String message
+    ) {
+        WebView wv = bridge != null ? bridge.getWebView() : null;
+        if (wv == null) return;
+        try {
+            JSONObject detail = new JSONObject();
+            detail.put("status", status);
+            detail.put("completed", completed);
+            detail.put("total", total);
+            detail.put("missingCount", missingCount);
+            if (!currentTitle.isEmpty()) detail.put("currentTitle", currentTitle);
+            if (!message.isEmpty()) detail.put("message", message);
+            final String js =
+                "window.dispatchEvent(new CustomEvent('kuri-media-sync',{detail:" + detail.toString() + "}));";
+            wv.post(() -> wv.evaluateJavascript(js, null));
+        } catch (Exception ignored) {
+            // Ignore UI dispatch errors
+        }
     }
 
     @JavascriptInterface
@@ -402,6 +622,7 @@ public final class OtaUpdater {
                     remoteCommit,
                     "Đã tải xong bản cập nhật " + remoteVersion
                 );
+                syncOfflineVideosInternal(false);
             } catch (Exception e) {
                 if (userInitiated) {
                     emitStatus("error", "", "", "Chưa kiểm tra được cập nhật. Thử lại khi có mạng.");

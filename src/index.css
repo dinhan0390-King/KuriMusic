@@ -772,6 +772,12 @@ button:active {
   color: #14532d;
 }
 
+.ota-banner.is-syncing {
+  background: #e0f2fe;
+  border-color: #7dd3fc;
+  color: #0c4a6e;
+}
+
 .ota-banner.is-apk-required {
   background: #fef3c7;
   border-color: #fcd34d;
@@ -794,6 +800,9 @@ button:active {
 }
 
 .ota-banner-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   padding: 6px 12px;
   border-radius: 999px;
   background: #16a34a;
@@ -803,6 +812,19 @@ button:active {
   white-space: nowrap;
   flex-shrink: 0;
   touch-action: manipulation;
+  text-decoration: none;
+}
+
+.ota-banner-close {
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background: rgba(120, 53, 15, 0.12);
+  color: #78350f;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
 }
 
 /* ── Library Screen ── */

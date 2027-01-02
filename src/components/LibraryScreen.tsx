@@ -3,11 +3,16 @@ import { ChevronLeft, Folder, Moon, Music, Play, Plus, RefreshCw, Search, Shuffl
 import type { LibraryFolder, PlayMode, SongData } from '../types/song';
 import { formatTime, hasLyricsOverride, parsePlainLyricsToLines } from '../data/songs';
 import {
+  APK_DOWNLOAD_URL,
   applyOtaReload,
+  getOfflineMediaStatus,
   isOtaSupported,
   normalizeSearchText,
   openApkDownload,
+  supportsOfflineVideoSync,
+  triggerOfflineVideoSync,
   triggerOtaCheck,
+  type MediaSyncEvent,
   type OtaUpdateEvent,
 } from '../utils/ota';
 import { KuriMusicLogo } from './CursorIcon';
@@ -41,9 +46,13 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
   const [newLyrics, setNewLyrics] = useState('');
   const [selectedFile, setSelectedFile] = useState<File | null>(null);
   const [otaEvent, setOtaEvent] = useState<OtaUpdateEvent | null>(null);
+  const [mediaSync, setMediaSync] = useState<MediaSyncEvent | null>(null);
+  const [dismissOldApkBanner, setDismissOldApkBanner] = useState(false);
   const fileInputRef = useRef<HTMLInputElement>(null);
   const otaTimerRef = useRef<number | null>(null);
+  const mediaTimerRef = useRef<number | null>(null);
   const otaSupported = isOtaSupported();
+  const offlineSyncSupported = supportsOfflineVideoSync();
 
   useEffect(() => {
     const onOta = (e: Event) => {
@@ -61,14 +70,46 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
         }, 3200);
       }
     };
+    const onMediaSync = (e: Event) => {
+      const detail = (e as CustomEvent<MediaSyncEvent>).detail;
+      if (!detail) return;
+      setMediaSync(detail);
+      if (mediaTimerRef.current !== null) {
+        window.clearTimeout(mediaTimerRef.current);
+        mediaTimerRef.current = null;
+      }
+      if (detail.status === 'done') {
+        mediaTimerRef.current = window.setTimeout(() => {
+          setMediaSync(null);
+          mediaTimerRef.current = null;
+        }, 5000);
+      }
+    };
     window.addEventListener('kuri-ota-status', onOta);
+    window.addEventListener('kuri-media-sync', onMediaSync);
+
+    if (offlineSyncSupported) {
+      const st = getOfflineMediaStatus();
+      if (!st.syncing && (st.missingCount ?? 0) > 0) {
+        setMediaSync({
+          status: 'error',
+          missingCount: st.missingCount,
+          message: `Còn ${st.missingCount} bài mới chưa lưu offline về máy.`,
+        });
+      }
+    }
+
     return () => {
       window.removeEventListener('kuri-ota-status', onOta);
+      window.removeEventListener('kuri-media-sync', onMediaSync);
       if (otaTimerRef.current !== null) {
         window.clearTimeout(otaTimerRef.current);
       }
+      if (mediaTimerRef.current !== null) {
+        window.clearTimeout(mediaTimerRef.current);
+      }
     };
-  }, []);
+  }, [offlineSyncSupported]);
 
   const ghibliSongs = useMemo(
     () => songs.filter((s) => !s.isLocal && (s.category === 'ghibli' || /ghibli/i.test(s.subtitle || ''))),
@@ -226,6 +267,43 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
                 Tải APK mới
               </button>
             )}
+          </div>
+        )}
+        {mediaSync && mediaSync.status !== 'idle' && (
+          <div className={`ota-banner is-${mediaSync.status === 'done' ? 'ready' : mediaSync.status}`} role="status">
+            <span className="ota-banner-text">{mediaSync.message}</span>
+            {mediaSync.status === 'error' && (
+              <button
+                type="button"
+                className="ota-banner-btn"
+                onClick={triggerOfflineVideoSync}
+              >
+                Tải offline
+              </button>
+            )}
+          </div>
+        )}
+        {otaSupported && !offlineSyncSupported && !dismissOldApkBanner && (
+          <div className="ota-banner is-apk-required" role="status">
+            <span className="ota-banner-text">
+              Bản APK hiện tại chưa tự tải video mới về máy để xem offline. Cài APK v2.6.1 (1 lần cuối) để có sẵn 93 bài offline và tự tải bài mới về máy từ sau đó!
+            </span>
+            <a
+              href={APK_DOWNLOAD_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="ota-banner-btn"
+            >
+              Tải APK v2.6.1
+            </a>
+            <button
+              type="button"
+              className="ota-banner-close"
+              onClick={() => setDismissOldApkBanner(true)}
+              aria-label="Đóng thông báo"
+            >
+              <X size={14} />
+            </button>
           </div>
         )}
         {(songs.length > 6 || songs.length > 1) && (
